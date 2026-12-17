@@ -14,13 +14,11 @@ export const SITE = {
   },
 
   nav: [
-    { href: "#about", zh: "关于", en: "About" },
-    { href: "#updates", zh: "动态", en: "Updates" },
     { href: "#featured", zh: "精选", en: "Featured" },
     { href: "#gallery", zh: "画廊", en: "Gallery" },
     { href: "#notes", zh: "笔记", en: "Notes" },
     { href: "#projects", zh: "全部项目", en: "Projects" },
-    { href: "#uses", zh: "工具箱", en: "Uses" },
+    { href: "#about", zh: "关于", en: "About" },
     { href: "#contact", zh: "联系", en: "Contact" }
   ],
 
@@ -360,8 +358,8 @@ export const SITE = {
       featuredTitleEn: "Pro-Flash Orchestrator",
       featuredDescZh: "生命周期 hook 编排引擎：旗舰模型做架构与基准实现，轻量 worker 并发扇出做探索、外围与测试——并发度由模型自主决定，但被安全硬顶锁住。",
       featuredDescEn: "A lifecycle-hook orchestration engine: the flagship model owns architecture and reference code while lightweight workers fan out concurrently for exploration, peripheral work, and tests — concurrency decided by the model, locked by a safety hard cap.",
-      valueZh: "<b>为什么排第一：</b>这是全部项目里最有产品化与对外价值的一件——它解决配额耗尽与上下文退化，v0.9.2 又把「并发多少」从拍脑袋变成有硬顶、有控件、有审计上限的工程问题。",
-      valueEn: "<b>Why it ranks first:</b> the most productizable, outward-facing piece here — it tackles quota exhaustion and context decay, and v0.9.2 turns “how much concurrency” from guesswork into an engineering problem with a hard cap, a control, and an audit ceiling.",
+      valueZh: "解决多智能体协作中的配额耗尽与上下文退化；v0.9.2 把「并发多少」从经验猜测变成有硬顶、有控件、有审计上限的工程机制。",
+      valueEn: "Tames quota exhaustion and context decay in multi-agent workflows; v0.9.2 turns “how much concurrency” from guesswork into an engineering mechanism with a hard cap, a control, and an audit ceiling.",
       featuredSpecs: [
         {
           zh: "模型自主并发扇出，默认安全硬顶 10、最高 16；侧边栏 #max-fanout 分段控件（auto/5/8/10/12/16）与 PRO_MAX_FANOUT 覆盖，auto 档位批次自动升档",
@@ -372,12 +370,13 @@ export const SITE = {
           en: "Dynamic auditCap (default 20); high-concurrency locks, evidence queues, Cursor dedup queue, S1 state-file guards"
         },
         {
-          zh: "v0.9.1 的原生 Orchestrator coexist、PostToolUse 自愈、ROI 面板与 Claude L2 保留；Antigravity / Codex / Claude Code L2、Cursor L1、通用 Skill L0",
-          en: "v0.9.1 native Orchestrator coexistence, PostToolUse self-healing, ROI panel, Claude L2 retained; Antigravity / Codex / Claude Code L2, Cursor L1, generic Skill L0"
+          zh: "v0.9.1 的原生 Orchestrator coexist、PostToolUse 自愈、ROI 面板与 Claude L2 保留；Antigravity（AI 编程工作台）/ Codex / Claude Code L2、Cursor L1、通用 Skill L0",
+          en: "v0.9.1 native Orchestrator coexistence, PostToolUse self-healing, ROI panel, Claude L2 retained; Antigravity (AI coding workbench) / Codex / Claude Code L2, Cursor L1, generic Skill L0"
         },
         {
-          zh: "21 套 CI 测试同步更新，5 个平台包发布",
-          en: "21 CI test suites kept in sync, five platform packages released"
+          // TODO: 请确认 21 套 CI 测试与 117 项测试的统计口径是否一致
+          zh: "21 套 / 117 项 CI 测试同步更新，5 个平台包发布",
+          en: "21 CI suites (117 tests) kept in sync, five platform packages released"
         }
       ],
       featuredTags: [
@@ -396,12 +395,12 @@ export const SITE = {
         { lv: "L0", nameZh: "通用 Skill", nameEn: "Generic Skill", descZh: "任意宿主", descEn: "Any host", hot: false },
         { lv: "核心", lvEn: "Core", nameZh: "分工契约", nameEn: "Division contract", descZh: "扇出硬顶 10 · auditCap 20", descEn: "Fan-out cap 10 · auditCap 20", hot: false }
       ],
-      indexDescZh: "生命周期 hook 编排引擎：旗舰模型定架构，worker 自主并发扇出（硬顶 10、最高 16，#max-fanout 控件与 auto 升档），动态 auditCap 与高并发防护齐备。最有产品化与对外价值的一件。",
-      indexDescEn: "Lifecycle-hook orchestration engine: flagship sets architecture, workers fan out autonomously (cap 10, max 16, #max-fanout control, auto tier-up), with dynamic auditCap and high-concurrency guards. The most productizable piece here.",
+      indexDescZh: "生命周期 hook 编排引擎：旗舰模型定架构，worker 自主并发扇出（硬顶 10、最高 16，#max-fanout 控件与 auto 升档），动态 auditCap 与高并发防护齐备。",
+      indexDescEn: "Lifecycle-hook orchestration engine: flagship sets architecture, workers fan out autonomously (cap 10, max 16, #max-fanout control, auto tier-up), with dynamic auditCap and high-concurrency guards.",
       indexTags: [
         { zh: "Antigravity / Codex / Claude Code L2", en: "Antigravity / Codex / Claude Code L2" },
         { zh: "Cursor L1", en: "Cursor L1" },
-        { zh: "21 套 CI 测试", en: "21 CI suites" },
+        { zh: "21 套 / 117 项 CI 测试", en: "21 CI suites (117 tests)" },
         { zh: "5 个平台包", en: "5 platform packages" }
       ],
       sheet: {
@@ -413,7 +412,7 @@ export const SITE = {
             "模型自主扇出，默认安全硬顶 10、最高 16；#max-fanout 侧边栏控件（auto/5/8/10/12/16）、PRO_MAX_FANOUT 覆盖与 auto 升档",
             "动态 auditCap（默认 20）、高并发锁、证据队列、Cursor 去重队列与 S1 状态文件防护",
             "分层适配：Antigravity / Codex / Claude Code L2 完整编排，Cursor L1，通用 Skill L0；原生 Orchestrator coexist 与 PostToolUse 自愈",
-            "21 套 CI 测试同步，5 个平台包发布"
+            "21 套 / 117 项 CI 测试同步，5 个平台包发布"
           ],
           stack: ["Node.js ESM", "Lifecycle Hooks", "多宿主适配器", "零第三方依赖"]
         },
@@ -425,7 +424,7 @@ export const SITE = {
             "Model-driven fan-out, default hard cap 10, max 16; #max-fanout sidebar control (auto/5/8/10/12/16), PRO_MAX_FANOUT override, auto tier-up",
             "Dynamic auditCap (default 20), high-concurrency locks, evidence queues, Cursor dedup queue, S1 state-file guards",
             "Layered adapters: Antigravity / Codex / Claude Code at L2, Cursor at L1, generic Skill at L0; native Orchestrator coexistence and PostToolUse self-healing",
-            "21 CI suites in sync, five platform packages released"
+            "21 CI suites (117 tests) in sync, five platform packages released"
           ],
           stack: ["Node.js ESM", "Lifecycle Hooks", "Multi-host adapters", "Zero third-party deps"]
         }
@@ -448,8 +447,8 @@ export const SITE = {
       categoryBadgeEn: "Agent Experience",
       featuredTitleZh: "AGY Guise",
       featuredTitleEn: "AGY Guise",
-      featuredDescZh: "与 Pro-Flash 同属一条 Agent 工具链：一个管编排，一个管体验。Antigravity 零第三方依赖换肤插件，现为 11 套主题、5 款动态场景壁纸实机预览与 41 项配置热更新。",
-      featuredDescEn: "The other half of the same Agent tooling line: Pro-Flash runs orchestration, Guise runs experience. A zero-third-party-dependency theming plugin for Antigravity — 11 themes, 5 dynamic scene wallpapers with live preview, and 41 hot-reloadable options.",
+      featuredDescZh: "与 Pro-Flash 同属一条 Agent 工具链：一个管编排，一个管体验。面向 Antigravity 等 AI 编程工作台的零第三方依赖换肤插件，现支持 11 套主题、5 款动态场景壁纸实机预览与 41 项配置热更新。",
+      featuredDescEn: "The other half of the same Agent tooling line: Pro-Flash runs orchestration, Guise runs experience. A zero-third-party-dependency theming plugin for Antigravity (AI coding workbench) — 11 themes, 5 dynamic scene wallpapers with live preview, and 41 hot-reloadable options.",
       featuredSpecs: [
         {
           zh: "自定义图片壁纸 + WCAG 自适应配色，原生侧边栏面板（含标题防重叠修复），41 项配置热更新",
@@ -464,7 +463,13 @@ export const SITE = {
           en: "5 dynamic scene wallpapers with live preview, WebGL2 light particles and pixel companions, zero third-party dependencies"
         }
       ],
-      featuredTags: [],
+      featuredTags: [
+        { zh: "Node.js ESM", en: "Node.js ESM" },
+        { zh: "WebGL2", en: "WebGL2" },
+        { zh: "WCAG 自适应", en: "WCAG adaptive" },
+        { zh: "热更新配置", en: "Hot-reload config" },
+        { zh: "零第三方依赖", en: "Zero third-party deps" }
+      ],
       featuredCtaZh: "查看详情",
       featuredCtaEn: "Details",
       indexDescZh: "与 Pro-Flash 同线双产品（编排 + 体验）：Antigravity 零依赖换肤，11 套主题、5 款动态壁纸实机预览、自定义图片壁纸 + WCAG 自适应配色、原生侧边栏面板（防重叠修复）与内置一键更新。",
@@ -521,8 +526,8 @@ export const SITE = {
       featuredTitleEn: "Pankin",
       featuredDescZh: "Ubuntu / Wayland 原生桌面效率终端：启动器、剪贴板、划词 AI 超级面板、鼠标手势、FolderJump 与批量重命名，一体成型。",
       featuredDescEn: "A native Ubuntu / Wayland desktop productivity terminal: launcher, clipboard, selection AI panel, mouse gestures, FolderJump, and batch renaming in one piece.",
-      valueZh: "<b>价值判断：</b>完整度最高的桌面产品——不是 demo，而是有测试、有打包、能装进日常工作流的真软件。",
-      valueEn: "<b>The call:</b> the most complete desktop product here — not a demo, but real software with tests, packaging, and a place in a daily workflow.",
+      valueZh: "完整度最高的桌面端作品——不是概念 demo，而是有测试、有打包、能装进日常工作流的原生软件。",
+      valueEn: "My most complete desktop product — not a demo, but native software with tests, packaging, and a place in a daily workflow.",
       featuredSpecs: [
         {
           zh: "v0.5.3 新增原生 Linux 系统托盘、应用内更新器与 Wayland 快捷键修复",
@@ -599,24 +604,20 @@ export const SITE = {
       featuredTitleEn: "EmbedLab",
       featuredDescZh: "HarmonyOS NEXT 原生 ArkUI / ArkTS 嵌入式系统离线学习平台，现代 Bento 风格：34 章精讲、170 道练习、28 张图解，纯本地、无账号、离线可用。",
       featuredDescEn: "A native HarmonyOS NEXT (ArkUI / ArkTS) offline learning platform for embedded systems, in a modern Bento style: 34 chapters, 170 exercises, 28 diagrams — fully local, no account, works offline.",
-      valueZh: "<b>价值判断：</b>12 月 15 日的 UI 2.0 不是换皮——深浅双色零重启切换、浮空液态毛玻璃底栏与全套自研 Canvas 图表落地，内容、练习与进度第一次在同一套仪表盘里闭环。",
-      valueEn: "<b>The call:</b> UI 2.0 (Dec 15) is not a reskin — dual light/dark themes with zero-restart switching, a floating liquid-glass tab bar, and a full set of hand-built Canvas charts bring content, exercises, and progress into one dashboard loop.",
+      valueZh: "12 月 15 日落地的 UI 2.0 并非表面换皮——深浅双色零重启切换、浮空液态毛玻璃底栏与全套自研 Canvas 图表，让内容、练习与进度在同一仪表盘内闭环。",
+      valueEn: "UI 2.0 (Dec 15) is not a surface reskin — dual light/dark themes with zero-restart switching, a floating liquid-glass tab bar, and hand-built Canvas charts close the content, exercise, and progress loop in one dashboard.",
       featuredSpecs: [
         {
           zh: "双主题系统：base / dark 双套 38 组语义颜色资源，跟随系统 / 浅色 / 深色三联微缩预览，零重启切换",
           en: "Dual themes: base/dark sets of 38 semantic color resources, system/light/dark triple mini-previews, zero-restart switching"
         },
         {
-          zh: "Bento 仪表盘首页（暖陶土 Hero + 2×2 瓦片）、浮空毛玻璃 3-Tab 胶囊底栏 + 独立圆形快速搜索钮，bindSheet 半模态纯内存检索 34 章",
-          en: "Bento dashboard home (warm-terracotta hero + 2×2 tiles), floating glass 3-tab capsule bar plus a standalone round quick-search button — bindSheet half-modal, in-memory search across all 34 chapters"
+          zh: "Bento 仪表盘首页、浮空毛玻璃 3-Tab 胶囊底栏与 bindSheet 纯内存检索，全套图表与动效均自研 Canvas（零第三方 UI 库）",
+          en: "Bento dashboard home, floating glass 3-tab capsule bar, and bindSheet in-memory search — all charts and effects hand-built in Canvas with zero third-party UI libraries"
         },
         {
-          zh: "零第三方 UI / 图表 / 图标库：票根缺口斜纹进度条、7 列阶段掌握柱状图、分段圆环图、Apple Wallet 式层叠阶段卡、灵动岛风毛玻璃 Toast，全部自研 Canvas",
-          en: "Zero third-party UI/chart/icon libraries: ticket-notch hatched progress bars, 7-column stage-mastery bars, segmented donut, Apple Wallet-style stacked stage cards, Dynamic Island-style glass toast — all hand-built Canvas"
-        },
-        {
-          zh: "34 套 / 170 道练习（每章 4 选择 + 1 编程思维对照，即点即判）、28 张随包图解全屏 1.0–4.0x 双指缩放；滚到底自动标记已学，进度本地持久化并带自愈",
-          en: "34 exercise sets / 170 questions (4 multiple-choice + 1 programming-thinking comparison per chapter, instant grading), 28 bundled diagrams with 1.0–4.0x fullscreen pinch zoom; scroll-to-bottom auto-marks chapters learned, progress persists locally and self-heals"
+          zh: "34 章精讲、170 道即点即判练习与 28 张高清图解（支持 1.0–4.0x 缩放）；滚到底自动标记已学，进度本地持久化并带自愈",
+          en: "34 chapters, 170 instant-graded exercises, and 28 high-res diagrams (1.0–4.0x zoom); scroll-to-bottom auto-marks learned with self-healing local persistence"
         }
       ],
       featuredTags: [
@@ -699,7 +700,13 @@ export const SITE = {
           en: "Honest boundary: GNOME blur and similar capabilities remain platform-limited"
         }
       ],
-      featuredTags: [],
+      featuredTags: [
+        { zh: "QML / Qt", en: "QML / Qt" },
+        { zh: "Niri / GNOME", en: "Niri / GNOME" },
+        { zh: "D-Bus 桥接", en: "D-Bus bridge" },
+        { zh: "Nix", en: "Nix" },
+        { zh: "视觉门禁", en: "Visual gates" }
+      ],
       featuredCtaZh: "查看详情",
       featuredCtaEn: "Details",
       indexDescZh: "Niri / GNOME 双后端桌面 shell，已正式发布：Ayatana 托盘桥接、i18n 中文、启动去重、Matugen 取色与视觉门禁，债务棘轮 stub 47 → 27。GNOME 模糊等能力受平台限制。",
@@ -1126,7 +1133,6 @@ export const SITE = {
 
   ui: {
     zh: {
-      details: "详情",
       readNote: "阅读全文",
       highlights: "架构拆解",
       stack: "技术栈",
@@ -1146,7 +1152,6 @@ export const SITE = {
       title: "Deng Kangpu — 中山大学深圳校区 · 系统工程与开源"
     },
     en: {
-      details: "Details",
       readNote: "Read the note",
       highlights: "Architecture breakdown",
       stack: "Tech stack",
@@ -1164,10 +1169,6 @@ export const SITE = {
       openMenu: "Open menu",
       closeMenu: "Close menu",
       title: "Deng Kangpu — Sun Yat-sen University (Shenzhen) · Systems & Open Source"
-    },
-    zoomImage: {
-      zh: "放大查看",
-      en: "Enlarge"
     }
   }
 };

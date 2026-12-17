@@ -110,14 +110,16 @@ export function renderHtml({ site, css, js, mode, assets }) {
   const avatarUrl = `${siteUrl}/assets/avatar.jpg`;
 
   const avatarImg = (alt, lazy = false, extraAttrs = "") => {
+    const hasDims = /\bwidth=/.test(extraAttrs) && /\bheight=/.test(extraAttrs);
+    const dimsAttr = hasDims ? "" : ' width="403" height="403"';
     if (isStandalone) {
-      return `<img data-avatar alt="${esc(alt)}"${extraAttrs ? " " + extraAttrs : ""}>`;
+      return `<img data-avatar alt="${esc(alt)}"${dimsAttr}${extraAttrs ? " " + extraAttrs : ""}>`;
     }
-    return `<img src="assets/avatar.jpg" data-avatar alt="${esc(alt)}"${lazy ? ' loading="lazy" decoding="async"' : ""}${extraAttrs ? " " + extraAttrs : ""}>`;
+    return `<img src="assets/avatar.jpg" data-avatar alt="${esc(alt)}"${lazy ? ' loading="lazy" decoding="async"' : ""}${dimsAttr}${extraAttrs ? " " + extraAttrs : ""}>`;
   };
 
   const firstGallery = site.gallery[0];
-  const stageImgAttr = isStandalone ? 'decoding="async"' : `src="${esc(firstGallery.asset)}" decoding="async"`;
+  const stageImgAttr = isStandalone ? 'loading="lazy" decoding="async"' : `src="${esc(firstGallery.asset)}" loading="lazy" decoding="async"`;
   const lbImgAttr = isStandalone ? 'decoding="async"' : `src="${esc(firstGallery.asset)}" decoding="async"`;
 
   const projectsList = site.projects;
@@ -171,6 +173,22 @@ export function renderHtml({ site, css, js, mode, assets }) {
     ? `<style>\n${css}\n</style>`
     : `<link rel="stylesheet" href="./styles.css">`;
 
+  const pickRuntimeUi = (u = {}) => ({
+    readNote: u.readNote,
+    highlights: u.highlights,
+    stack: u.stack,
+    clone: u.clone,
+    copy: u.copy,
+    copied: u.copied,
+    openRepo: u.openRepo,
+    close: u.close,
+    copyFail: u.copyFail,
+    mailCopied: u.mailCopied,
+    openMenu: u.openMenu,
+    closeMenu: u.closeMenu,
+    title: u.title,
+  });
+
   const runtime = {
     GALLERY: site.gallery.map((g) => ({
       src: isStandalone ? assets.byName[g.asset] : g.asset,
@@ -181,7 +199,10 @@ export function renderHtml({ site, css, js, mode, assets }) {
     NOTES: site.notes,
     USES: site.uses,
     PROJECTS: projectsMap,
-    UI: site.ui,
+    UI: {
+      zh: pickRuntimeUi(site.ui?.zh),
+      en: pickRuntimeUi(site.ui?.en),
+    },
     STANDALONE: isStandalone,
   };
 
@@ -201,9 +222,13 @@ export function renderHtml({ site, css, js, mode, assets }) {
   }
 
   const updatesHtml = site.updates
-    .map((u) => {
+    .map((u, idx) => {
       const tagAttr = u.tagEn !== u.tagZh ? ` data-en="${esc(u.tagEn)}"` : "";
       const titleAttr = u.titleEn !== u.titleZh ? ` data-en="${esc(u.titleEn)}"` : "";
+      const itemClasses = [];
+      if (u.hot) itemClasses.push("hot");
+      if (idx >= 5) itemClasses.push("tl-extra");
+      const classAttr = itemClasses.length ? ` class="${itemClasses.join(" ")}"` : "";
       const linksHtml =
         u.links.length > 1
           ? `        <span>\n${u.links
@@ -218,7 +243,7 @@ export function renderHtml({ site, css, js, mode, assets }) {
               .join("\n")}\n        </span>`
           : `        <a class="go" href="${esc(u.links[0].url)}" target="_blank" rel="noopener noreferrer"><span data-en="${esc(u.links[0].labelEn)}">${esc(u.links[0].labelZh)}</span><span class="chev"></span></a>`;
 
-      return `      <li${u.hot ? ' class="hot"' : ""}>
+      return `      <li${classAttr}>
         <time datetime="${esc(u.date)}">${esc(u.date)}</time>
         <div>
           <h3><span${titleAttr}>${esc(u.titleZh)}</span> <span class="status${u.hot ? "" : " gray"}"${tagAttr}>${esc(u.tagZh)}</span></h3>
@@ -279,7 +304,10 @@ ${linksHtml}
 <meta property="og:title" content="${esc(meta.titleZh)}">
 <meta property="og:description" content="${esc(meta.descZh)}">
 <meta property="og:image" content="${esc(ogCoverUrl)}">
-<meta name="twitter:card" content="summary">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="${esc(meta.titleZh)}">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="${esc(meta.titleZh)}">
 <meta name="twitter:description" content="${esc(meta.descZh)}">
 <meta name="twitter:image" content="${esc(ogCoverUrl)}">
@@ -386,28 +414,15 @@ ${about.chips
           <div class="now-head"><span class="now-badge" data-en="${esc(about.nowBadgeEn)}">${esc(about.nowBadgeZh)}</span><span class="now-date">${esc(about.nowDate)}</span></div>
           <ul>
 ${about.nowItems.map((item) => `            <li data-en="${esc(item.en)}">${esc(item.zh)}</li>`).join("\n")}
+            <!-- TODO: 请填写真实信息 -->
+            <li data-en="Grade &amp; Major: [TBD, e.g. Class of 202x · Computer Science / Engineering]">年级与专业方向：[待填写，如 202x 届本科 / 硕士 · 计算机相关专业]</li>
+            <!-- TODO: 请填写真实信息 -->
+            <li data-en="Internship Availability: [TBD, e.g. From Month 202x · x months · Shenzhen / Remote]">可实习时间与地点：[待填写，如 202x 年 x 月起 · 可实习 x 个月 · 深圳 / 远程]</li>
           </ul>
           <div class="now-foot"><span data-en="${esc(about.locationEn)}">${esc(about.locationZh)}</span><b data-en="${esc(about.nowNoteEn)}">${esc(about.nowNoteZh)}</b></div>
         </div>
       </div>
     </div>
-  </div>
-</section>
-
-<!-- 最近在做 -->
-<section class="sec timeline-sec" id="updates">
-  <div class="wrap">
-    <div class="sec-head">
-      <div class="rv">
-        <p class="eyebrow" data-en="RECENT WORK">最近在做</p>
-        <h2 data-en="Shipping, continuously.">持续出货中。</h2>
-        <p data-en="Release history from the last three months — every version number comes with a real mechanism change behind it.">近三个月的发布记录，版本号后面都有真实的机制变化。</p>
-      </div>
-      <a class="more" href="#featured"><span data-en="See featured projects">看精选项目</span><span class="chev"></span></a>
-    </div>
-    <ol class="tl">
-${updatesHtml}
-    </ol>
   </div>
 </section>
 
@@ -418,7 +433,7 @@ ${updatesHtml}
       <div class="rv">
         <p class="eyebrow" data-en="FEATURED PROJECTS">精选项目</p>
         <h2 data-en="Start with these five.">先看这五件。</h2>
-        <p data-en="Same order as the full index below, ranked by product value and completeness. Open any card for the architecture breakdown and clone command.">与下方全部项目索引同序，按产品化价值与完成度排序。点开任意卡片可看架构拆解与克隆命令。</p>
+        <p data-en="Five representative projects spanning AI Agent orchestration and experience, Linux desktop tooling, a native HarmonyOS NEXT app, and a desktop shell. Open any card for the architecture breakdown and clone command.">覆盖 AI Agent 编排与体验、Linux 桌面终端、HarmonyOS NEXT 原生应用与桌面 Shell 五个方向。点开任意卡片可看架构拆解与克隆命令。</p>
       </div>
       <a class="more" href="#projects"><span data-en="All 8 projects">全部 8 个项目</span><span class="chev"></span></a>
     </div>
@@ -447,17 +462,37 @@ ${featuredHtmlParts.join("\n\n")}
       </div>
       <div class="stage-cap">
         <div>
-          <h3 id="stageTitle"></h3>
-          <p id="stageDesc"></p>
+          <h3 id="stageTitle">${esc(firstGallery.zh.t)}</h3>
+          <p id="stageDesc">${esc(firstGallery.zh.d)}</p>
         </div>
         <div class="stage-nav">
-          <span class="stage-count" id="stageCount" aria-live="polite"></span>
+          <span class="stage-count" id="stageCount" aria-live="polite">1 / ${site.gallery.length}</span>
           <button type="button" class="round-btn prev" id="stagePrev" aria-label="${esc(uiZh.prev)}" data-en-aria="${esc(uiEn.prev)}"><span class="chev"></span></button>
           <button type="button" class="round-btn" id="stageNext" aria-label="${esc(uiZh.next)}" data-en-aria="${esc(uiEn.next)}"><span class="chev"></span></button>
         </div>
       </div>
     </div>
     <div class="thumbs" id="stageThumbs" aria-label="画廊缩略图" data-en-aria="Gallery thumbnails"></div>
+    </div>
+  </div>
+</section>
+
+<!-- 最近在做 -->
+<section class="sec timeline-sec" id="updates">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="rv">
+        <p class="eyebrow" data-en="RECENT WORK">最近在做</p>
+        <h2 data-en="Shipping, continuously.">持续出货中。</h2>
+        <p data-en="Release history from the last three months — every version number comes with a real mechanism change behind it.">近三个月的发布记录，版本号后面都有真实的机制变化。</p>
+      </div>
+      <a class="more" href="#notes"><span data-en="Read architecture notes">看架构笔记</span><span class="chev"></span></a>
+    </div>
+    <ol class="tl" id="updatesTimeline">
+${updatesHtml}
+    </ol>
+    <div class="tl-toggle-wrap" id="tlToggleWrap" hidden>
+      <button type="button" class="tl-toggle" id="tlToggle" aria-expanded="false" aria-controls="updatesTimeline"></button>
     </div>
   </div>
 </section>
@@ -549,7 +584,7 @@ ${contact.tags.map((t) => `        <span data-en="${esc(t.en)}">${esc(t.zh)}</sp
         <a class="btn btn-lg" href="mailto:${esc(meta.email)}" data-en="${esc(contact.sendBtnEn)}">${esc(contact.sendBtnZh)}</a>
         <button type="button" class="btn btn-lg btn-light" id="copyEmail" data-email="${esc(meta.email)}" data-en="${esc(contact.copyBtnEn)}">${esc(contact.copyBtnZh)}</button>
         <a class="btn btn-lg btn-ghost" href="${esc(meta.githubUrl)}" target="_blank" rel="noopener noreferrer"><span data-en="${esc(contact.githubBtnEn)}">${esc(contact.githubBtnZh)}</span><span class="chev"></span></a>
-        <button type="button" class="btn btn-lg btn-ghost" id="printResumeBtn" data-en="${esc(contact.printBtnEn)}">${esc(contact.printBtnZh)}</button>
+        <button type="button" class="btn btn-lg btn-ghost" id="printResumeBtn" data-en="${esc(contact.printBtnEn)}">${esc(contact.printBtnZh)}</button>${isStandalone ? "" : '\n        <!-- TODO: 放入 assets/resume.pdf 后取消下方注释即可启用下载一页式简历按钮 -->\n        <!-- <a class="btn btn-lg btn-ghost" href="assets/resume.pdf" download data-en="Download 1-page Resume (PDF)">下载一页式简历 (PDF)</a> -->'}
       </div>
       <p class="copy-note" id="copyNote" aria-live="polite"></p>
     </div>
@@ -559,7 +594,7 @@ ${contact.tags.map((t) => `        <span data-en="${esc(t.en)}">${esc(t.zh)}</sp
 
 <footer>
   <div class="wrap">
-    <p class="foot-note" data-en="Facts verified ${esc(meta.verifiedDate)} against each repository’s code, version files, and releases (where READMEs lag, code wins). In-progress work and platform limits are labeled as such.">信息核查于 ${esc(meta.verifiedDate)}，依据各仓库的代码、版本文件与 Release（README 滞后处以代码为准）。进行中与受平台限制的边界已在文中如实标注。</p>
+    <p class="foot-note" data-en="Versions and metrics are synced from each repository’s latest code and releases (updated ${esc(meta.verifiedDate)}). In-progress work and platform limits are noted as such.">项目版本与数据同步自各仓库最新代码与 Release（更新于 ${esc(meta.verifiedDate)}）。进行中项目与受平台限制的边界已在文中如实标注。</p>
     <div class="foot-cols">
       <div>
         <div class="foot-brand">${avatarImg("", true)}${esc(meta.author)}</div>
@@ -600,7 +635,7 @@ ${footerMore.map((p) => `          <li><a href="${esc(p.url)}" target="_blank" r
 <!-- 项目 / 笔记弹窗 -->
 <div class="overlay" id="sheetOverlay" role="dialog" aria-modal="true" aria-labelledby="sheetTitle" hidden>
   <div class="sheet" id="sheetBox">
-    <button type="button" class="close" id="sheetClose" aria-label="${esc(uiZh.close)}">✕</button>
+    <button type="button" class="close" id="sheetClose" aria-label="${esc(uiZh.close)}" data-en-aria="${esc(uiEn.close)}">✕</button>
     <div id="sheetContent"></div>
   </div>
 </div>
