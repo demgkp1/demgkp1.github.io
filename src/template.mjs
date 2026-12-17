@@ -354,7 +354,7 @@ ${site.nav
 ${hero.lines.map((l) => `      <span data-en="${esc(l.en)}">${esc(l.zh)}</span>`).join("")}
     </div>
 
-    <div class="orch" aria-label="Pro-Flash Orchestrator 编排示意" data-en-aria="Pro-Flash Orchestrator diagram">
+    <div class="orch" aria-label="BatonHook 编排示意" data-en-aria="BatonHook diagram">
       <div class="orch-bar"><i></i><i></i><i></i><span>${esc(orch.barTitle)}</span></div>
       <div class="orch-flow">
         <div class="node"><small data-en="${esc(orch.flagship.tagEn)}">${esc(orch.flagship.tagZh)}</small><b data-en="${esc(orch.flagship.titleEn)}">${esc(orch.flagship.titleZh)}</b><p data-en="${esc(orch.flagship.descEn)}">${esc(orch.flagship.descZh)}</p></div>

@@ -42,8 +42,8 @@ export const SITE = {
       { zh: "视觉架构研究", en: "Vision Architecture Research" }
     ],
     orch: {
-      barTitle: "pro-flash-orchestrator — lifecycle hooks",
-      projectId: "pro-flash-orchestrator",
+      barTitle: "BatonHook — lifecycle hooks",
+      projectId: "BatonHook",
       ctaZh: "代表作示意 · 查看详情",
       ctaEn: "Featured work · Details",
       flagship: {
@@ -78,8 +78,8 @@ export const SITE = {
         }
       ],
       foot: {
-        ver: "v0.9.2",
-        date: "2026-12-15",
+        ver: "v1.0.0",
+        date: "2026-12-17",
         capZh: "模型自主并发扇出 · 安全硬顶 10（最高 16）",
         capEn: "Model-driven fan-out · safety hard cap 10 (max 16)",
         pkgZh: "5 个平台包",
@@ -96,7 +96,7 @@ export const SITE = {
     },
     {
       value: "670+",
-      zh: "自动化测试与校验（Pankin 459 · Pro-Flash 117 · EmbedLab 94）",
+      zh: "自动化测试与校验（Pankin 459 · BatonHook 117 · EmbedLab 94）",
       en: "Automated tests & checks across projects"
     },
     {
@@ -139,8 +139,8 @@ export const SITE = {
     nowDate: "2026.12",
     nowItems: [
       {
-        zh: "持续演进 pro-flash-orchestrator（v0.9.2）与 antigravity-guise（v0.2.2），完善多 IDE 适配器与零依赖体验。",
-        en: "Iterating on pro-flash-orchestrator (v0.9.2) and antigravity-guise (v0.2.2): multi-IDE adapters and a zero-dependency experience."
+        zh: "持续演进 BatonHook（v1.0.0，原 pro-flash-orchestrator）与 antigravity-guise（v0.2.2），完善多 IDE 适配器与零依赖体验。",
+        en: "Iterating on BatonHook (v1.0.0, formerly pro-flash-orchestrator) and antigravity-guise (v0.2.2): multi-IDE adapters and a zero-dependency experience."
       },
       {
         zh: "维护 Pankin（v0.5.3）现代 Linux 桌面效率终端与 Ubuntu-Quickshell（v1.1.0）双后端桌面外壳。",
@@ -159,6 +159,19 @@ export const SITE = {
 
   updates: [
     {
+      date: "2026-12-17",
+      hot: true,
+      tagZh: "v1.0.0",
+      tagEn: "v1.0.0",
+      titleZh: "BatonHook",
+      titleEn: "BatonHook",
+      descZh: "原 pro-flash-orchestrator 正式更名为 BatonHook 并发布 v1.0.0：统一 BATON_* 环境变量前缀（向下兼容 PRO_* / ARGON_*）、规范化 /baton 技能、跨受护平台自动迁移历史配置，并换用 1.96 KB 纯矢量 Logo。",
+      descEn: "pro-flash-orchestrator is officially renamed to BatonHook with v1.0.0: unified BATON_* env prefix (backward-compatible with PRO_* / ARGON_*), canonical /baton skill, automatic legacy migration across guarded platforms, and a 1.96 KB pure-vector logo.",
+      links: [
+        { labelZh: "仓库", labelEn: "Repo", url: "https://github.com/demgkp1/BatonHook", projectId: "BatonHook" }
+      ]
+    },
+    {
       date: "2026-12-16",
       hot: true,
       tagZh: "v0.2.2",
@@ -176,12 +189,12 @@ export const SITE = {
       hot: true,
       tagZh: "v0.9.2",
       tagEn: "v0.9.2",
-      titleZh: "Pro-Flash Orchestrator",
-      titleEn: "Pro-Flash Orchestrator",
+      titleZh: "Pro-Flash Orchestrator（现 BatonHook）",
+      titleEn: "Pro-Flash Orchestrator (now BatonHook)",
       descZh: "模型自主并发扇出，安全硬顶 10（最高 16），侧边栏 #max-fanout 控件与 auto 升档。",
       descEn: "Model-driven concurrent fan-out with a safety hard cap of 10 (max 16), the #max-fanout sidebar control, and auto tier-up.",
       links: [
-        { labelZh: "仓库", labelEn: "Repo", url: "https://github.com/demgkp1/pro-flash-orchestrator", projectId: "pro-flash-orchestrator" }
+        { labelZh: "仓库", labelEn: "Repo", url: "https://github.com/demgkp1/BatonHook", projectId: "BatonHook" }
       ]
     },
     {
@@ -202,12 +215,12 @@ export const SITE = {
       hot: false,
       tagZh: "v0.9.1 Release",
       tagEn: "v0.9.1 Release",
-      titleZh: "Pro-Flash Orchestrator",
-      titleEn: "Pro-Flash Orchestrator",
+      titleZh: "Pro-Flash Orchestrator（现 BatonHook）",
+      titleEn: "Pro-Flash Orchestrator (now BatonHook)",
       descZh: "原生 Orchestrator coexist、PostToolUse 自愈、ROI 面板，5 个平台包正式发布。",
       descEn: "Native Orchestrator coexistence, PostToolUse self-healing, ROI panel, and five platform packages formally released.",
       links: [
-        { labelZh: "仓库", labelEn: "Repo", url: "https://github.com/demgkp1/pro-flash-orchestrator", projectId: "pro-flash-orchestrator" }
+        { labelZh: "仓库", labelEn: "Repo", url: "https://github.com/demgkp1/BatonHook", projectId: "BatonHook" }
       ]
     },
     {
@@ -300,8 +313,8 @@ export const SITE = {
       titleEn: "Physical constraints over soft prompts",
       descZh: "能用机制强制的，不靠自觉。分工写在提示词里只是请求，写进 hook 里才是规则。",
       descEn: "What a mechanism can enforce should never rely on goodwill. Division of labor in a prompt is a request; in a hook, it is a rule.",
-      proofZh: "证据：<a href=\"https://github.com/demgkp1/pro-flash-orchestrator\" target=\"_blank\" rel=\"noopener\">Pro-Flash Orchestrator</a> 用生命周期 hook 做物理守门——读写限额、文件互斥、熔断与扇出硬顶，不靠 prompt 自觉。",
-      proofEn: "Evidence: <a href=\"https://github.com/demgkp1/pro-flash-orchestrator\" target=\"_blank\" rel=\"noopener\">Pro-Flash Orchestrator</a> guards physically via lifecycle hooks — read/write quotas, file mutexes, circuit breaking, and the fan-out hard cap, not prompt discipline."
+      proofZh: "证据：<a href=\"https://github.com/demgkp1/BatonHook\" target=\"_blank\" rel=\"noopener\">BatonHook</a> 用生命周期 hook 做物理守门——读写限额、文件互斥、熔断与扇出硬顶，不靠 prompt 自觉。",
+      proofEn: "Evidence: <a href=\"https://github.com/demgkp1/BatonHook\" target=\"_blank\" rel=\"noopener\">BatonHook</a> guards physically via lifecycle hooks — read/write quotas, file mutexes, circuit breaking, and the fan-out hard cap, not prompt discipline."
     },
     {
       num: "02",
@@ -340,43 +353,42 @@ export const SITE = {
 
   projects: [
     {
-      id: "pro-flash-orchestrator",
+      id: "BatonHook",
       num: "01",
-      name: "Pro-Flash Orchestrator",
-      url: "https://github.com/demgkp1/pro-flash-orchestrator",
+      name: "BatonHook",
+      url: "https://github.com/demgkp1/BatonHook",
       cats: "agent",
       featured: true,
       featuredTheme: "wide",
       footerGroup: "featured",
-      version: "v0.9.2",
-      date: "2026-12-15",
+      version: "v1.0.0",
+      date: "2026-12-17",
       badgeZh: "01 · 旗舰",
       badgeEn: "01 · Flagship",
       categoryBadgeZh: "AI Agent 工具链",
       categoryBadgeEn: "AI Agent Tooling",
-      featuredTitleZh: "Pro-Flash Orchestrator",
-      featuredTitleEn: "Pro-Flash Orchestrator",
+      featuredTitleZh: "BatonHook",
+      featuredTitleEn: "BatonHook",
       featuredDescZh: "生命周期 hook 编排引擎：旗舰模型做架构与基准实现，轻量 worker 并发扇出做探索、外围与测试——并发度由模型自主决定，但被安全硬顶锁住。",
       featuredDescEn: "A lifecycle-hook orchestration engine: the flagship model owns architecture and reference code while lightweight workers fan out concurrently for exploration, peripheral work, and tests — concurrency decided by the model, locked by a safety hard cap.",
-      valueZh: "解决多智能体协作中的配额耗尽与上下文退化；v0.9.2 把「并发多少」从经验猜测变成有硬顶、有控件、有审计上限的工程机制。",
-      valueEn: "Tames quota exhaustion and context decay in multi-agent workflows; v0.9.2 turns “how much concurrency” from guesswork into an engineering mechanism with a hard cap, a control, and an audit ceiling.",
+      valueZh: "解决多智能体协作中的配额耗尽与上下文退化；v1.0.0（原 pro-flash-orchestrator）统一 BATON_* 环境变量与 /baton 技能并支持跨平台自动迁移，把「并发多少」变成有硬顶、有控件、有审计上限的工程机制。",
+      valueEn: "Tames quota exhaustion and context decay in multi-agent workflows; v1.0.0 (formerly pro-flash-orchestrator) unifies BATON_* env vars, the /baton skill, and automatic legacy migration while turning “how much concurrency” into an engineering mechanism with a hard cap, a control, and an audit ceiling.",
       featuredSpecs: [
         {
-          zh: "模型自主并发扇出，默认安全硬顶 10、最高 16；侧边栏 #max-fanout 分段控件（auto/5/8/10/12/16）与 PRO_MAX_FANOUT 覆盖，auto 档位批次自动升档",
-          en: "Model-driven fan-out, default safety hard cap 10, max 16; #max-fanout sidebar control (auto/5/8/10/12/16) with PRO_MAX_FANOUT override and auto tier-up"
+          zh: "模型自主并发扇出，默认安全硬顶 10、最高 16；侧边栏 #max-fanout 控件与 BATON_MAX_FANOUT 覆盖，auto 档位批次自动升档",
+          en: "Model-driven fan-out, default safety hard cap 10, max 16; #max-fanout sidebar control with BATON_MAX_FANOUT override and auto tier-up"
         },
         {
-          zh: "动态 auditCap（默认 20）；高并发锁、证据队列、Cursor 去重队列与 S1 状态文件防护",
-          en: "Dynamic auditCap (default 20); high-concurrency locks, evidence queues, Cursor dedup queue, S1 state-file guards"
+          zh: "动态 auditCap（默认 20）；batchFileClaims 文件互斥、build.lock、BATON_THRASH_LIMIT=3 熔断与 S1 状态文件防护",
+          en: "Dynamic auditCap (default 20); batchFileClaims file mutexes, build.lock, BATON_THRASH_LIMIT=3 breaker, S1 state-file guards"
         },
         {
-          zh: "v0.9.1 的原生 Orchestrator coexist、PostToolUse 自愈、ROI 面板与 Claude L2 保留；Antigravity（AI 编程工作台）/ Codex / Claude Code L2、Cursor L1、通用 Skill L0",
-          en: "v0.9.1 native Orchestrator coexistence, PostToolUse self-healing, ROI panel, Claude L2 retained; Antigravity (AI coding workbench) / Codex / Claude Code L2, Cursor L1, generic Skill L0"
+          zh: "v1.0.0 统一 BATON_* > PRO_* > ARGON_* 环境变量与 /baton 技能（保留 /flash-dev），支持 Antigravity / Claude Code / Codex L2、Cursor L1、通用 Skill L0 跨平台自动迁移与 PostToolUse 自愈",
+          en: "v1.0.0 unifies BATON_* > PRO_* > ARGON_* env precedence and /baton skill (/flash-dev alias retained), with automatic legacy migration across Antigravity / Claude Code / Codex L2, Cursor L1, generic Skill L0, and PostToolUse self-healing"
         },
         {
-          // TODO: 请确认 21 套 CI 测试与 117 项测试的统计口径是否一致
-          zh: "21 套 / 117 项 CI 测试同步更新，5 个平台包发布",
-          en: "21 CI suites (117 tests) kept in sync, five platform packages released"
+          zh: "117 项自检 / Doctor 全绿（117/117 Passed），5 个平台包发布与 1.96 KB 纯矢量 Logo",
+          en: "Doctor v1.0.0: 117/117 Passed, five platform packages released, and a 1.96 KB pure-vector logo"
         }
       ],
       featuredTags: [
@@ -395,36 +407,36 @@ export const SITE = {
         { lv: "L0", nameZh: "通用 Skill", nameEn: "Generic Skill", descZh: "任意宿主", descEn: "Any host", hot: false },
         { lv: "核心", lvEn: "Core", nameZh: "分工契约", nameEn: "Division contract", descZh: "扇出硬顶 10 · auditCap 20", descEn: "Fan-out cap 10 · auditCap 20", hot: false }
       ],
-      indexDescZh: "生命周期 hook 编排引擎：旗舰模型定架构，worker 自主并发扇出（硬顶 10、最高 16，#max-fanout 控件与 auto 升档），动态 auditCap 与高并发防护齐备。",
-      indexDescEn: "Lifecycle-hook orchestration engine: flagship sets architecture, workers fan out autonomously (cap 10, max 16, #max-fanout control, auto tier-up), with dynamic auditCap and high-concurrency guards.",
+      indexDescZh: "生命周期 hook 编排引擎（原 pro-flash-orchestrator）：旗舰模型定架构，worker 自主并发扇出（硬顶 10、最高 16，#max-fanout 控件与 auto 升档），统一 BATON_* 前缀与 /baton 技能，动态 auditCap 与高并发防护齐备。",
+      indexDescEn: "Lifecycle-hook orchestration engine (formerly pro-flash-orchestrator): flagship sets architecture, workers fan out autonomously (cap 10, max 16, #max-fanout control, auto tier-up), unified BATON_* prefix & /baton skill, with dynamic auditCap and high-concurrency guards.",
       indexTags: [
         { zh: "Antigravity / Codex / Claude Code L2", en: "Antigravity / Codex / Claude Code L2" },
         { zh: "Cursor L1", en: "Cursor L1" },
-        { zh: "21 套 / 117 项 CI 测试", en: "21 CI suites (117 tests)" },
+        { zh: "117/117 Doctor 全绿", en: "117/117 Doctor passed" },
         { zh: "5 个平台包", en: "5 platform packages" }
       ],
       sheet: {
         zh: {
-          meta: "v0.9.2 · 2026-12-15 · AI Agent 工具链",
-          summary: "生命周期 hook 编排引擎：旗舰模型定架构与基准实现，轻量 worker 并发扇出。并发度由模型自主决定，但被安全硬顶与审计上限锁住——这是把「并发多少」从拍脑袋变成工程问题的关键一步。",
+          meta: "v1.0.0 · 2026-12-17 · AI Agent 工具链",
+          summary: "生命周期 hook 编排引擎（v1.0.0 由 pro-flash-orchestrator 更名）：旗舰模型定架构与基准实现，轻量 worker 并发扇出。并发度由模型自主决定，但被安全硬顶与审计上限锁住——统一 BATON_* 前缀与 /baton 技能，支持跨平台自动迁移。",
           points: [
-            "四段生命周期钩子（SessionStart / PreInvocation / PreToolUse / PostToolUse）物理守门：batchFileClaims 文件互斥、build.lock 串行、读写配额与熔断",
-            "模型自主扇出，默认安全硬顶 10、最高 16；#max-fanout 侧边栏控件（auto/5/8/10/12/16）、PRO_MAX_FANOUT 覆盖与 auto 升档",
-            "动态 auditCap（默认 20）、高并发锁、证据队列、Cursor 去重队列与 S1 状态文件防护",
-            "分层适配：Antigravity / Codex / Claude Code L2 完整编排，Cursor L1，通用 Skill L0；原生 Orchestrator coexist 与 PostToolUse 自愈",
-            "21 套 / 117 项 CI 测试同步，5 个平台包发布"
+            "四段生命周期钩子（SessionStart / PreInvocation / PreToolUse / PostToolUse）物理守门：batchFileClaims 文件互斥、build.lock 串行、读写配额与 BATON_THRASH_LIMIT=3 熔断",
+            "模型自主扇出，默认安全硬顶 10、最高 16；#max-fanout 侧边栏控件（auto/5/8/10/12/16）、BATON_MAX_FANOUT 覆盖与 auto 升档",
+            "动态 auditCap（默认 20）、BATON_* > PRO_* > ARGON_* 环境变量兼容、/baton 规范技能（保留 /flash-dev 别名）与 1.96 KB 纯矢量 Logo",
+            "分层适配与自动迁移：Antigravity / Codex / Claude Code L2 完整编排，Cursor L1，通用 Skill L0；原生 Orchestrator coexist 与 PostToolUse 自愈",
+            "117 项自检 / Doctor 全绿（117/117 Passed），5 个平台包发布"
           ],
           stack: ["Node.js ESM", "Lifecycle Hooks", "多宿主适配器", "零第三方依赖"]
         },
         en: {
-          meta: "v0.9.2 · 2026-12-15 · AI Agent Tooling",
-          summary: "A lifecycle-hook orchestration engine: the flagship model owns architecture and reference code while lightweight workers fan out concurrently. Concurrency is model-chosen but locked by a safety hard cap and audit ceiling — turning “how much concurrency” into an engineering problem.",
+          meta: "v1.0.0 · 2026-12-17 · AI Agent Tooling",
+          summary: "A lifecycle-hook orchestration engine (renamed from pro-flash-orchestrator in v1.0.0): the flagship model owns architecture and reference code while lightweight workers fan out concurrently. Concurrency is model-chosen but locked by a safety hard cap and audit ceiling, with unified BATON_* env vars, /baton skill, and automatic legacy migration.",
           points: [
-            "Four lifecycle hooks (SessionStart / PreInvocation / PreToolUse / PostToolUse) enforce physically: batchFileClaims file mutexes, build.lock serialization, read/write quotas, circuit breaking",
-            "Model-driven fan-out, default hard cap 10, max 16; #max-fanout sidebar control (auto/5/8/10/12/16), PRO_MAX_FANOUT override, auto tier-up",
-            "Dynamic auditCap (default 20), high-concurrency locks, evidence queues, Cursor dedup queue, S1 state-file guards",
-            "Layered adapters: Antigravity / Codex / Claude Code at L2, Cursor at L1, generic Skill at L0; native Orchestrator coexistence and PostToolUse self-healing",
-            "21 CI suites (117 tests) in sync, five platform packages released"
+            "Four lifecycle hooks (SessionStart / PreInvocation / PreToolUse / PostToolUse) enforce physically: batchFileClaims file mutexes, build.lock serialization, read/write quotas, and BATON_THRASH_LIMIT=3 circuit breaking",
+            "Model-driven fan-out, default hard cap 10, max 16; #max-fanout sidebar control (auto/5/8/10/12/16), BATON_MAX_FANOUT override, auto tier-up",
+            "Dynamic auditCap (default 20), BATON_* > PRO_* > ARGON_* env precedence, canonical /baton skill (/flash-dev alias retained), and 1.96 KB pure-vector logo",
+            "Layered adapters & auto-migration: Antigravity / Codex / Claude Code at L2, Cursor at L1, generic Skill at L0; native Orchestrator coexistence and PostToolUse self-healing",
+            "Doctor v1.0.0: 117/117 Passed, five platform packages released"
           ],
           stack: ["Node.js ESM", "Lifecycle Hooks", "Multi-host adapters", "Zero third-party deps"]
         }
@@ -447,8 +459,8 @@ export const SITE = {
       categoryBadgeEn: "Agent Experience",
       featuredTitleZh: "AGY Guise",
       featuredTitleEn: "AGY Guise",
-      featuredDescZh: "与 Pro-Flash 同属一条 Agent 工具链：一个管编排，一个管体验。面向 Antigravity 等 AI 编程工作台的零第三方依赖换肤插件，现支持 11 套主题、5 款动态场景壁纸实机预览与 41 项配置热更新。",
-      featuredDescEn: "The other half of the same Agent tooling line: Pro-Flash runs orchestration, Guise runs experience. A zero-third-party-dependency theming plugin for Antigravity (AI coding workbench) — 11 themes, 5 dynamic scene wallpapers with live preview, and 41 hot-reloadable options.",
+      featuredDescZh: "与 BatonHook 同属一条 Agent 工具链：一个管编排，一个管体验。面向 Antigravity 等 AI 编程工作台的零第三方依赖换肤插件，现支持 11 套主题、5 款动态场景壁纸实机预览与 41 项配置热更新。",
+      featuredDescEn: "The other half of the same Agent tooling line: BatonHook runs orchestration, Guise runs experience. A zero-third-party-dependency theming plugin for Antigravity (AI coding workbench) — 11 themes, 5 dynamic scene wallpapers with live preview, and 41 hot-reloadable options.",
       featuredSpecs: [
         {
           zh: "自定义图片壁纸 + WCAG 自适应配色，原生侧边栏面板（含标题防重叠修复），41 项配置热更新",
@@ -472,7 +484,7 @@ export const SITE = {
       ],
       featuredCtaZh: "查看详情",
       featuredCtaEn: "Details",
-      indexDescZh: "与 Pro-Flash 同线双产品（编排 + 体验）：Antigravity 零依赖换肤，11 套主题、5 款动态壁纸实机预览、自定义图片壁纸 + WCAG 自适应配色、原生侧边栏面板（防重叠修复）与内置一键更新。",
+      indexDescZh: "与 BatonHook 同线双产品（编排 + 体验）：Antigravity 零依赖换肤，11 套主题、5 款动态壁纸实机预览、自定义图片壁纸 + WCAG 自适应配色、原生侧边栏面板（防重叠修复）与内置一键更新。",
       indexDescEn: "Second product on the same line (orchestration + experience): zero-dependency Antigravity theming — 11 themes, 5 dynamic wallpapers with live preview, custom wallpaper with WCAG-adaptive colors, native sidebar panel with anti-overlap fix, and built-in one-click updates.",
       indexTags: [
         { zh: "41 项配置", en: "41 config options" },
@@ -483,7 +495,7 @@ export const SITE = {
       sheet: {
         zh: {
           meta: "v0.2.2 · 2026-12-16 · Agent 体验",
-          summary: "与 Pro-Flash 同线双产品：一个管编排，一个管体验。Antigravity 零第三方依赖换肤插件，纯 Node.js ESM 与原生浏览器能力，无臃肿打包链。",
+          summary: "与 BatonHook 同线双产品：一个管编排，一个管体验。Antigravity 零第三方依赖换肤插件，纯 Node.js ESM 与原生浏览器能力，无臃肿打包链。",
           points: [
             "11 套主题、5 款动态场景壁纸实机预览（WebGL2 光影粒子、星座连线等）",
             "自定义图片壁纸 + WCAG 自适应配色，亮度感知自动调整前景对比度",
@@ -495,7 +507,7 @@ export const SITE = {
         },
         en: {
           meta: "v0.2.2 · 2026-12-16 · Agent Experience",
-          summary: "The second product on the same line: Pro-Flash runs orchestration, Guise runs experience. A zero-third-party-dependency theming plugin for Antigravity, pure Node.js ESM and native web APIs.",
+          summary: "The second product on the same line: BatonHook runs orchestration, Guise runs experience. A zero-third-party-dependency theming plugin for Antigravity, pure Node.js ESM and native web APIs.",
           points: [
             "11 themes and 5 dynamic scene wallpapers with live preview (WebGL2 light particles, constellations, and more)",
             "Custom image wallpaper with WCAG-adaptive colors and luminance-aware contrast",
@@ -966,8 +978,8 @@ export const SITE = {
   notes: [
     {
       id: "note-hooks",
-      repo: "pro-flash-orchestrator",
-      date: "2026-12-15",
+      repo: "BatonHook",
+      date: "2026-12-17",
       zh: {
         tag: "AI AGENT ARCHITECTURE",
         read: "3 分钟阅读",
@@ -975,7 +987,7 @@ export const SITE = {
         excerpt: "在多智能体并发开发中，仅靠提示词约定「不要改同一个文件」经常在长上下文里失效。把约束下沉到钩子层才是确定性解法。",
         body: [
           "在早期探索旗舰模型（Pro）与轻量模型（Flash）协同时，最大的问题并非模型能力不足，而是「上下文漂移」：当并发派发 6 到 16 个子智能体时，纯 Prompt 规则无法保证它们不踩踏同一份源码或并发触发构建导致锁死。",
-          "因此在 pro-flash-orchestrator 中，我将核心边界下沉到了确定性的生命周期钩子（SessionStart、PreInvocation、PreToolUse、PostToolUse）：由钩子维护 batchFileClaims 文件互斥锁、build.lock 构建串行锁，并对只读探索阶段实施硬性读写预算拦截。v0.9.2 进一步把并发度本身纳入约束——模型可自主决定扇出规模，但安全硬顶 10（最高 16）与动态 auditCap 由机制锁死。",
+          "因此在 BatonHook（原 pro-flash-orchestrator）中，我将核心边界下沉到了确定性的生命周期钩子（SessionStart、PreInvocation、PreToolUse、PostToolUse）：由钩子维护 batchFileClaims 文件互斥锁、build.lock 构建串行锁，并对只读探索阶段实施硬性读写预算拦截。v1.0.0 进一步统一了 BATON_* 前缀与 /baton 技能并把并发度纳入约束——模型可自主决定扇出规模，但安全硬顶 10（最高 16）与动态 auditCap 由机制锁死。",
           "主模型由此只需专注于架构决策与基准实现（三明治工作流的中心层），而外围模块扩展与回归测试则安全地并行 Fan-out，既拉高了吞吐，又在零依赖侧边栏里实现了可量化的 ROI 节省账本。"
         ],
         callout: "核心结论：提示词负责表达意图与策略，物理钩子负责兜底不变量（文件互斥、配额、防递归与熔断）。"
@@ -987,7 +999,7 @@ export const SITE = {
         excerpt: "When fanning out 6 to 16 concurrent coding agents, prompt-only rules inevitably drift. Enforcing invariants at the hook layer makes orchestration deterministic.",
         body: [
           "In multi-agent coding workflows pairing a flagship model (Pro) with lightweight workers (Flash), the hardest failure mode is context drift: prompt instructions alone cannot prevent two concurrent workers from editing the same file or colliding on build artifacts.",
-          "In pro-flash-orchestrator, invariants live in deterministic lifecycle hooks (SessionStart, PreInvocation, PreToolUse, PostToolUse), enforcing batchFileClaims file mutexes, build.lock serialization, and strict read/write quotas. v0.9.2 extends the constraint to concurrency itself — the model chooses fan-out size, but a safety hard cap of 10 (max 16) and a dynamic auditCap are locked by mechanism.",
+          "In BatonHook (formerly pro-flash-orchestrator), invariants live in deterministic lifecycle hooks (SessionStart, PreInvocation, PreToolUse, PostToolUse), enforcing batchFileClaims file mutexes, build.lock serialization, and strict read/write quotas. v1.0.0 unifies the BATON_* prefix and /baton skill while extending the constraint to concurrency itself — the model chooses fan-out size, but a safety hard cap of 10 (max 16) and a dynamic auditCap are locked by mechanism.",
           "That lets the flagship model stay focused on architecture and reference code while peripheral modules and tests safely fan out in parallel, tracked transparently in a zero-dependency ROI ledger."
         ],
         callout: "Takeaway: let prompts express intent and strategy; let deterministic hooks enforce safety invariants."
@@ -1066,7 +1078,7 @@ export const SITE = {
       {
         title: "开发与 AI 协同工作流",
         rows: [
-          ["VS Code + Antigravity", "主力 IDE，搭配自研 pro-flash-orchestrator 钩子编排多智能体"],
+          ["VS Code + Antigravity", "主力 IDE，搭配自研 BatonHook 钩子编排多智能体"],
           ["多模型协作栈", "Gemini / Codex / Claude Code / GitHub Copilot 按任务规模分层协同"],
           ["TeX Live 2025 & Obsidian", "LaTeX 学术论文与数学建模排版、Git 同步个人知识库"]
         ]
@@ -1092,7 +1104,7 @@ export const SITE = {
       {
         title: "Dev & AI Agent Workflow",
         rows: [
-          ["VS Code + Antigravity", "Core IDE enhanced with pro-flash-orchestrator lifecycle hooks"],
+          ["VS Code + Antigravity", "Core IDE enhanced with BatonHook lifecycle hooks"],
           ["Multi-Model Stack", "Gemini, Codex, Claude Code & Copilot tiered by task complexity"],
           ["TeX Live 2025 & Obsidian", "LaTeX academic & modeling typesetting with Git-synced notes"]
         ]
