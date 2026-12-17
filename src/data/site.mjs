@@ -29,7 +29,7 @@ export const SITE = {
     h1Line1En: "Systems engineering that connects",
     h1Line2Zh: "连接智能体与物理世界。",
     h1Line2En: "agents with the physical world.",
-    subZh: "横跨多智能体编排、Linux 桌面终端、具身智能真机闭环与鸿蒙嵌入式学习平台。开放工程实习、开源共建与技术交流。",
+    subZh: "从多智能体编排到 Linux 桌面终端，从具身智能真机闭环到鸿蒙嵌入式学习平台。开放工程实习、开源共建与技术交流。",
     subEn: "I build across multi-agent orchestration, native Linux desktop terminals, real-robot embodied AI, and an offline HarmonyOS embedded-learning platform. Open to engineering internships, open-source collaboration, and technical exchange.",
     ctaPrimaryZh: "浏览核心项目",
     ctaPrimaryEn: "Browse core projects",
@@ -114,7 +114,7 @@ export const SITE = {
   about: {
     eyebrowZh: "关于我",
     eyebrowEn: "ABOUT",
-    headingZh: "中山大学深圳校区在读学生，偏爱能直面底层协议、并在真实环境稳定跑通的系统工程。",
+    headingZh: "中山大学深圳校区在读学生，偏爱直面底层协议、在真实环境里稳定跑通的系统工程。",
     headingEn: "Student at Sun Yat-sen University (Shenzhen Campus) who prefers systems engineering that faces low-level protocols head-on and runs reliably in the real world.",
     openBadgeZh: "开放工程实习与合作",
     openBadgeEn: "Open to internships & collaboration",
@@ -126,12 +126,12 @@ export const SITE = {
     ],
     paragraphs: [
       {
-        zh: "从为 AI 编程工作台构建零依赖生命周期编排引擎，到在 Ubuntu Wayland 上打造原生效率终端与 GNOME 50 桌面外壳，再到在 AMD ROCm 平台上跑通工业机械臂 SmolVLA 真机抓取与 HarmonyOS NEXT 离线应用——我习惯以强类型约束、自动化测试与清晰边界，把想法做成可长期演进的开源软件。",
+        zh: "为 AI 编程工作台构建零依赖生命周期编排引擎；在 Ubuntu Wayland 上打造原生效率终端与 GNOME 50 桌面外壳；在 AMD ROCm 上跑通工业机械臂 SmolVLA 真机抓取，也做 HarmonyOS NEXT 离线应用。我习惯用强类型约束、自动化测试与清晰边界，把想法做成能长期演进的开源软件。",
         en: "From a zero-dependency lifecycle orchestration engine for AI coding workbenches, to a native productivity terminal and GNOME 50 desktop shell on Ubuntu Wayland, to SmolVLA real-robot grasping on AMD ROCm and an offline HarmonyOS NEXT app — I build ideas into open-source software that can evolve for years, with strict invariants, automated tests, and clean boundaries."
       },
       {
-        zh: "我重审美，也重工程纪律。Pankin 的 <b>Graphite Glass</b> 设计系统、AGY Guise 的 11 套主题是前者；生命周期 hook 物理守门、测试门禁、诚实标注能力边界是后者。好看和可靠，在我这里可以兼得。",
-        en: "I care about both aesthetics and engineering discipline. Pankin’s <b>Graphite Glass</b> design system and AGY Guise’s 11 themes are the former; hook-enforced guardrails, test gates, and honestly labeled capability boundaries are the latter."
+        zh: "我重审美，也重工程纪律。审美落在 Pankin 的 <b>Graphite Glass</b> 设计系统与 AGY Guise 的 11 套主题里；纪律落在生命周期 hook 的物理守门、测试门禁与诚实标注的能力边界上。好看和可靠，在我这里可以兼得。",
+        en: "I care about both aesthetics and engineering discipline. The aesthetics live in Pankin’s <b>Graphite Glass</b> design system and AGY Guise’s 11 themes; the discipline lives in hook-enforced guardrails, test gates, and honestly labeled capability boundaries. Beauty and reliability can coexist."
       }
     ],
     nowBadgeZh: "NOW · 正在推进",
@@ -139,7 +139,7 @@ export const SITE = {
     nowDate: "2026.12",
     nowItems: [
       {
-        zh: "持续演进 BatonHook（v1.0.0，原 pro-flash-orchestrator）与 antigravity-guise（v0.2.2），完善多 IDE 适配器与零依赖体验。",
+        zh: "持续演进 BatonHook（v1.0.0，原 pro-flash-orchestrator）与 antigravity-guise（v0.2.2），打磨多 IDE 适配器与零依赖体验。",
         en: "Iterating on BatonHook (v1.0.0, formerly pro-flash-orchestrator) and antigravity-guise (v0.2.2): multi-IDE adapters and a zero-dependency experience."
       },
       {
@@ -165,8 +165,8 @@ export const SITE = {
       tagEn: "v1.0.0",
       titleZh: "BatonHook",
       titleEn: "BatonHook",
-      descZh: "原 pro-flash-orchestrator 正式更名为 BatonHook 并发布 v1.0.0：统一 BATON_* 环境变量前缀（向下兼容 PRO_* / ARGON_*）、规范化 /baton 技能、跨受护平台自动迁移历史配置，并换用 1.96 KB 纯矢量 Logo。",
-      descEn: "pro-flash-orchestrator is officially renamed to BatonHook with v1.0.0: unified BATON_* env prefix (backward-compatible with PRO_* / ARGON_*), canonical /baton skill, automatic legacy migration across guarded platforms, and a 1.96 KB pure-vector logo.",
+      descZh: "原 pro-flash-orchestrator 正式更名为 BatonHook 并发布 v1.0.0：统一 BATON_* 环境变量前缀（向下兼容 PRO_* / ARGON_*）、规范化 /baton 技能、跨平台自动迁移历史配置，并换用 1.96 KB 纯矢量 Logo。",
+      descEn: "pro-flash-orchestrator is officially renamed to BatonHook with v1.0.0: unified BATON_* env prefix (backward-compatible with PRO_* / ARGON_*), canonical /baton skill, automatic legacy-config migration across platforms, and a 1.96 KB pure-vector logo.",
       links: [
         { labelZh: "仓库", labelEn: "Repo", url: "https://github.com/demgkp1/BatonHook", projectId: "BatonHook" }
       ]
@@ -204,7 +204,7 @@ export const SITE = {
       tagEn: "UI 2.0",
       titleZh: "EmbedLab",
       titleEn: "EmbedLab",
-      descZh: "界面整体重构：深浅双色零重启切换、Bento 仪表盘首页、浮空毛玻璃胶囊底栏与快速搜索，全套自研 Canvas 图表、零第三方 UI 库；170 道练习与 94 条单元测试同步落地。",
+      descZh: "界面整体重构：深浅双色零重启切换、Bento 仪表盘首页、浮空毛玻璃胶囊底栏与快速搜索，全套自研 Canvas 图表、零第三方 UI 库；170 道练习与 94 条单元测试一并交付。",
       descEn: "Full UI redesign: light/dark themes with zero-restart switching, a Bento dashboard home, a floating glass capsule tab bar with quick search, and hand-built Canvas charts — zero third-party UI libraries. 170 exercises and 94 unit tests landed with it.",
       links: [
         { labelZh: "仓库", labelEn: "Repo", url: "https://github.com/demgkp1/EmbedLab", projectId: "EmbedLab" }
@@ -283,7 +283,7 @@ export const SITE = {
       tagEn: "Fork · Wayland experiment",
       titleZh: "ubuntu-niri",
       titleEn: "ubuntu-niri",
-      descZh: "为 Ubuntu + Niri 滚动平铺定制的 Quickshell fork——后来双后端 Ubuntu-Quickshell 的实验源头。",
+      descZh: "为 Ubuntu + Niri 滚动平铺定制的 Quickshell fork——双后端 Ubuntu-Quickshell 的源头实验。",
       descEn: "A Quickshell fork tailored for Ubuntu + Niri scrollable tiling — the experiment that fed into the dual-backend Ubuntu-Quickshell.",
       links: [
         { labelZh: "仓库", labelEn: "Repo", url: "https://github.com/demgkp1/ubuntu-niri", projectId: "ubuntu-niri" }
@@ -311,8 +311,8 @@ export const SITE = {
       labelEn: "Principle 01",
       titleZh: "物理约束胜过软提示",
       titleEn: "Physical constraints over soft prompts",
-      descZh: "能用机制强制的，不靠自觉。分工写在提示词里只是请求，写进 hook 里才是规则。",
-      descEn: "What a mechanism can enforce should never rely on goodwill. Division of labor in a prompt is a request; in a hook, it is a rule.",
+      descZh: "能交给机制的，绝不托付自觉。分工写在提示词里只是请求，写进 hook 里才是规则。",
+      descEn: "What can be handed to a mechanism should never be entrusted to goodwill. Division of labor in a prompt is a request; in a hook, it is a rule.",
       proofZh: "证据：<a href=\"https://github.com/demgkp1/BatonHook\" target=\"_blank\" rel=\"noopener\">BatonHook</a> 用生命周期 hook 做物理守门——读写限额、文件互斥、熔断与扇出硬顶，不靠 prompt 自觉。",
       proofEn: "Evidence: <a href=\"https://github.com/demgkp1/BatonHook\" target=\"_blank\" rel=\"noopener\">BatonHook</a> guards physically via lifecycle hooks — read/write quotas, file mutexes, circuit breaking, and the fan-out hard cap, not prompt discipline."
     },
@@ -322,8 +322,8 @@ export const SITE = {
       labelEn: "Principle 02",
       titleZh: "安全默认关闭",
       titleEn: "Safe by default, off by default",
-      descZh: "涉及真实硬件时，危险动作必须显式开启，默认保持关闭。默认状态永远是不会出事的那一个。",
-      descEn: "With real hardware, dangerous actions stay off by default and must be explicitly enabled. The default state is always the one that cannot hurt anything.",
+      descZh: "涉及真实硬件时，危险动作必须显式开启，默认保持关闭。默认状态，永远选不会出事的那一个。",
+      descEn: "With real hardware, dangerous actions stay off by default and must be explicitly enabled. The default is always chosen to be the state that cannot hurt anything.",
       proofZh: "证据：<a href=\"https://github.com/demgkp1/smolvla-hansrobot\" target=\"_blank\" rel=\"noopener\">SmolVLA × HansRobot</a> 真机默认 dry-run，执行需 <code>--execute --yes</code> 双重确认，异常无条件 GrpStop。",
       proofEn: "Evidence: <a href=\"https://github.com/demgkp1/smolvla-hansrobot\" target=\"_blank\" rel=\"noopener\">SmolVLA × HansRobot</a> defaults to dry-run on the real robot; execution needs <code>--execute --yes</code>, and any anomaly triggers an unconditional GrpStop."
     },
@@ -333,7 +333,7 @@ export const SITE = {
       labelEn: "Principle 03",
       titleZh: "诚实标注边界",
       titleEn: "Label boundaries honestly",
-      descZh: "没做完的就写没做完，受平台限制的就明说。不宣称未验证的能力，是对用户最基本的尊重。",
+      descZh: "没做完的就写没做完，受平台限制的就明说。不宣称未经验证的能力，是对用户最基本的尊重。",
       descEn: "Unfinished work is labeled unfinished; platform limits are stated plainly. Never claiming unverified capability is basic respect for users.",
       proofZh: "证据：<a href=\"https://github.com/demgkp1/Ubuntu-Quickshell\" target=\"_blank\" rel=\"noopener\">Ubuntu-Quickshell</a> 明示 GNOME 平台能力限制；<a href=\"https://github.com/demgkp1/archlab\" target=\"_blank\" rel=\"noopener\">ArchLab</a> 把 CPU smoke 合成数据与实测基准分开标注。",
       proofEn: "Evidence: <a href=\"https://github.com/demgkp1/Ubuntu-Quickshell\" target=\"_blank\" rel=\"noopener\">Ubuntu-Quickshell</a> states its GNOME platform limits; <a href=\"https://github.com/demgkp1/archlab\" target=\"_blank\" rel=\"noopener\">ArchLab</a> keeps CPU-smoke synthetic data separate from measured benchmarks."
