@@ -147,8 +147,8 @@ export const SITE = {
         en: "Maintaining Pankin (v0.5.3), the modern Linux desktop terminal, and Ubuntu-Quickshell (v1.1.0), the dual-backend desktop shell."
       },
       {
-        zh: "推进 smolvla-hansrobot 具身智能真机抓取调试，并备战 2026 APMCM 数学建模竞赛。",
-        en: "Advancing smolvla-hansrobot real-robot grasping, and preparing for the 2026 APMCM mathematical modeling contest."
+        zh: "筹备大创项目：高仙 / 普渡 / 有鹿服务机器人统一物模型与 Admin 调度中台。",
+        en: "Preparing a university innovation project: a unified thing-model and Admin dispatch platform for Gaussian / Pudu / Youlu service robots."
       }
     ],
     locationZh: "中国 · 深圳",
