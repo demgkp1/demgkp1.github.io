@@ -130,7 +130,7 @@ export const SITE = {
         en: "From a zero-dependency lifecycle orchestration engine for AI coding workbenches, to a native productivity terminal and GNOME 50 desktop shell on Ubuntu Wayland, to SmolVLA real-robot grasping on AMD ROCm and an offline HarmonyOS NEXT app — I build ideas into open-source software that can evolve for years, with strict invariants, automated tests, and clean boundaries."
       },
       {
-        zh: "我重审美，也重工程纪律。Pankin 的 <b>Graphite Glass</b> 设计系统、AGY Guise 的 11 套主题是前者；生命周期 hook 物理守门、测试门禁、诚实标注能力边界是后者。好看和可靠，在我这里不是二选一。",
+        zh: "我重审美，也重工程纪律。Pankin 的 <b>Graphite Glass</b> 设计系统、AGY Guise 的 11 套主题是前者；生命周期 hook 物理守门、测试门禁、诚实标注能力边界是后者。好看和可靠，在我这里可以兼得。",
         en: "I care about both aesthetics and engineering discipline. Pankin’s <b>Graphite Glass</b> design system and AGY Guise’s 11 themes are the former; hook-enforced guardrails, test gates, and honestly labeled capability boundaries are the latter."
       }
     ],
@@ -322,8 +322,8 @@ export const SITE = {
       labelEn: "Principle 02",
       titleZh: "安全默认关闭",
       titleEn: "Safe by default, off by default",
-      descZh: "涉及真实硬件时，危险动作必须显式开启，而不是显式关闭。默认状态永远是不会出事的那一个。",
-      descEn: "With real hardware, dangerous actions must be explicitly enabled, not explicitly disabled. The default state is always the one that cannot hurt anything.",
+      descZh: "涉及真实硬件时，危险动作必须显式开启，默认保持关闭。默认状态永远是不会出事的那一个。",
+      descEn: "With real hardware, dangerous actions stay off by default and must be explicitly enabled. The default state is always the one that cannot hurt anything.",
       proofZh: "证据：<a href=\"https://github.com/demgkp1/smolvla-hansrobot\" target=\"_blank\" rel=\"noopener\">SmolVLA × HansRobot</a> 真机默认 dry-run，执行需 <code>--execute --yes</code> 双重确认，异常无条件 GrpStop。",
       proofEn: "Evidence: <a href=\"https://github.com/demgkp1/smolvla-hansrobot\" target=\"_blank\" rel=\"noopener\">SmolVLA × HansRobot</a> defaults to dry-run on the real robot; execution needs <code>--execute --yes</code>, and any anomaly triggers an unconditional GrpStop."
     },
@@ -538,8 +538,8 @@ export const SITE = {
       featuredTitleEn: "Pankin",
       featuredDescZh: "Ubuntu / Wayland 原生桌面效率终端：启动器、剪贴板、划词 AI 超级面板、鼠标手势、FolderJump 与批量重命名，一体成型。",
       featuredDescEn: "A native Ubuntu / Wayland desktop productivity terminal: launcher, clipboard, selection AI panel, mouse gestures, FolderJump, and batch renaming in one piece.",
-      valueZh: "完整度最高的桌面端作品——不是概念 demo，而是有测试、有打包、能装进日常工作流的原生软件。",
-      valueEn: "My most complete desktop product — not a demo, but native software with tests, packaging, and a place in a daily workflow.",
+      valueZh: "完整度最高的桌面端作品——有测试、有打包，已经能装进日常工作流的原生软件。",
+      valueEn: "My most complete desktop product — native software with tests, packaging, and a place in a daily workflow.",
       featuredSpecs: [
         {
           zh: "v0.5.3 新增原生 Linux 系统托盘、应用内更新器与 Wayland 快捷键修复",
@@ -616,7 +616,7 @@ export const SITE = {
       featuredTitleEn: "EmbedLab",
       featuredDescZh: "HarmonyOS NEXT 原生 ArkUI / ArkTS 嵌入式系统离线学习平台，现代 Bento 风格：34 章精讲、170 道练习、28 张图解，纯本地、无账号、离线可用。",
       featuredDescEn: "A native HarmonyOS NEXT (ArkUI / ArkTS) offline learning platform for embedded systems, in a modern Bento style: 34 chapters, 170 exercises, 28 diagrams — fully local, no account, works offline.",
-      valueZh: "12 月 15 日落地的 UI 2.0 并非表面换皮——深浅双色零重启切换、浮空液态毛玻璃底栏与全套自研 Canvas 图表，让内容、练习与进度在同一仪表盘内闭环。",
+      valueZh: "12 月 15 日落地的 UI 2.0 是一次整体重构——深浅双色零重启切换、浮空液态毛玻璃底栏与全套自研 Canvas 图表，让内容、练习与进度在同一仪表盘内闭环。",
       valueEn: "UI 2.0 (Dec 15) is not a surface reskin — dual light/dark themes with zero-restart switching, a floating liquid-glass tab bar, and hand-built Canvas charts close the content, exercise, and progress loop in one dashboard.",
       featuredSpecs: [
         {
@@ -731,7 +731,7 @@ export const SITE = {
       sheet: {
         zh: {
           meta: "v1.1.0 · 2026-11-22 · 桌面 Shell",
-          summary: "Niri / GNOME 双后端桌面 shell，已正式发布。核心是把 Mutter 的真实窗口状态桥接进 Quickshell，而不是只画一层好看的界面。",
+          summary: "Niri / GNOME 双后端桌面 shell，已正式发布。核心是把 Mutter 的真实窗口状态桥接进 Quickshell，界面之下跑的是真实状态。",
           points: [
             "clavis-bridge@local 扩展 + D-Bus NDJSON 伴生进程桥接窗口焦点、工作区与输出几何",
             "XCB / RandR 查询真实边界 + DPR 换算写入 _NET_WM_STRUT_PARTIAL，高分屏面板保留区精确",
@@ -861,8 +861,8 @@ export const SITE = {
       date: "2026-11-17",
       badgeZh: "Fork · 实验",
       badgeEn: "Fork · experiment",
-      indexDescZh: "为 Ubuntu + Niri 滚动平铺定制的 Quickshell fork（QML，GPL v3.0，Wayland）。这是实验性 fork，不是原创旗舰——双后端 Ubuntu-Quickshell 正是从它长出来的。",
-      indexDescEn: "A Quickshell fork (QML, GPL v3.0) tailored for Ubuntu + Niri scrollable tiling on Wayland. An experiment, not an original flagship — it is the source the dual-backend Ubuntu-Quickshell grew from.",
+      indexDescZh: "为 Ubuntu + Niri 滚动平铺定制的 Quickshell fork（QML，GPL v3.0，Wayland）。定位为实验性 fork——双后端 Ubuntu-Quickshell 正是从它长出来的。",
+      indexDescEn: "A Quickshell fork (QML, GPL v3.0) tailored for Ubuntu + Niri scrollable tiling on Wayland. An experimental fork — the source the dual-backend Ubuntu-Quickshell grew from.",
       indexTags: [
         { zh: "QML", en: "QML" },
         { zh: "GPL v3.0", en: "GPL v3.0" },
@@ -872,7 +872,7 @@ export const SITE = {
       sheet: {
         zh: {
           meta: "Fork · Wayland 实验 · GPL v3.0",
-          summary: "为 Ubuntu + Niri 滚动平铺定制的 Quickshell fork（QML）。明示 fork 属性：这是实验田，不是原创旗舰——双后端 Ubuntu-Quickshell 正是从这里长出来的。",
+          summary: "为 Ubuntu + Niri 滚动平铺定制的 Quickshell fork（QML）。明示 fork 属性：定位为实验田——双后端 Ubuntu-Quickshell 正是从这里长出来的。",
           points: [
             "针对 Niri 滚动平铺工作流的 Quickshell 定制",
             "验证了 Wayland 下 shell 与合成器的状态桥接思路",
@@ -986,7 +986,7 @@ export const SITE = {
         title: "为什么用物理生命周期钩子替代纯 Prompt 约束？",
         excerpt: "在多智能体并发开发中，仅靠提示词约定「不要改同一个文件」经常在长上下文里失效。把约束下沉到钩子层才是确定性解法。",
         body: [
-          "在早期探索旗舰模型（Pro）与轻量模型（Flash）协同时，最大的问题并非模型能力不足，而是「上下文漂移」：当并发派发 6 到 16 个子智能体时，纯 Prompt 规则无法保证它们不踩踏同一份源码或并发触发构建导致锁死。",
+          "在早期探索旗舰模型（Pro）与轻量模型（Flash）协同时，最大的问题出在「上下文漂移」上：当并发派发 6 到 16 个子智能体时，纯 Prompt 规则无法保证它们不踩踏同一份源码或并发触发构建导致锁死。",
           "因此在 BatonHook（原 pro-flash-orchestrator）中，我将核心边界下沉到了确定性的生命周期钩子（SessionStart、PreInvocation、PreToolUse、PostToolUse）：由钩子维护 batchFileClaims 文件互斥锁、build.lock 构建串行锁，并对只读探索阶段实施硬性读写预算拦截。v1.0.0 进一步统一了 BATON_* 前缀与 /baton 技能并把并发度纳入约束——模型可自主决定扇出规模，但安全硬顶 10（最高 16）与动态 auditCap 由机制锁死。",
           "主模型由此只需专注于架构决策与基准实现（三明治工作流的中心层），而外围模块扩展与回归测试则安全地并行 Fan-out，既拉高了吞吐，又在零依赖侧边栏里实现了可量化的 ROI 节省账本。"
         ],
@@ -1013,7 +1013,7 @@ export const SITE = {
         tag: "LINUX DESKTOP SYSTEMS",
         read: "4 分钟阅读",
         title: "在 GNOME 50 Wayland 下实现高分屏 EWMH 面板保留区",
-        excerpt: "把 Quickshell 桌面外壳无缝移植到 Ubuntu GNOME Shell 上，最棘手的从来不是画界面，而是窗口几何、DPR 缩放与实时状态桥接。",
+        excerpt: "把 Quickshell 桌面外壳无缝移植到 Ubuntu GNOME Shell 上，最棘手的一直是窗口几何、DPR 缩放与实时状态桥接，难度远超画界面本身。",
         body: [
           "许多 Linux 桌面美化方案依赖独立合成器会话，但日常生产中依然需要 GNOME Shell / Mutter 的稳定性。Ubuntu-Quickshell 的核心设计是通过 clavis-bridge@local 扩展配合 D-Bus（NDJSON 伴生进程），将真实窗口焦点、动态工作区与逻辑输出几何实时桥接给 Quickshell。",
           "在混合高分屏环境下，如果面板直接按逻辑像素写入保留区，最大化窗口会出现裁切或留白。Clavis.Runtime.PanelReservation 通过原生 XCB / RandR 查询真实输出边界，并结合屏幕 DPR 精确换算后写入 _NET_WM_STRUT_PARTIAL。",
