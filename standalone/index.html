@@ -6,6 +6,7 @@
 <meta name="color-scheme" content="light">
 <meta name="theme-color" content="#000000">
 <meta name="description" content="Deng Kangpu（demgkp1），中山大学深圳校区在读学生：AI Agent 工具链、Linux 桌面系统、嵌入式与具身智能。开放工程实习、开源共建与技术交流。">
+<meta name="robots" content="noindex, nofollow">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Deng Kangpu — 中山大学深圳校区 · 系统工程与开源">
 <meta property="og:description" content="Deng Kangpu（demgkp1），中山大学深圳校区在读学生：AI Agent 工具链、Linux 桌面系统、嵌入式与具身智能。开放工程实习、开源共建与技术交流。">
@@ -580,10 +581,7 @@ footer{background:var(--bg-2);color:var(--ink-2);font-size:12.5px;padding:0 0 28
             <li data-en="Iterating on BatonHook (v1.0.0, formerly pro-flash-orchestrator) and antigravity-guise (v0.2.2): multi-IDE adapters and a zero-dependency experience.">持续演进 BatonHook（v1.0.0，原 pro-flash-orchestrator）与 antigravity-guise（v0.2.2），完善多 IDE 适配器与零依赖体验。</li>
             <li data-en="Maintaining Pankin (v0.5.3), the modern Linux desktop terminal, and Ubuntu-Quickshell (v1.1.0), the dual-backend desktop shell.">维护 Pankin（v0.5.3）现代 Linux 桌面效率终端与 Ubuntu-Quickshell（v1.1.0）双后端桌面外壳。</li>
             <li data-en="Advancing smolvla-hansrobot real-robot grasping, and preparing for the 2026 APMCM mathematical modeling contest.">推进 smolvla-hansrobot 具身智能真机抓取调试，并备战 2026 APMCM 数学建模竞赛。</li>
-            <!-- TODO: 请填写真实信息 -->
-            <li data-en="Grade &amp; Major: [TBD, e.g. Class of 202x · Computer Science / Engineering]">年级与专业方向：[待填写，如 202x 届本科 / 硕士 · 计算机相关专业]</li>
-            <!-- TODO: 请填写真实信息 -->
-            <li data-en="Internship Availability: [TBD, e.g. From Month 202x · x months · Shenzhen / Remote]">可实习时间与地点：[待填写，如 202x 年 x 月起 · 可实习 x 个月 · 深圳 / 远程]</li>
+            <li data-en="Grade &amp; Major: Junior (3rd-year) · Intelligent Science and Technology">年级与专业方向：大三 · 智能科学与技术专业</li>
           </ul>
           <div class="now-foot"><span data-en="Shenzhen, China">中国 · 深圳</span><b data-en="Open to engineering internships (AI Agent, systems tooling, embedded &amp; embodied AI) &amp; open-source exchange">开放工程实习（AI Agent / 系统工具 / 嵌入式与具身方向）与开源交流</b></div>
         </div>
@@ -899,7 +897,7 @@ footer{background:var(--bg-2);color:var(--ink-2);font-size:12.5px;padding:0 0 28
         <p data-en="Three engineering retrospectives from real projects — why hooks instead of prompts, how HiDPI struts work on GNOME 50, and the dry-run safety line for a real robot arm.">三篇来自真实项目的工程复盘——为什么用钩子替代提示词、GNOME 50 高分屏保留区怎么做、真机机械臂的安全防线如何落地。点开即可阅读全文。</p>
       </div>
     </div>
-    <div class="notes" id="notesGrid"></div>
+    <div class="notes" id="notesGrid"><article class="note"><span class="tag">AI AGENT ARCHITECTURE</span><h3>为什么用物理生命周期钩子替代纯 Prompt 约束？</h3><p>在多智能体并发开发中，仅靠提示词约定「不要改同一个文件」经常在长上下文里失效。把约束下沉到钩子层才是确定性解法。</p><div class="meta"><span>2026-12-17 · 3 分钟阅读</span><button type="button" class="more" data-open-note="note-hooks">阅读全文<span class="chev"></span></button></div></article><article class="note"><span class="tag">LINUX DESKTOP SYSTEMS</span><h3>在 GNOME 50 Wayland 下实现高分屏 EWMH 面板保留区</h3><p>把 Quickshell 桌面外壳无缝移植到 Ubuntu GNOME Shell 上，最棘手的从来不是画界面，而是窗口几何、DPR 缩放与实时状态桥接。</p><div class="meta"><span>2026-11-22 · 4 分钟阅读</span><button type="button" class="more" data-open-note="note-wayland">阅读全文<span class="chev"></span></button></div></article><article class="note"><span class="tag">EMBODIED AI SAFETY</span><h3>真机机械臂的 dry-run 安全防线与 AMD ROCm 落地实践</h3><p>具身智能模型一旦接上工业机械臂，任何误触或默认执行参数都可能带来物理风险。安全设计必须从脚手架的第一行代码开始。</p><div class="meta"><span>2026-11-21 · 3 分钟阅读</span><button type="button" class="more" data-open-note="note-robotics">阅读全文<span class="chev"></span></button></div></article></div>
   </div>
 </section>
 
@@ -1036,7 +1034,7 @@ footer{background:var(--bg-2);color:var(--ink-2);font-size:12.5px;padding:0 0 28
         <p data-en="Operating systems, the AI-collaboration workflow, and the hardware these projects are actually built and run on.">操作系统与窗口管理、开发与 AI 协同工作流、硬件算力与端侧平台——这些项目真实的构建与运行环境。</p>
       </div>
     </div>
-    <div class="uses" id="usesGrid"></div>
+    <div class="uses" id="usesGrid"><div class="use"><h3>操作系统与窗口管理</h3><dl><div class="row"><dt>Ubuntu 26.04 LTS</dt><dd>主力开发系统，GNOME Wayland 与 Niri 滚动平铺双桌面切换</dd></div><div class="row"><dt>Windows 11</dt><dd>跨平台验证、硬件调试与日常协作双系统环境</dd></div><div class="row"><dt>Pankin + Quickshell</dt><dd>自研启动器、划词 AI 面板与 GNOME 50 原生状态栏外壳</dd></div></dl></div><div class="use"><h3>开发与 AI 协同工作流</h3><dl><div class="row"><dt>VS Code + Antigravity</dt><dd>主力 IDE，搭配自研 BatonHook 钩子编排多智能体</dd></div><div class="row"><dt>多模型协作栈</dt><dd>Gemini / Codex / Claude Code / GitHub Copilot 按任务规模分层协同</dd></div><div class="row"><dt>TeX Live 2025 &amp; Obsidian</dt><dd>LaTeX 学术论文与数学建模排版、Git 同步个人知识库</dd></div></dl></div><div class="use"><h3>硬件算力与端侧平台</h3><dl><div class="row"><dt>AMD RX 9070 GRE (ROCm)</dt><dd>PyTorch + ROCm 异构算力微调与 VLA 推理</dd></div><div class="row"><dt>HansRobot 工业机械臂</dt><dd>机械臂 + 夹爪 + 相机真机遥操作与自主抓取实验平台</dd></div><div class="row"><dt>HarmonyOS NEXT DevEco</dt><dd>ArkTS / ArkUI 声明式原生端侧与嵌入式教学平台开发</dd></div></dl></div></div>
   </div>
 </section>
 
@@ -1152,14 +1150,15 @@ footer{background:var(--bg-2);color:var(--ink-2);font-size:12.5px;padding:0 0 28
     }
   }
 
-  var lang = "zh";
+  var initialDomLang = (document.documentElement.lang || "").toLowerCase().indexOf("en") === 0 ? "en" : "zh";
+  var lang = initialDomLang;
   var urlLang = null;
   try {
     urlLang = new URLSearchParams(window.location.search).get("lang");
   } catch (e) {}
   if (urlLang === "en" || urlLang === "zh") {
     lang = urlLang;
-  } else {
+  } else if (STANDALONE) {
     try {
       var saved = window.localStorage.getItem("dk-lang");
       if (saved === "en" || saved === "zh") lang = saved;
@@ -1228,9 +1227,13 @@ footer{background:var(--bg-2);color:var(--ink-2);font-size:12.5px;padding:0 0 28
 
   /* ---------- i18n ---------- */
   var i18nEls = document.querySelectorAll("[data-en]");
-  i18nEls.forEach(function (el) { el.setAttribute("data-zh", el.innerHTML); });
+  i18nEls.forEach(function (el) {
+    if (!el.hasAttribute("data-zh")) el.setAttribute("data-zh", el.innerHTML);
+  });
   var ariaEls = document.querySelectorAll("[data-en-aria]");
-  ariaEls.forEach(function (el) { el.setAttribute("data-zh-aria", el.getAttribute("aria-label") || ""); });
+  ariaEls.forEach(function (el) {
+    if (!el.hasAttribute("data-zh-aria")) el.setAttribute("data-zh-aria", el.getAttribute("aria-label") || "");
+  });
 
   /* ---------- Gallery stage + lightbox ---------- */
   var galIdx = 0;
@@ -1842,17 +1845,21 @@ footer{background:var(--bg-2);color:var(--ink-2);font-size:12.5px;padding:0 0 28
   });
 
   /* ---------- applyLang ---------- */
-  function applyLang(next) {
+  function applyLang(next, opts) {
+    var isInitial = Boolean(opts && opts.initial);
+    var matchesInitialDom = isInitial && next === initialDomLang;
     lang = next;
     try { window.localStorage.setItem("dk-lang", lang); } catch (e) {}
     document.documentElement.lang = lang === "en" ? "en" : "zh-CN";
     if (UI[lang] && UI[lang].title) document.title = UI[lang].title;
-    i18nEls.forEach(function (el) {
-      el.innerHTML = lang === "en" ? el.getAttribute("data-en") : el.getAttribute("data-zh");
-    });
-    ariaEls.forEach(function (el) {
-      el.setAttribute("aria-label", lang === "en" ? el.getAttribute("data-en-aria") : el.getAttribute("data-zh-aria"));
-    });
+    if (!matchesInitialDom) {
+      i18nEls.forEach(function (el) {
+        el.innerHTML = lang === "en" ? el.getAttribute("data-en") : el.getAttribute("data-zh");
+      });
+      ariaEls.forEach(function (el) {
+        el.setAttribute("aria-label", lang === "en" ? el.getAttribute("data-en-aria") : el.getAttribute("data-zh-aria"));
+      });
+    }
     document.querySelectorAll("[data-lang-toggle]").forEach(function (b) {
       b.textContent = b.classList.contains("foot-lang") ? "EN / 中文" : (lang === "en" ? "中文" : "EN");
       b.setAttribute("aria-label", lang === "en" ? "切换到中文" : "Switch to English");
@@ -1863,15 +1870,38 @@ footer{background:var(--bg-2);color:var(--ink-2);font-size:12.5px;padding:0 0 28
     updateThumbLabels();
     updatePhoneFrameLabels();
     renderGallery(true);
-    renderNotes();
-    renderUses();
+    var notesGrid = document.getElementById("notesGrid");
+    if (!matchesInitialDom || !notesGrid || notesGrid.children.length === 0) {
+      renderNotes();
+    }
+    var usesGrid = document.getElementById("usesGrid");
+    if (!matchesInitialDom || !usesGrid || usesGrid.children.length === 0) {
+      renderUses();
+    }
     if (sheetState) renderSheet();
     if (lbOpen) renderLightbox();
     syncTimelineToggle();
   }
 
   document.querySelectorAll("[data-lang-toggle]").forEach(function (b) {
-    b.addEventListener("click", function () { applyLang(lang === "en" ? "zh" : "en"); });
+    b.addEventListener("click", function () {
+      var next = lang === "en" ? "zh" : "en";
+      var isHttp = window.location.protocol === "http:" || window.location.protocol === "https:";
+      if (!STANDALONE && isHttp) {
+        var inEnDir = initialDomLang === "en" || /\/en(\/|\/index\.html)?$/.test(window.location.pathname);
+        if (next === "en" && !inEnDir) {
+          try { window.localStorage.setItem("dk-lang", next); } catch (e) {}
+          window.location.href = "./en/" + window.location.hash;
+          return;
+        }
+        if (next === "zh" && inEnDir) {
+          try { window.localStorage.setItem("dk-lang", next); } catch (e) {}
+          window.location.href = "../" + window.location.hash;
+          return;
+        }
+      }
+      applyLang(next);
+    });
   });
 
   /* ---------- Mobile menu ---------- */
@@ -2002,7 +2032,7 @@ footer{background:var(--bg-2);color:var(--ink-2);font-size:12.5px;padding:0 0 28
 
   /* ---------- Init ---------- */
   initThumbs();
-  applyLang(lang);
+  applyLang(lang, { initial: true });
 
   /* ---------- Scroll reveal (run after applyLang so DOM layout is settled) ---------- */
   var els = document.querySelectorAll(".rv");

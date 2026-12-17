@@ -1,0 +1,680 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#000000">
+<meta name="description" content="Deng Kangpu (demgkp1), student at Sun Yat-sen University (Shenzhen): AI Agent tooling, Linux desktop systems, embedded &amp; embodied AI. Open to engineering internships, open-source collaboration, and technical exchange.">
+<link rel="canonical" href="https://demgkp1.github.io/en/">
+<link rel="alternate" hreflang="zh-CN" href="https://demgkp1.github.io/">
+<link rel="alternate" hreflang="en" href="https://demgkp1.github.io/en/">
+<link rel="alternate" hreflang="x-default" href="https://demgkp1.github.io/">
+<meta property="og:url" content="https://demgkp1.github.io/en/">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="zh_CN">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Deng Kangpu — Sun Yat-sen University (Shenzhen) · Systems &amp; Open Source">
+<meta property="og:description" content="Deng Kangpu (demgkp1), student at Sun Yat-sen University (Shenzhen): AI Agent tooling, Linux desktop systems, embedded &amp; embodied AI. Open to engineering internships, open-source collaboration, and technical exchange.">
+<meta property="og:image" content="https://demgkp1.github.io/assets/og-cover.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Deng Kangpu — Sun Yat-sen University (Shenzhen) · Systems &amp; Open Source">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Deng Kangpu — Sun Yat-sen University (Shenzhen) · Systems &amp; Open Source">
+<meta name="twitter:description" content="Deng Kangpu (demgkp1), student at Sun Yat-sen University (Shenzhen): AI Agent tooling, Linux desktop systems, embedded &amp; embodied AI. Open to engineering internships, open-source collaboration, and technical exchange.">
+<meta name="twitter:image" content="https://demgkp1.github.io/assets/og-cover.jpg">
+<link rel="icon" type="image/jpeg" href="../assets/avatar.jpg">
+<link rel="apple-touch-icon" href="../assets/avatar.jpg">
+<title>Deng Kangpu — Sun Yat-sen University (Shenzhen) · Systems &amp; Open Source</title>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Deng Kangpu","alternateName":"demgkp1","url":"https://demgkp1.github.io/en/","image":"https://demgkp1.github.io/assets/avatar.jpg","affiliation":{"@type":"CollegeOrUniversity","name":"Sun Yat-sen University, Shenzhen Campus"},"sameAs":["https://github.com/demgkp1"],"knowsAbout":["AI Agent Orchestration","Linux Desktop Systems","Wayland","HarmonyOS NEXT","Embodied AI","Computer Vision"]}</script>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<a class="skip-link" href="#main-content" data-zh="跳至主要内容" data-en="Skip to main content">Skip to main content</a>
+
+<nav aria-label="Main navigation" data-zh-aria="主导航" data-en-aria="Main navigation">
+  <div class="nav-in">
+    <a class="brand" href="#top"><img src="../assets/avatar.jpg" data-avatar alt="" width="403" height="403">Deng Kangpu</a>
+    <div class="nav-links">
+      <a href="#featured" data-zh="精选" data-en="Featured">Featured</a>
+      <a href="#gallery" data-zh="画廊" data-en="Gallery">Gallery</a>
+      <a href="#notes" data-zh="笔记" data-en="Notes">Notes</a>
+      <a href="#projects" data-zh="全部项目" data-en="Projects">Projects</a>
+      <a href="#about" data-zh="关于" data-en="About">About</a>
+      <a href="#contact" data-zh="联系" data-en="Contact">Contact</a>
+    </div>
+    <div class="nav-right">
+      <button type="button" class="lang-btn" data-lang-toggle aria-label="切换为中文">中文</button>
+      <a class="nav-gh" href="https://github.com/demgkp1" target="_blank" rel="noopener noreferrer">GitHub</a>
+      <button type="button" class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mobileMenu" aria-label="Open menu" data-zh-aria="打开菜单" data-en-aria="Open menu"><span></span></button>
+    </div>
+  </div>
+</nav>
+<div class="mobile-menu" id="mobileMenu" aria-label="Mobile menu" data-zh-aria="移动端菜单" data-en-aria="Mobile menu">
+  <a href="#featured"><span data-zh="精选" data-en="Featured">Featured</span><span class="chev"></span></a>
+  <a href="#gallery"><span data-zh="画廊" data-en="Gallery">Gallery</span><span class="chev"></span></a>
+  <a href="#notes"><span data-zh="笔记" data-en="Notes">Notes</span><span class="chev"></span></a>
+  <a href="#projects"><span data-zh="全部项目" data-en="All projects">All projects</span><span class="chev"></span></a>
+  <a href="#about"><span data-zh="关于" data-en="About">About</span><span class="chev"></span></a>
+  <a href="#contact"><span data-zh="联系" data-en="Contact">Contact</span><span class="chev"></span></a>
+  <a href="https://github.com/demgkp1" target="_blank" rel="noopener noreferrer"><span>GitHub</span><span class="chev"></span></a>
+</div>
+
+<header class="hero" id="top">
+  <div class="wrap hero-in">
+    <div class="hero-id"><img src="../assets/avatar.jpg" data-avatar alt="Deng Kangpu's GitHub avatar" width="403" height="403"><span><b>Deng Kangpu</b> · <span data-zh="中山大学深圳校区在读 · demgkp1" data-en="Sun Yat-sen University, Shenzhen Campus · demgkp1">Sun Yat-sen University, Shenzhen Campus · demgkp1</span></span></div>
+    <h1><span class="line" data-zh="以系统工程，" data-en="Systems engineering that connects">Systems engineering that connects</span><span class="line dim" data-zh="连接智能体与物理世界。" data-en="agents with the physical world.">agents with the physical world.</span></h1>
+    <p class="hero-sub" data-zh="横跨多智能体编排、Linux 桌面终端、具身智能真机闭环与鸿蒙嵌入式学习平台。开放工程实习、开源共建与技术交流。" data-en="I build across multi-agent orchestration, native Linux desktop terminals, real-robot embodied AI, and an offline HarmonyOS embedded-learning platform. Open to engineering internships, open-source collaboration, and technical exchange.">I build across multi-agent orchestration, native Linux desktop terminals, real-robot embodied AI, and an offline HarmonyOS embedded-learning platform. Open to engineering internships, open-source collaboration, and technical exchange.</p>
+    <div class="hero-cta">
+      <a class="btn btn-lg" href="#featured" data-zh="浏览核心项目" data-en="Browse core projects">Browse core projects</a>
+      <a class="btn btn-lg btn-ghost" href="#contact"><span data-zh="交流与实习合作" data-en="Internships &amp; collaboration">Internships &amp; collaboration</span><span class="chev"></span></a>
+    </div>
+    <div class="hero-lines" aria-label="Four capability lines" data-zh-aria="四条能力线" data-en-aria="Four capability lines">
+      <span data-zh="AI Agent 工具链" data-en="AI Agent Tooling">AI Agent Tooling</span>      <span data-zh="原生桌面系统" data-en="Native Desktop Systems">Native Desktop Systems</span>      <span data-zh="嵌入式与具身智能" data-en="Embedded &amp; Embodied AI">Embedded &amp; Embodied AI</span>      <span data-zh="视觉架构研究" data-en="Vision Architecture Research">Vision Architecture Research</span>
+    </div>
+
+    <div class="orch" aria-label="BatonHook diagram" data-zh-aria="BatonHook 编排示意" data-en-aria="BatonHook diagram">
+      <div class="orch-bar"><i></i><i></i><i></i><span>BatonHook — lifecycle hooks</span></div>
+      <div class="orch-flow">
+        <div class="node"><small data-zh="旗舰模型" data-en="FLAGSHIP MODEL">FLAGSHIP MODEL</small><b data-zh="架构与基准实现" data-en="Architecture &amp; reference code">Architecture &amp; reference code</b><p data-zh="只做最需要判断力的部分：定架构、写基准、做裁决。" data-en="Only the work that needs the most judgment: architecture, reference implementation, arbitration.">Only the work that needs the most judgment: architecture, reference implementation, arbitration.</p></div>
+        <div class="flow-arrow" aria-hidden="true">→</div>
+        <div class="workers">
+          <div class="node"><small>WORKER</small><b data-zh="探索" data-en="Explore">Explore</b><p data-zh="代码库侦察与方案比对" data-en="Codebase reconnaissance and option comparison">Codebase reconnaissance and option comparison</p></div>
+          <div class="node"><small>WORKER</small><b data-zh="外围实现" data-en="Peripheral work">Peripheral work</b><p data-zh="样板、胶水与重复劳动" data-en="Boilerplate, glue code, repetitive labor">Boilerplate, glue code, repetitive labor</p></div>
+          <div class="node"><small>WORKER</small><b data-zh="测试验证" data-en="Verify">Verify</b><p data-zh="跑测试、查回归、给证据" data-en="Run tests, hunt regressions, bring evidence">Run tests, hunt regressions, bring evidence</p></div>
+        </div>
+      </div>
+      <div class="orch-foot"><span><b>v1.0.0</b> · 2026-12-17</span><span data-zh="模型自主并发扇出 · 安全硬顶 10（最高 16）" data-en="Model-driven fan-out · safety hard cap 10 (max 16)">Model-driven fan-out · safety hard cap 10 (max 16)</span><span data-zh="5 个平台包" data-en="5 platform packages">5 platform packages</span><button type="button" class="orch-link" data-open-project="BatonHook"><span data-zh="代表作示意 · 查看详情" data-en="Featured work · Details">Featured work · Details</span><span class="chev"></span></button></div>
+    </div>
+  </div>
+</header>
+
+<div class="stats" aria-label="Key numbers" data-zh-aria="关键指标" data-en-aria="Key numbers">
+  <div class="wrap stats-in">
+    <div class="stat"><b>8</b><span data-zh="公开开源仓库" data-en="Public open-source repositories">Public open-source repositories</span></div>
+    <div class="stat"><b>670+</b><span data-zh="自动化测试与校验（Pankin 459 · BatonHook 117 · EmbedLab 94）" data-en="Automated tests &amp; checks across projects">Automated tests &amp; checks across projects</span></div>
+    <div class="stat"><b>4</b><span data-zh="已发版开源产品（GitHub Releases）" data-en="Shipped products with GitHub Releases">Shipped products with GitHub Releases</span></div>
+    <div class="stat"><b>SYSU</b><span data-zh="中山大学 · 深圳校区" data-en="Sun Yat-sen University · Shenzhen Campus">Sun Yat-sen University · Shenzhen Campus</span></div>
+  </div>
+</div>
+
+<main id="main-content">
+<!-- 关于我 -->
+<section class="sec about-sec" id="about">
+  <div class="wrap">
+    <div class="about-grid">
+      <div class="about-id rv">
+        <img src="../assets/avatar.jpg" data-avatar alt="Deng Kangpu's GitHub avatar" loading="lazy" decoding="async" width="403" height="403">
+        <div>
+          <h2>Deng Kangpu</h2>
+          <p class="handle">GitHub · demgkp1</p>
+        </div>
+        <span class="open"><i aria-hidden="true"></i><span data-zh="开放工程实习与合作" data-en="Open to internships &amp; collaboration">Open to internships &amp; collaboration</span></span>
+      </div>
+      <div class="about-body rv">
+        <p class="eyebrow" data-zh="关于我" data-en="ABOUT">ABOUT</p>
+        <p class="positioning" data-zh="中山大学深圳校区在读学生，偏爱能直面底层协议、并在真实环境稳定跑通的系统工程。" data-en="Student at Sun Yat-sen University (Shenzhen Campus) who prefers systems engineering that faces low-level protocols head-on and runs reliably in the real world.">Student at Sun Yat-sen University (Shenzhen Campus) who prefers systems engineering that faces low-level protocols head-on and runs reliably in the real world.</p>
+        <p data-zh="从为 AI 编程工作台构建零依赖生命周期编排引擎，到在 Ubuntu Wayland 上打造原生效率终端与 GNOME 50 桌面外壳，再到在 AMD ROCm 平台上跑通工业机械臂 SmolVLA 真机抓取与 HarmonyOS NEXT 离线应用——我习惯以强类型约束、自动化测试与清晰边界，把想法做成可长期演进的开源软件。" data-en="From a zero-dependency lifecycle orchestration engine for AI coding workbenches, to a native productivity terminal and GNOME 50 desktop shell on Ubuntu Wayland, to SmolVLA real-robot grasping on AMD ROCm and an offline HarmonyOS NEXT app — I build ideas into open-source software that can evolve for years, with strict invariants, automated tests, and clean boundaries.">From a zero-dependency lifecycle orchestration engine for AI coding workbenches, to a native productivity terminal and GNOME 50 desktop shell on Ubuntu Wayland, to SmolVLA real-robot grasping on AMD ROCm and an offline HarmonyOS NEXT app — I build ideas into open-source software that can evolve for years, with strict invariants, automated tests, and clean boundaries.</p>
+        <p data-zh="我重审美，也重工程纪律。Pankin 的 &lt;b&gt;Graphite Glass&lt;/b&gt; 设计系统、AGY Guise 的 11 套主题是前者；生命周期 hook 物理守门、测试门禁、诚实标注能力边界是后者。好看和可靠，在我这里不是二选一。" data-en="I care about both aesthetics and engineering discipline. Pankin’s &lt;b&gt;Graphite Glass&lt;/b&gt; design system and AGY Guise’s 11 themes are the former; hook-enforced guardrails, test gates, and honestly labeled capability boundaries are the latter.">I care about both aesthetics and engineering discipline. Pankin’s <b>Graphite Glass</b> design system and AGY Guise’s 11 themes are the former; hook-enforced guardrails, test gates, and honestly labeled capability boundaries are the latter.</p>
+        <div class="chips">
+          <span data-zh="中山大学 · 深圳校区" data-en="Sun Yat-sen Univ. · Shenzhen">Sun Yat-sen Univ. · Shenzhen</span>          <span>GitHub @demgkp1</span>          <span>AI Agent · Linux · Embodied AI</span>          <span data-zh="开源与系统工程" data-en="Open source &amp; systems">Open source &amp; systems</span>
+        </div>
+        <div class="now">
+          <div class="now-head"><span class="now-badge" data-zh="NOW · 正在推进" data-en="NOW · CURRENT FOCUS">NOW · CURRENT FOCUS</span><span class="now-date">2026.12</span></div>
+          <ul>
+            <li data-zh="持续演进 BatonHook（v1.0.0，原 pro-flash-orchestrator）与 antigravity-guise（v0.2.2），完善多 IDE 适配器与零依赖体验。" data-en="Iterating on BatonHook (v1.0.0, formerly pro-flash-orchestrator) and antigravity-guise (v0.2.2): multi-IDE adapters and a zero-dependency experience.">Iterating on BatonHook (v1.0.0, formerly pro-flash-orchestrator) and antigravity-guise (v0.2.2): multi-IDE adapters and a zero-dependency experience.</li>
+            <li data-zh="维护 Pankin（v0.5.3）现代 Linux 桌面效率终端与 Ubuntu-Quickshell（v1.1.0）双后端桌面外壳。" data-en="Maintaining Pankin (v0.5.3), the modern Linux desktop terminal, and Ubuntu-Quickshell (v1.1.0), the dual-backend desktop shell.">Maintaining Pankin (v0.5.3), the modern Linux desktop terminal, and Ubuntu-Quickshell (v1.1.0), the dual-backend desktop shell.</li>
+            <li data-zh="推进 smolvla-hansrobot 具身智能真机抓取调试，并备战 2026 APMCM 数学建模竞赛。" data-en="Advancing smolvla-hansrobot real-robot grasping, and preparing for the 2026 APMCM mathematical modeling contest.">Advancing smolvla-hansrobot real-robot grasping, and preparing for the 2026 APMCM mathematical modeling contest.</li>
+            <li data-zh="年级与专业方向：大三 · 智能科学与技术专业" data-en="Grade &amp; Major: Junior (3rd-year) · Intelligent Science and Technology">Grade &amp; Major: Junior (3rd-year) · Intelligent Science and Technology</li>
+          </ul>
+          <div class="now-foot"><span data-zh="中国 · 深圳" data-en="Shenzhen, China">Shenzhen, China</span><b data-zh="开放工程实习（AI Agent / 系统工具 / 嵌入式与具身方向）与开源交流" data-en="Open to engineering internships (AI Agent, systems tooling, embedded &amp; embodied AI) &amp; open-source exchange">Open to engineering internships (AI Agent, systems tooling, embedded &amp; embodied AI) &amp; open-source exchange</b></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 精选 -->
+<section class="sec" id="featured">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="rv">
+        <p class="eyebrow" data-zh="精选项目" data-en="FEATURED PROJECTS">FEATURED PROJECTS</p>
+        <h2 data-zh="先看这五件。" data-en="Start with these five.">Start with these five.</h2>
+        <p data-zh="覆盖 AI Agent 编排与体验、Linux 桌面终端、HarmonyOS NEXT 原生应用与桌面 Shell 五个方向。点开任意卡片可看架构拆解与克隆命令。" data-en="Five representative projects spanning AI Agent orchestration and experience, Linux desktop tooling, a native HarmonyOS NEXT app, and a desktop shell. Open any card for the architecture breakdown and clone command.">Five representative projects spanning AI Agent orchestration and experience, Linux desktop tooling, a native HarmonyOS NEXT app, and a desktop shell. Open any card for the architecture breakdown and clone command.</p>
+      </div>
+      <a class="more" href="#projects"><span data-zh="全部 8 个项目" data-en="All 8 projects">All 8 projects</span><span class="chev"></span></a>
+    </div>
+
+    <article class="flag">
+      <div>
+        <div class="kicker"><span class="rank" data-zh="01 · 旗舰" data-en="01 · Flagship">01 · Flagship</span><span class="ver">v1.0.0 · 2026-12-17</span><span class="ver" data-zh="AI Agent 工具链" data-en="AI Agent Tooling">AI Agent Tooling</span></div>
+        <h3 data-zh="BatonHook" data-en="BatonHook">BatonHook</h3>
+        <p class="lead" data-zh="生命周期 hook 编排引擎：旗舰模型做架构与基准实现，轻量 worker 并发扇出做探索、外围与测试——并发度由模型自主决定，但被安全硬顶锁住。" data-en="A lifecycle-hook orchestration engine: the flagship model owns architecture and reference code while lightweight workers fan out concurrently for exploration, peripheral work, and tests — concurrency decided by the model, locked by a safety hard cap.">A lifecycle-hook orchestration engine: the flagship model owns architecture and reference code while lightweight workers fan out concurrently for exploration, peripheral work, and tests — concurrency decided by the model, locked by a safety hard cap.</p>
+        <p class="value" data-zh="解决多智能体协作中的配额耗尽与上下文退化；v1.0.0（原 pro-flash-orchestrator）统一 BATON_* 环境变量与 /baton 技能并支持跨平台自动迁移，把「并发多少」变成有硬顶、有控件、有审计上限的工程机制。" data-en="Tames quota exhaustion and context decay in multi-agent workflows; v1.0.0 (formerly pro-flash-orchestrator) unifies BATON_* env vars, the /baton skill, and automatic legacy migration while turning “how much concurrency” into an engineering mechanism with a hard cap, a control, and an audit ceiling.">Tames quota exhaustion and context decay in multi-agent workflows; v1.0.0 (formerly pro-flash-orchestrator) unifies BATON_* env vars, the /baton skill, and automatic legacy migration while turning “how much concurrency” into an engineering mechanism with a hard cap, a control, and an audit ceiling.</p>
+        <ul class="evidence">
+          <li data-zh="模型自主并发扇出，默认安全硬顶 10、最高 16；侧边栏 #max-fanout 控件与 BATON_MAX_FANOUT 覆盖，auto 档位批次自动升档" data-en="Model-driven fan-out, default safety hard cap 10, max 16; #max-fanout sidebar control with BATON_MAX_FANOUT override and auto tier-up">Model-driven fan-out, default safety hard cap 10, max 16; #max-fanout sidebar control with BATON_MAX_FANOUT override and auto tier-up</li>
+          <li data-zh="动态 auditCap（默认 20）；batchFileClaims 文件互斥、build.lock、BATON_THRASH_LIMIT=3 熔断与 S1 状态文件防护" data-en="Dynamic auditCap (default 20); batchFileClaims file mutexes, build.lock, BATON_THRASH_LIMIT=3 breaker, S1 state-file guards">Dynamic auditCap (default 20); batchFileClaims file mutexes, build.lock, BATON_THRASH_LIMIT=3 breaker, S1 state-file guards</li>
+          <li data-zh="v1.0.0 统一 BATON_* &gt; PRO_* &gt; ARGON_* 环境变量与 /baton 技能（保留 /flash-dev），支持 Antigravity / Claude Code / Codex L2、Cursor L1、通用 Skill L0 跨平台自动迁移与 PostToolUse 自愈" data-en="v1.0.0 unifies BATON_* &gt; PRO_* &gt; ARGON_* env precedence and /baton skill (/flash-dev alias retained), with automatic legacy migration across Antigravity / Claude Code / Codex L2, Cursor L1, generic Skill L0, and PostToolUse self-healing">v1.0.0 unifies BATON_* &gt; PRO_* &gt; ARGON_* env precedence and /baton skill (/flash-dev alias retained), with automatic legacy migration across Antigravity / Claude Code / Codex L2, Cursor L1, generic Skill L0, and PostToolUse self-healing</li>
+          <li data-zh="117 项自检 / Doctor 全绿（117/117 Passed），5 个平台包发布与 1.96 KB 纯矢量 Logo" data-en="Doctor v1.0.0: 117/117 Passed, five platform packages released, and a 1.96 KB pure-vector logo">Doctor v1.0.0: 117/117 Passed, five platform packages released, and a 1.96 KB pure-vector logo</li>
+        </ul>
+        <div class="tags"><span data-zh="Agent 编排" data-en="Agent orchestration">Agent orchestration</span><span data-zh="并发扇出" data-en="Concurrent fan-out">Concurrent fan-out</span><span>Lifecycle Hooks</span><span data-zh="多宿主适配" data-en="Multi-host adapters">Multi-host adapters</span><span data-zh="配额治理" data-en="Quota governance">Quota governance</span></div>
+        <div class="card-cta">
+          <button type="button" class="btn" data-open-project="BatonHook" data-zh="查看架构拆解" data-en="Architecture breakdown">Architecture breakdown</button>
+          <a class="more" href="https://github.com/demgkp1/BatonHook" target="_blank" rel="noopener noreferrer"><span data-zh="查看仓库" data-en="Repository">Repository</span><span class="chev"></span></a>
+        </div>
+      </div>
+      <div class="layers" aria-label="Adapter tiers" data-zh-aria="适配层级示意" data-en-aria="Adapter tiers">
+        <div class="layer hot"><span class="lv">L2</span><b>Antigravity</b><span data-zh="完整编排" data-en="Full orchestration">Full orchestration</span></div>
+        <div class="layer hot"><span class="lv">L2</span><b>Codex / Claude Code</b><span data-zh="完整编排" data-en="Full orchestration">Full orchestration</span></div>
+        <div class="layer"><span class="lv">L1</span><b>Cursor</b><span data-zh="适配中" data-en="Adapter in progress">Adapter in progress</span></div>
+        <div class="layer"><span class="lv">L0</span><b data-zh="通用 Skill" data-en="Generic Skill">Generic Skill</b><span data-zh="任意宿主" data-en="Any host">Any host</span></div>
+        <div class="layer"><span class="lv" data-zh="核心" data-en="Core">Core</span><b data-zh="分工契约" data-en="Division contract">Division contract</b><span data-zh="扇出硬顶 10 · auditCap 20" data-en="Fan-out cap 10 · auditCap 20">Fan-out cap 10 · auditCap 20</span></div>
+      </div>
+    </article>
+
+    <div class="duo">
+      <article class="card">
+        <div class="kicker"><span class="rank" data-zh="02 · 同线双产品" data-en="02 · Same line, second product">02 · Same line, second product</span><span class="ver">v0.2.2 · 2026-12-16</span><span class="ver" data-zh="Agent 体验" data-en="Agent Experience">Agent Experience</span></div>
+        <h3 data-zh="AGY Guise" data-en="AGY Guise">AGY Guise</h3>
+        <p class="lead" data-zh="与 BatonHook 同属一条 Agent 工具链：一个管编排，一个管体验。面向 Antigravity 等 AI 编程工作台的零第三方依赖换肤插件，现支持 11 套主题、5 款动态场景壁纸实机预览与 41 项配置热更新。" data-en="The other half of the same Agent tooling line: BatonHook runs orchestration, Guise runs experience. A zero-third-party-dependency theming plugin for Antigravity (AI coding workbench) — 11 themes, 5 dynamic scene wallpapers with live preview, and 41 hot-reloadable options.">The other half of the same Agent tooling line: BatonHook runs orchestration, Guise runs experience. A zero-third-party-dependency theming plugin for Antigravity (AI coding workbench) — 11 themes, 5 dynamic scene wallpapers with live preview, and 41 hot-reloadable options.</p>
+        <ul class="evidence">
+          <li data-zh="自定义图片壁纸 + WCAG 自适应配色，原生侧边栏面板（含标题防重叠修复），41 项配置热更新" data-en="Custom image wallpaper with WCAG-adaptive colors, native sidebar panel (with title anti-overlap fix), 41 hot-reloadable options">Custom image wallpaper with WCAG-adaptive colors, native sidebar panel (with title anti-overlap fix), 41 hot-reloadable options</li>
+          <li data-zh="内置版本检测与面板 / 抽屉 / CLI 一键更新" data-en="Built-in version checks with one-click updates from panel, drawer, or CLI">Built-in version checks with one-click updates from panel, drawer, or CLI</li>
+          <li data-zh="5 款动态场景壁纸实机预览、WebGL2 光影粒子与像素四宠，零第三方依赖" data-en="5 dynamic scene wallpapers with live preview, WebGL2 light particles and pixel companions, zero third-party dependencies">5 dynamic scene wallpapers with live preview, WebGL2 light particles and pixel companions, zero third-party dependencies</li>
+        </ul>
+        <div class="tags"><span>Node.js ESM</span><span>WebGL2</span><span data-zh="WCAG 自适应" data-en="WCAG adaptive">WCAG adaptive</span><span data-zh="热更新配置" data-en="Hot-reload config">Hot-reload config</span><span data-zh="零第三方依赖" data-en="Zero third-party deps">Zero third-party deps</span></div>
+        <div class="spacer"></div>
+        <div class="card-cta">
+          <button type="button" class="btn" data-open-project="antigravity-guise" data-zh="查看详情" data-en="Details">Details</button>
+          <a class="more" href="https://github.com/demgkp1/antigravity-guise" target="_blank" rel="noopener noreferrer"><span data-zh="查看仓库" data-en="Repository">Repository</span><span class="chev"></span></a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="kicker"><span class="rank" data-zh="03" data-en="03">03</span><span class="ver">v0.5.3 · 2026-12-06</span><span class="ver" data-zh="原生桌面系统" data-en="Native Desktop">Native Desktop</span></div>
+        <h3 data-zh="Pankin" data-en="Pankin">Pankin</h3>
+        <p class="lead" data-zh="Ubuntu / Wayland 原生桌面效率终端：启动器、剪贴板、划词 AI 超级面板、鼠标手势、FolderJump 与批量重命名，一体成型。" data-en="A native Ubuntu / Wayland desktop productivity terminal: launcher, clipboard, selection AI panel, mouse gestures, FolderJump, and batch renaming in one piece.">A native Ubuntu / Wayland desktop productivity terminal: launcher, clipboard, selection AI panel, mouse gestures, FolderJump, and batch renaming in one piece.</p>
+        <p class="value" data-zh="完整度最高的桌面端作品——不是概念 demo，而是有测试、有打包、能装进日常工作流的原生软件。" data-en="My most complete desktop product — not a demo, but native software with tests, packaging, and a place in a daily workflow.">My most complete desktop product — not a demo, but native software with tests, packaging, and a place in a daily workflow.</p>
+        <ul class="evidence">
+          <li data-zh="v0.5.3 新增原生 Linux 系统托盘、应用内更新器与 Wayland 快捷键修复" data-en="v0.5.3 added a native Linux system tray, in-app updater, and Wayland shortcut fixes">v0.5.3 added a native Linux system tray, in-app updater, and Wayland shortcut fixes</li>
+          <li data-zh="v0.5.2 AppImage 子进程环境隔离、v0.5.1 桌面入口自动同步；手势识别有独立状态机与测试" data-en="v0.5.2 AppImage subprocess environment isolation, v0.5.1 desktop-entry auto-sync; gesture recognition has its own state machine and tests">v0.5.2 AppImage subprocess environment isolation, v0.5.1 desktop-entry auto-sync; gesture recognition has its own state machine and tests</li>
+          <li data-zh=".NET 8/10 + Avalonia 11，379 + 80 项测试，可打包 .deb / AppImage" data-en=".NET 8/10 + Avalonia 11, 379 + 80 tests, packaged as .deb / AppImage">.NET 8/10 + Avalonia 11, 379 + 80 tests, packaged as .deb / AppImage</li>
+        </ul>
+        <div class="tags"><span>.NET</span><span>Avalonia</span><span>Wayland</span><span data-zh="鼠标手势" data-en="Mouse gestures">Mouse gestures</span><span data-zh="桌面效率" data-en="Desktop productivity">Desktop productivity</span></div>
+        <div class="spacer"></div>
+        <div class="card-cta">
+          <button type="button" class="btn" data-open-project="Pankin" data-zh="查看详情" data-en="Details">Details</button>
+          <a class="more" href="https://github.com/demgkp1/Pankin" target="_blank" rel="noopener noreferrer"><span data-zh="查看仓库" data-en="Repository">Repository</span><span class="chev"></span></a>
+        </div>
+      </article>
+    </div>
+
+    <div class="duo">
+      <article class="card">
+        <div class="kicker"><span class="rank" data-zh="04" data-en="04">04</span><span class="ver">UI 2.0 · 2026-12-15</span><span class="ver" data-zh="HarmonyOS NEXT" data-en="HarmonyOS NEXT">HarmonyOS NEXT</span></div>
+        <h3 data-zh="EmbedLab" data-en="EmbedLab">EmbedLab</h3>
+        <p class="lead" data-zh="HarmonyOS NEXT 原生 ArkUI / ArkTS 嵌入式系统离线学习平台，现代 Bento 风格：34 章精讲、170 道练习、28 张图解，纯本地、无账号、离线可用。" data-en="A native HarmonyOS NEXT (ArkUI / ArkTS) offline learning platform for embedded systems, in a modern Bento style: 34 chapters, 170 exercises, 28 diagrams — fully local, no account, works offline.">A native HarmonyOS NEXT (ArkUI / ArkTS) offline learning platform for embedded systems, in a modern Bento style: 34 chapters, 170 exercises, 28 diagrams — fully local, no account, works offline.</p>
+        <p class="value" data-zh="12 月 15 日落地的 UI 2.0 并非表面换皮——深浅双色零重启切换、浮空液态毛玻璃底栏与全套自研 Canvas 图表，让内容、练习与进度在同一仪表盘内闭环。" data-en="UI 2.0 (Dec 15) is not a surface reskin — dual light/dark themes with zero-restart switching, a floating liquid-glass tab bar, and hand-built Canvas charts close the content, exercise, and progress loop in one dashboard.">UI 2.0 (Dec 15) is not a surface reskin — dual light/dark themes with zero-restart switching, a floating liquid-glass tab bar, and hand-built Canvas charts close the content, exercise, and progress loop in one dashboard.</p>
+        <ul class="evidence">
+          <li data-zh="双主题系统：base / dark 双套 38 组语义颜色资源，跟随系统 / 浅色 / 深色三联微缩预览，零重启切换" data-en="Dual themes: base/dark sets of 38 semantic color resources, system/light/dark triple mini-previews, zero-restart switching">Dual themes: base/dark sets of 38 semantic color resources, system/light/dark triple mini-previews, zero-restart switching</li>
+          <li data-zh="Bento 仪表盘首页、浮空毛玻璃 3-Tab 胶囊底栏与 bindSheet 纯内存检索，全套图表与动效均自研 Canvas（零第三方 UI 库）" data-en="Bento dashboard home, floating glass 3-tab capsule bar, and bindSheet in-memory search — all charts and effects hand-built in Canvas with zero third-party UI libraries">Bento dashboard home, floating glass 3-tab capsule bar, and bindSheet in-memory search — all charts and effects hand-built in Canvas with zero third-party UI libraries</li>
+          <li data-zh="34 章精讲、170 道即点即判练习与 28 张高清图解（支持 1.0–4.0x 缩放）；滚到底自动标记已学，进度本地持久化并带自愈" data-en="34 chapters, 170 instant-graded exercises, and 28 high-res diagrams (1.0–4.0x zoom); scroll-to-bottom auto-marks learned with self-healing local persistence">34 chapters, 170 instant-graded exercises, and 28 high-res diagrams (1.0–4.0x zoom); scroll-to-bottom auto-marks learned with self-healing local persistence</li>
+        </ul>
+        <div class="tags"><span>ArkTS</span><span>ArkUI</span><span>Bento UI</span><span data-zh="深浅双主题" data-en="Dual themes">Dual themes</span><span data-zh="自研 Canvas" data-en="Hand-built Canvas">Hand-built Canvas</span><span data-zh="离线优先" data-en="Offline-first">Offline-first</span></div>
+        <div class="spacer"></div>
+        <div class="card-cta">
+          <button type="button" class="btn" data-open-project="EmbedLab" data-zh="查看详情" data-en="Details">Details</button>
+          <a class="more" href="https://github.com/demgkp1/EmbedLab" target="_blank" rel="noopener noreferrer"><span data-zh="查看仓库" data-en="Repository">Repository</span><span class="chev"></span></a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="kicker"><span class="rank" data-zh="05 · 已发布" data-en="05 · Released">05 · Released</span><span class="ver">v1.1.0 · 2026-11-22</span><span class="ver" data-zh="桌面 Shell" data-en="Desktop Shell">Desktop Shell</span></div>
+        <h3 data-zh="Ubuntu-Quickshell" data-en="Ubuntu-Quickshell">Ubuntu-Quickshell</h3>
+        <p class="lead" data-zh="Niri / GNOME 双后端桌面 shell：Ayatana 托盘桥接、i18n 中文、启动去重，已正式发布 v1.1.0。" data-en="A Niri / GNOME dual-backend desktop shell: Ayatana tray bridging, Chinese i18n, launch deduplication — formally released as v1.1.0.">A Niri / GNOME dual-backend desktop shell: Ayatana tray bridging, Chinese i18n, launch deduplication — formally released as v1.1.0.</p>
+        <ul class="evidence">
+          <li data-zh="Mutter X11 集成、Matugen 取色、QuickSettings / TopBar 视觉门禁" data-en="Mutter X11 integration, Matugen color extraction, QuickSettings / TopBar visual gates">Mutter X11 integration, Matugen color extraction, QuickSettings / TopBar visual gates</li>
+          <li data-zh="债务棘轮持续收紧：stub 47 → 27" data-en="Debt ratchet kept tightening: stubs 47 → 27">Debt ratchet kept tightening: stubs 47 → 27</li>
+          <li data-zh="诚实边界：GNOME 模糊等能力仍受平台限制" data-en="Honest boundary: GNOME blur and similar capabilities remain platform-limited">Honest boundary: GNOME blur and similar capabilities remain platform-limited</li>
+        </ul>
+        <div class="tags"><span>QML / Qt</span><span>Niri / GNOME</span><span data-zh="D-Bus 桥接" data-en="D-Bus bridge">D-Bus bridge</span><span>Nix</span><span data-zh="视觉门禁" data-en="Visual gates">Visual gates</span></div>
+        <div class="spacer"></div>
+        <div class="card-cta">
+          <button type="button" class="btn" data-open-project="Ubuntu-Quickshell" data-zh="查看详情" data-en="Details">Details</button>
+          <a class="more" href="https://github.com/demgkp1/Ubuntu-Quickshell" target="_blank" rel="noopener noreferrer"><span data-zh="查看仓库" data-en="Repository">Repository</span><span class="chev"></span></a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 真机画廊（舞台式） -->
+<section class="sec gallery-sec" id="gallery">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="rv">
+        <p class="eyebrow" data-zh="真机画廊" data-en="REAL-DEVICE GALLERY">REAL-DEVICE GALLERY</p>
+        <h2 data-zh="长这样，不是概念图。" data-en="This is what it looks like. Not concept art.">This is what it looks like. Not concept art.</h2>
+        <p data-zh="全部取自各仓库的真实界面截图与实测图：Pankin 各模块、Guise 主题、EmbedLab UI 2.0 双主题界面、Quickshell 视觉基准、ArchLab 曲线。点击舞台可放大。" data-en="Real screenshots and measured figures from the repositories: Pankin modules, Guise themes, EmbedLab UI 2.0 in both themes, Quickshell visual benchmarks, ArchLab curves. Click the stage to enlarge.">Real screenshots and measured figures from the repositories: Pankin modules, Guise themes, EmbedLab UI 2.0 in both themes, Quickshell visual benchmarks, ArchLab curves. Click the stage to enlarge.</p>
+      </div>
+    </div>
+    <div class="stage-shell rv">
+    <div class="stage">
+      <div class="stage-view" id="stageView">
+        <img id="stageImg" src="../assets/gallery-0.webp" loading="lazy" decoding="async" alt="">
+        <div class="phone-trio" id="phoneTrio"></div>
+        <div class="phone-hint" aria-hidden="true"><span data-zh="横向滑动查看三张界面" data-en="Swipe sideways for all three screens">Swipe sideways for all three screens</span><span class="phone-progress"><i id="phoneProgressThumb"></i></span></div>
+        <button type="button" class="stage-zoom-btn" id="stageZoomBtn" aria-label="Enlarge current image" data-zh-aria="放大查看当前图片" data-en-aria="Enlarge current image"><span data-zh="放大查看" data-en="Enlarge">Enlarge</span></button>
+      </div>
+      <div class="stage-cap">
+        <div>
+          <h3 id="stageTitle">Pankin Fast Launcher · live on Ubuntu + Niri Wayland</h3>
+          <p id="stageDesc">Pinyin fuzzy search, recent &amp; pinned app grid, keyboard hints, and the Graphite Glass UI.</p>
+        </div>
+        <div class="stage-nav">
+          <span class="stage-count" id="stageCount" aria-live="polite">1 / 13</span>
+          <button type="button" class="round-btn prev" id="stagePrev" aria-label="Previous image" data-zh-aria="上一张" data-en-aria="Previous image"><span class="chev"></span></button>
+          <button type="button" class="round-btn" id="stageNext" aria-label="Next image" data-zh-aria="下一张" data-en-aria="Next image"><span class="chev"></span></button>
+        </div>
+      </div>
+    </div>
+    <div class="thumbs" id="stageThumbs" aria-label="Gallery thumbnails" data-zh-aria="画廊缩略图" data-en-aria="Gallery thumbnails"></div>
+    </div>
+  </div>
+</section>
+
+<!-- 最近在做 -->
+<section class="sec timeline-sec" id="updates">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="rv">
+        <p class="eyebrow" data-zh="最近在做" data-en="RECENT WORK">RECENT WORK</p>
+        <h2 data-zh="持续出货中。" data-en="Shipping, continuously.">Shipping, continuously.</h2>
+        <p data-zh="近三个月的发布记录，版本号后面都有真实的机制变化。" data-en="Release history from the last three months — every version number comes with a real mechanism change behind it.">Release history from the last three months — every version number comes with a real mechanism change behind it.</p>
+      </div>
+      <a class="more" href="#notes"><span data-zh="看架构笔记" data-en="Read architecture notes">Read architecture notes</span><span class="chev"></span></a>
+    </div>
+    <ol class="tl" id="updatesTimeline">
+      <li class="hot">
+        <time datetime="2026-12-17">2026-12-17</time>
+        <div>
+          <h3><span>BatonHook</span> <span class="status">v1.0.0</span></h3>
+          <p data-zh="原 pro-flash-orchestrator 正式更名为 BatonHook 并发布 v1.0.0：统一 BATON_* 环境变量前缀（向下兼容 PRO_* / ARGON_*）、规范化 /baton 技能、跨受护平台自动迁移历史配置，并换用 1.96 KB 纯矢量 Logo。" data-en="pro-flash-orchestrator is officially renamed to BatonHook with v1.0.0: unified BATON_* env prefix (backward-compatible with PRO_* / ARGON_*), canonical /baton skill, automatic legacy migration across guarded platforms, and a 1.96 KB pure-vector logo.">pro-flash-orchestrator is officially renamed to BatonHook with v1.0.0: unified BATON_* env prefix (backward-compatible with PRO_* / ARGON_*), canonical /baton skill, automatic legacy migration across guarded platforms, and a 1.96 KB pure-vector logo.</p>
+        </div>
+        <a class="go" href="https://github.com/demgkp1/BatonHook" target="_blank" rel="noopener noreferrer"><span data-zh="仓库" data-en="Repo">Repo</span><span class="chev"></span></a>
+      </li>
+      <li class="hot">
+        <time datetime="2026-12-16">2026-12-16</time>
+        <div>
+          <h3><span>AGY Guise</span> <span class="status">v0.2.2</span></h3>
+          <p data-zh="v0.2.0 → v0.2.2：11 套主题、5 款动态场景壁纸实机预览、41 项配置热更新、内置一键更新与侧边栏标题防重叠修复。" data-en="v0.2.0 → v0.2.2: 11 themes, 5 dynamic scene wallpapers with live preview, 41 hot-reloadable options, built-in one-click update, and sidebar title anti-overlap fix.">v0.2.0 → v0.2.2: 11 themes, 5 dynamic scene wallpapers with live preview, 41 hot-reloadable options, built-in one-click update, and sidebar title anti-overlap fix.</p>
+        </div>
+        <a class="go" href="https://github.com/demgkp1/antigravity-guise" target="_blank" rel="noopener noreferrer"><span data-zh="仓库" data-en="Repo">Repo</span><span class="chev"></span></a>
+      </li>
+      <li class="hot">
+        <time datetime="2026-12-15">2026-12-15</time>
+        <div>
+          <h3><span data-zh="Pro-Flash Orchestrator（现 BatonHook）" data-en="Pro-Flash Orchestrator (now BatonHook)">Pro-Flash Orchestrator (now BatonHook)</span> <span class="status">v0.9.2</span></h3>
+          <p data-zh="模型自主并发扇出，安全硬顶 10（最高 16），侧边栏 #max-fanout 控件与 auto 升档。" data-en="Model-driven concurrent fan-out with a safety hard cap of 10 (max 16), the #max-fanout sidebar control, and auto tier-up.">Model-driven concurrent fan-out with a safety hard cap of 10 (max 16), the #max-fanout sidebar control, and auto tier-up.</p>
+        </div>
+        <a class="go" href="https://github.com/demgkp1/BatonHook" target="_blank" rel="noopener noreferrer"><span data-zh="仓库" data-en="Repo">Repo</span><span class="chev"></span></a>
+      </li>
+      <li class="hot">
+        <time datetime="2026-12-15">2026-12-15</time>
+        <div>
+          <h3><span>EmbedLab</span> <span class="status">UI 2.0</span></h3>
+          <p data-zh="界面整体重构：深浅双色零重启切换、Bento 仪表盘首页、浮空毛玻璃胶囊底栏与快速搜索，全套自研 Canvas 图表、零第三方 UI 库；170 道练习与 94 条单元测试同步落地。" data-en="Full UI redesign: light/dark themes with zero-restart switching, a Bento dashboard home, a floating glass capsule tab bar with quick search, and hand-built Canvas charts — zero third-party UI libraries. 170 exercises and 94 unit tests landed with it.">Full UI redesign: light/dark themes with zero-restart switching, a Bento dashboard home, a floating glass capsule tab bar with quick search, and hand-built Canvas charts — zero third-party UI libraries. 170 exercises and 94 unit tests landed with it.</p>
+        </div>
+        <a class="go" href="https://github.com/demgkp1/EmbedLab" target="_blank" rel="noopener noreferrer"><span data-zh="仓库" data-en="Repo">Repo</span><span class="chev"></span></a>
+      </li>
+      <li>
+        <time datetime="2026-12-08">2026-12-08</time>
+        <div>
+          <h3><span data-zh="Pro-Flash Orchestrator（现 BatonHook）" data-en="Pro-Flash Orchestrator (now BatonHook)">Pro-Flash Orchestrator (now BatonHook)</span> <span class="status gray">v0.9.1 Release</span></h3>
+          <p data-zh="原生 Orchestrator coexist、PostToolUse 自愈、ROI 面板，5 个平台包正式发布。" data-en="Native Orchestrator coexistence, PostToolUse self-healing, ROI panel, and five platform packages formally released.">Native Orchestrator coexistence, PostToolUse self-healing, ROI panel, and five platform packages formally released.</p>
+        </div>
+        <a class="go" href="https://github.com/demgkp1/BatonHook" target="_blank" rel="noopener noreferrer"><span data-zh="仓库" data-en="Repo">Repo</span><span class="chev"></span></a>
+      </li>
+      <li class="tl-extra">
+        <time datetime="2026-12-06">2026-12-06</time>
+        <div>
+          <h3><span>Pankin · AGY Guise</span> <span class="status gray" data-zh="v0.5.3 · v0.1.0 首发" data-en="v0.5.3 · v0.1.0 debut">v0.5.3 · v0.1.0 debut</span></h3>
+          <p data-zh="Pankin 加上原生系统托盘与应用内更新器；同一天，AGY Guise 零依赖换肤插件首发。" data-en="Pankin gained a native system tray and in-app updater; the same day, the zero-dependency AGY Guise theming plugin debuted.">Pankin gained a native system tray and in-app updater; the same day, the zero-dependency AGY Guise theming plugin debuted.</p>
+        </div>
+        <span>
+          <a class="go" href="https://github.com/demgkp1/Pankin" target="_blank" rel="noopener noreferrer">Pankin<span class="chev"></span></a>
+          <a class="go" href="https://github.com/demgkp1/antigravity-guise" target="_blank" rel="noopener noreferrer">AGY Guise<span class="chev"></span></a>
+        </span>
+      </li>
+      <li class="tl-extra">
+        <time datetime="2026-11-22">2026-11-22</time>
+        <div>
+          <h3><span>Ubuntu-Quickshell</span> <span class="status gray">v1.1.0</span></h3>
+          <p data-zh="Niri / GNOME 双后端桌面 shell 正式发布：Ayatana 托盘桥接、中文 i18n、启动去重。" data-en="Niri / GNOME dual-backend desktop shell formally released: Ayatana tray bridging, Chinese i18n, launch deduplication.">Niri / GNOME dual-backend desktop shell formally released: Ayatana tray bridging, Chinese i18n, launch deduplication.</p>
+        </div>
+        <a class="go" href="https://github.com/demgkp1/Ubuntu-Quickshell" target="_blank" rel="noopener noreferrer"><span data-zh="仓库" data-en="Repo">Repo</span><span class="chev"></span></a>
+      </li>
+      <li class="tl-extra">
+        <time datetime="2026-11-21">2026-11-21</time>
+        <div>
+          <h3><span>SmolVLA × HansRobot</span> <span class="status gray" data-zh="真机闭环" data-en="Real-robot loop">Real-robot loop</span></h3>
+          <p data-zh="遥操作示教、AMD RX 9070 GRE（ROCm）上 SmolVLA LoRA 微调、pickplace 训练 checkpoint 与安全守卫真机部署。" data-en="Teleop teaching, SmolVLA LoRA fine-tuning on AMD RX 9070 GRE (ROCm), a trained pickplace checkpoint, and safety-gated real-robot deployment.">Teleop teaching, SmolVLA LoRA fine-tuning on AMD RX 9070 GRE (ROCm), a trained pickplace checkpoint, and safety-gated real-robot deployment.</p>
+        </div>
+        <a class="go" href="https://github.com/demgkp1/smolvla-hansrobot" target="_blank" rel="noopener noreferrer"><span data-zh="仓库" data-en="Repo">Repo</span><span class="chev"></span></a>
+      </li>
+      <li class="tl-extra">
+        <time datetime="2026-11-19">2026-11-19</time>
+        <div>
+          <h3><span>ArchLab</span> <span class="status gray" data-zh="研究更新" data-en="Research update">Research update</span></h3>
+          <p data-zh="后 Transformer 视觉骨干基准与自研 FreqVSSDHybrid：5 模型 × 4 分辨率实测、ERF 解剖。" data-en="Post-Transformer vision backbone benchmarks and the home-grown FreqVSSDHybrid: measured 5 models × 4 resolutions, ERF dissection.">Post-Transformer vision backbone benchmarks and the home-grown FreqVSSDHybrid: measured 5 models × 4 resolutions, ERF dissection.</p>
+        </div>
+        <a class="go" href="https://github.com/demgkp1/archlab" target="_blank" rel="noopener noreferrer"><span data-zh="仓库" data-en="Repo">Repo</span><span class="chev"></span></a>
+      </li>
+      <li class="tl-extra">
+        <time datetime="2026-11-17">2026-11-17</time>
+        <div>
+          <h3><span>ubuntu-niri</span> <span class="status gray" data-zh="Fork · Wayland 实验" data-en="Fork · Wayland experiment">Fork · Wayland experiment</span></h3>
+          <p data-zh="为 Ubuntu + Niri 滚动平铺定制的 Quickshell fork——后来双后端 Ubuntu-Quickshell 的实验源头。" data-en="A Quickshell fork tailored for Ubuntu + Niri scrollable tiling — the experiment that fed into the dual-backend Ubuntu-Quickshell.">A Quickshell fork tailored for Ubuntu + Niri scrollable tiling — the experiment that fed into the dual-backend Ubuntu-Quickshell.</p>
+        </div>
+        <a class="go" href="https://github.com/demgkp1/ubuntu-niri" target="_blank" rel="noopener noreferrer"><span data-zh="仓库" data-en="Repo">Repo</span><span class="chev"></span></a>
+      </li>
+      <li class="tl-extra">
+        <time datetime="2026-09-30">2026-09-30</time>
+        <div>
+          <h3><span>EmbedLab</span> <span class="status gray" data-zh="V1 交付" data-en="V1 delivered">V1 delivered</span></h3>
+          <p data-zh="首版交付 34 章离线正文与本地进度，为后来的习题系统与 UI 2.0 打下内容地基。" data-en="V1 shipped the 34 offline chapters with local progress — the content foundation the exercise system and UI 2.0 were later built on.">V1 shipped the 34 offline chapters with local progress — the content foundation the exercise system and UI 2.0 were later built on.</p>
+        </div>
+        <a class="go" href="https://github.com/demgkp1/EmbedLab" target="_blank" rel="noopener noreferrer"><span data-zh="仓库" data-en="Repo">Repo</span><span class="chev"></span></a>
+      </li>
+    </ol>
+    <div class="tl-toggle-wrap" id="tlToggleWrap" hidden>
+      <button type="button" class="tl-toggle" id="tlToggle" aria-expanded="false" aria-controls="updatesTimeline"></button>
+    </div>
+  </div>
+</section>
+
+<!-- 工程信条 -->
+<section class="sec banner" id="method">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="rv">
+        <p class="eyebrow" data-zh="工程信条" data-en="ENGINEERING CREED">ENGINEERING CREED</p>
+        <h2 data-zh="四条信条，都有出厂证据。" data-en="Four principles, each with shipping evidence.">Four principles, each with shipping evidence.</h2>
+        <p data-zh="不是挂在墙上的口号——每一条都对应一个已经在跑的机制，点开仓库就能核对。" data-en="Not slogans on a wall — each one maps to a mechanism already running, verifiable in the repository.">Not slogans on a wall — each one maps to a mechanism already running, verifiable in the repository.</p>
+      </div>
+    </div>
+    <div class="principles">
+      <div class="principle rv">
+        <span class="num" data-zh="信条 01" data-en="Principle 01">Principle 01</span>
+        <h3 data-zh="物理约束胜过软提示" data-en="Physical constraints over soft prompts">Physical constraints over soft prompts</h3>
+        <p data-zh="能用机制强制的，不靠自觉。分工写在提示词里只是请求，写进 hook 里才是规则。" data-en="What a mechanism can enforce should never rely on goodwill. Division of labor in a prompt is a request; in a hook, it is a rule.">What a mechanism can enforce should never rely on goodwill. Division of labor in a prompt is a request; in a hook, it is a rule.</p>
+        <p class="proof" data-zh="证据：&lt;a href=&quot;https://github.com/demgkp1/BatonHook&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;BatonHook&lt;/a&gt; 用生命周期 hook 做物理守门——读写限额、文件互斥、熔断与扇出硬顶，不靠 prompt 自觉。" data-en="Evidence: &lt;a href=&quot;https://github.com/demgkp1/BatonHook&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;BatonHook&lt;/a&gt; guards physically via lifecycle hooks — read/write quotas, file mutexes, circuit breaking, and the fan-out hard cap, not prompt discipline.">Evidence: <a href="https://github.com/demgkp1/BatonHook" target="_blank" rel="noopener noreferrer">BatonHook</a> guards physically via lifecycle hooks — read/write quotas, file mutexes, circuit breaking, and the fan-out hard cap, not prompt discipline.</p>
+      </div>
+      <div class="principle rv">
+        <span class="num" data-zh="信条 02" data-en="Principle 02">Principle 02</span>
+        <h3 data-zh="安全默认关闭" data-en="Safe by default, off by default">Safe by default, off by default</h3>
+        <p data-zh="涉及真实硬件时，危险动作必须显式开启，而不是显式关闭。默认状态永远是不会出事的那一个。" data-en="With real hardware, dangerous actions must be explicitly enabled, not explicitly disabled. The default state is always the one that cannot hurt anything.">With real hardware, dangerous actions must be explicitly enabled, not explicitly disabled. The default state is always the one that cannot hurt anything.</p>
+        <p class="proof" data-zh="证据：&lt;a href=&quot;https://github.com/demgkp1/smolvla-hansrobot&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;SmolVLA × HansRobot&lt;/a&gt; 真机默认 dry-run，执行需 &lt;code&gt;--execute --yes&lt;/code&gt; 双重确认，异常无条件 GrpStop。" data-en="Evidence: &lt;a href=&quot;https://github.com/demgkp1/smolvla-hansrobot&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;SmolVLA × HansRobot&lt;/a&gt; defaults to dry-run on the real robot; execution needs &lt;code&gt;--execute --yes&lt;/code&gt;, and any anomaly triggers an unconditional GrpStop.">Evidence: <a href="https://github.com/demgkp1/smolvla-hansrobot" target="_blank" rel="noopener noreferrer">SmolVLA × HansRobot</a> defaults to dry-run on the real robot; execution needs <code>--execute --yes</code>, and any anomaly triggers an unconditional GrpStop.</p>
+      </div>
+      <div class="principle rv">
+        <span class="num" data-zh="信条 03" data-en="Principle 03">Principle 03</span>
+        <h3 data-zh="诚实标注边界" data-en="Label boundaries honestly">Label boundaries honestly</h3>
+        <p data-zh="没做完的就写没做完，受平台限制的就明说。不宣称未验证的能力，是对用户最基本的尊重。" data-en="Unfinished work is labeled unfinished; platform limits are stated plainly. Never claiming unverified capability is basic respect for users.">Unfinished work is labeled unfinished; platform limits are stated plainly. Never claiming unverified capability is basic respect for users.</p>
+        <p class="proof" data-zh="证据：&lt;a href=&quot;https://github.com/demgkp1/Ubuntu-Quickshell&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;Ubuntu-Quickshell&lt;/a&gt; 明示 GNOME 平台能力限制；&lt;a href=&quot;https://github.com/demgkp1/archlab&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;ArchLab&lt;/a&gt; 把 CPU smoke 合成数据与实测基准分开标注。" data-en="Evidence: &lt;a href=&quot;https://github.com/demgkp1/Ubuntu-Quickshell&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;Ubuntu-Quickshell&lt;/a&gt; states its GNOME platform limits; &lt;a href=&quot;https://github.com/demgkp1/archlab&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;ArchLab&lt;/a&gt; keeps CPU-smoke synthetic data separate from measured benchmarks.">Evidence: <a href="https://github.com/demgkp1/Ubuntu-Quickshell" target="_blank" rel="noopener noreferrer">Ubuntu-Quickshell</a> states its GNOME platform limits; <a href="https://github.com/demgkp1/archlab" target="_blank" rel="noopener noreferrer">ArchLab</a> keeps CPU-smoke synthetic data separate from measured benchmarks.</p>
+      </div>
+      <div class="principle rv">
+        <span class="num" data-zh="信条 04" data-en="Principle 04">Principle 04</span>
+        <h3 data-zh="本地优先" data-en="Local-first">Local-first</h3>
+        <p data-zh="数据和计算尽量留在用户手里。能离线跑的就不上云，能本地存的就不外传。" data-en="Data and compute stay in the user’s hands where possible. If it can run offline, it does not go to the cloud; if it can be stored locally, it is not sent away.">Data and compute stay in the user’s hands where possible. If it can run offline, it does not go to the cloud; if it can be stored locally, it is not sent away.</p>
+        <p class="proof" data-zh="证据：&lt;a href=&quot;https://github.com/demgkp1/EmbedLab&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;EmbedLab&lt;/a&gt; 全离线内容资产与本地进度；&lt;a href=&quot;https://github.com/demgkp1/Pankin&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;Pankin&lt;/a&gt; 本地 SQLite 剪贴板、低内存常驻，数据不出本机。" data-en="Evidence: &lt;a href=&quot;https://github.com/demgkp1/EmbedLab&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;EmbedLab&lt;/a&gt; is fully offline with local progress; &lt;a href=&quot;https://github.com/demgkp1/Pankin&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;Pankin&lt;/a&gt; keeps its clipboard in local SQLite with a low-memory resident process.">Evidence: <a href="https://github.com/demgkp1/EmbedLab" target="_blank" rel="noopener noreferrer">EmbedLab</a> is fully offline with local progress; <a href="https://github.com/demgkp1/Pankin" target="_blank" rel="noopener noreferrer">Pankin</a> keeps its clipboard in local SQLite with a low-memory resident process.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 架构笔记 -->
+<section class="sec notes-sec" id="notes">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="rv">
+        <p class="eyebrow" data-zh="架构笔记" data-en="ARCHITECTURE NOTES">ARCHITECTURE NOTES</p>
+        <h2 data-zh="把取舍写下来。" data-en="Decisions, written down.">Decisions, written down.</h2>
+        <p data-zh="三篇来自真实项目的工程复盘——为什么用钩子替代提示词、GNOME 50 高分屏保留区怎么做、真机机械臂的安全防线如何落地。点开即可阅读全文。" data-en="Three engineering retrospectives from real projects — why hooks instead of prompts, how HiDPI struts work on GNOME 50, and the dry-run safety line for a real robot arm.">Three engineering retrospectives from real projects — why hooks instead of prompts, how HiDPI struts work on GNOME 50, and the dry-run safety line for a real robot arm.</p>
+      </div>
+    </div>
+    <div class="notes" id="notesGrid"><article class="note"><span class="tag">AI AGENT ARCHITECTURE</span><h3>Why physical lifecycle hooks beat prompt-only guardrails</h3><p>When fanning out 6 to 16 concurrent coding agents, prompt-only rules inevitably drift. Enforcing invariants at the hook layer makes orchestration deterministic.</p><div class="meta"><span>2026-12-17 · 3 min read</span><button type="button" class="more" data-open-note="note-hooks">Read the note<span class="chev"></span></button></div></article><article class="note"><span class="tag">LINUX DESKTOP SYSTEMS</span><h3>HiDPI EWMH panel reservations on GNOME 50 Wayland</h3><p>Porting a Quickshell desktop shell onto Ubuntu GNOME Shell is less about QML styling and more about window geometry, DPR scaling, and D-Bus bridging.</p><div class="meta"><span>2026-11-22 · 4 min read</span><button type="button" class="more" data-open-note="note-wayland">Read the note<span class="chev"></span></button></div></article><article class="note"><span class="tag">EMBODIED AI SAFETY</span><h3>Dry-run safety invariants for real-robot SmolVLA on AMD ROCm</h3><p>Once a vision-language-action model drives an industrial arm, accidental execution becomes a physical hazard. Safety has to be built into the CLI defaults.</p><div class="meta"><span>2026-11-21 · 3 min read</span><button type="button" class="more" data-open-note="note-robotics">Read the note<span class="chev"></span></button></div></article></div>
+  </div>
+</section>
+
+<!-- 全部项目 -->
+<section class="sec" id="projects">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="rv">
+        <p class="eyebrow" data-zh="全部项目" data-en="ALL PROJECTS">ALL PROJECTS</p>
+        <h2 data-zh="八个项目，一条主线。" data-en="Eight projects, one main line.">Eight projects, one main line.</h2>
+        <p data-zh="从编排引擎到机械臂真机闭环，按价值排序，版本与日期以代码和 Release 为准。点筛选按能力线查看，点详情看架构拆解。" data-en="From the orchestration engine to the real-robot loop, ranked by value; versions and dates follow the code and releases. Filter by capability line, or open a project for its breakdown.">From the orchestration engine to the real-robot loop, ranked by value; versions and dates follow the code and releases. Filter by capability line, or open a project for its breakdown.</p>
+      </div>
+      <a class="more" href="https://github.com/demgkp1?tab=repositories" target="_blank" rel="noopener noreferrer"><span data-zh="GitHub 全部仓库" data-en="All GitHub repositories">All GitHub repositories</span><span class="chev"></span></a>
+    </div>
+
+    <div class="filters" role="group" aria-label="Filter projects by capability" data-zh-aria="按能力线筛选项目" data-en-aria="Filter projects by capability">
+      <button type="button" data-filter="all" aria-pressed="true" data-zh="全部" data-en="All">All</button>
+      <button type="button" data-filter="agent" aria-pressed="false">Agent</button>
+      <button type="button" data-filter="desktop" aria-pressed="false" data-zh="桌面" data-en="Desktop">Desktop</button>
+      <button type="button" data-filter="embedded" aria-pressed="false" data-zh="嵌入式与机器人" data-en="Embedded &amp; Robotics">Embedded &amp; Robotics</button>
+      <button type="button" data-filter="research" aria-pressed="false" data-zh="研究" data-en="Research">Research</button>
+    </div>
+
+    <div class="index" id="projectIndex">
+      <article class="proj" data-cat="agent">
+        <span class="no">01</span>
+        <div>
+          <h3>BatonHook <span class="status">v1.0.0 · 2026-12-17</span></h3>
+          <p data-zh="生命周期 hook 编排引擎（原 pro-flash-orchestrator）：旗舰模型定架构，worker 自主并发扇出（硬顶 10、最高 16，#max-fanout 控件与 auto 升档），统一 BATON_* 前缀与 /baton 技能，动态 auditCap 与高并发防护齐备。" data-en="Lifecycle-hook orchestration engine (formerly pro-flash-orchestrator): flagship sets architecture, workers fan out autonomously (cap 10, max 16, #max-fanout control, auto tier-up), unified BATON_* prefix &amp; /baton skill, with dynamic auditCap and high-concurrency guards.">Lifecycle-hook orchestration engine (formerly pro-flash-orchestrator): flagship sets architecture, workers fan out autonomously (cap 10, max 16, #max-fanout control, auto tier-up), unified BATON_* prefix &amp; /baton skill, with dynamic auditCap and high-concurrency guards.</p>
+          <div class="meta"><span>Antigravity / Codex / Claude Code L2</span><span>Cursor L1</span><span data-zh="117/117 Doctor 全绿" data-en="117/117 Doctor passed">117/117 Doctor passed</span><span data-zh="5 个平台包" data-en="5 platform packages">5 platform packages</span></div>
+        </div>
+        <div class="actions">
+          <button type="button" class="more" data-open-project="BatonHook"><span data-zh="详情" data-en="Details">Details</span><span class="chev"></span></button>
+          <a class="go" href="https://github.com/demgkp1/BatonHook" target="_blank" rel="noopener noreferrer"><span data-zh="仓库" data-en="Repo">Repo</span><span class="chev"></span></a>
+        </div>
+      </article>
+      <article class="proj" data-cat="agent desktop">
+        <span class="no">02</span>
+        <div>
+          <h3>AGY Guise <span class="status">v0.2.2 · 2026-12-16</span></h3>
+          <p data-zh="与 BatonHook 同线双产品（编排 + 体验）：Antigravity 零依赖换肤，11 套主题、5 款动态壁纸实机预览、自定义图片壁纸 + WCAG 自适应配色、原生侧边栏面板（防重叠修复）与内置一键更新。" data-en="Second product on the same line (orchestration + experience): zero-dependency Antigravity theming — 11 themes, 5 dynamic wallpapers with live preview, custom wallpaper with WCAG-adaptive colors, native sidebar panel with anti-overlap fix, and built-in one-click updates.">Second product on the same line (orchestration + experience): zero-dependency Antigravity theming — 11 themes, 5 dynamic wallpapers with live preview, custom wallpaper with WCAG-adaptive colors, native sidebar panel with anti-overlap fix, and built-in one-click updates.</p>
+          <div class="meta"><span data-zh="41 项配置" data-en="41 config options">41 config options</span><span data-zh="WebGL2 光影粒子" data-en="WebGL2 particles">WebGL2 particles</span><span data-zh="像素四宠" data-en="Pixel companions">Pixel companions</span><span data-zh="零第三方依赖" data-en="Zero third-party deps">Zero third-party deps</span></div>
+        </div>
+        <div class="actions">
+          <button type="button" class="more" data-open-project="antigravity-guise"><span data-zh="详情" data-en="Details">Details</span><span class="chev"></span></button>
+          <a class="go" href="https://github.com/demgkp1/antigravity-guise" target="_blank" rel="noopener noreferrer"><span data-zh="仓库" data-en="Repo">Repo</span><span class="chev"></span></a>
+        </div>
+      </article>
+      <article class="proj" data-cat="desktop">
+        <span class="no">03</span>
+        <div>
+          <h3>Pankin <span class="status">v0.5.3 · 2026-12-06</span></h3>
+          <p data-zh="Ubuntu / Wayland 原生桌面效率终端：启动器、剪贴板、划词 AI、鼠标手势、FolderJump、批量重命名；v0.5.3 加原生系统托盘与应用内更新器。完整度最高的桌面产品。" data-en="Native Ubuntu / Wayland productivity terminal: launcher, clipboard, selection AI, mouse gestures, FolderJump, batch renaming; v0.5.3 added a native tray and in-app updater. The most complete desktop product.">Native Ubuntu / Wayland productivity terminal: launcher, clipboard, selection AI, mouse gestures, FolderJump, batch renaming; v0.5.3 added a native tray and in-app updater. The most complete desktop product.</p>
+          <div class="meta"><span>.NET 8/10 + Avalonia 11</span><span data-zh="379 + 80 项测试" data-en="379 + 80 tests">379 + 80 tests</span><span>.deb / AppImage</span></div>
+        </div>
+        <div class="actions">
+          <button type="button" class="more" data-open-project="Pankin"><span data-zh="详情" data-en="Details">Details</span><span class="chev"></span></button>
+          <a class="go" href="https://github.com/demgkp1/Pankin" target="_blank" rel="noopener noreferrer"><span data-zh="仓库" data-en="Repo">Repo</span><span class="chev"></span></a>
+        </div>
+      </article>
+      <article class="proj" data-cat="embedded">
+        <span class="no">04</span>
+        <div>
+          <h3>EmbedLab <span class="status">UI 2.0 · 2026-12-15</span></h3>
+          <p data-zh="HarmonyOS NEXT 原生 Bento 风格嵌入式离线学习平台：深浅双色零重启切换、浮空毛玻璃胶囊底栏、自研 Canvas 图表（零第三方 UI 库）；34 章精讲 + 170 道练习 + 28 张图解，纯本地无账号。" data-en="Native HarmonyOS NEXT Bento-style offline embedded-learning platform: dual light/dark themes with zero-restart switching, floating glass capsule tab bar, hand-built Canvas charts with zero third-party UI libraries; 34 chapters, 170 exercises, 28 diagrams, fully local with no account.">Native HarmonyOS NEXT Bento-style offline embedded-learning platform: dual light/dark themes with zero-restart switching, floating glass capsule tab bar, hand-built Canvas charts with zero third-party UI libraries; 34 chapters, 170 exercises, 28 diagrams, fully local with no account.</p>
+          <div class="meta"><span>ArkUI / ArkTS</span><span data-zh="34 章 + 170 道练习" data-en="34 chapters + 170 exercises">34 chapters + 170 exercises</span><span data-zh="28 张图解" data-en="28 diagrams">28 diagrams</span><span data-zh="94 条单元测试" data-en="94 unit tests">94 unit tests</span></div>
+        </div>
+        <div class="actions">
+          <button type="button" class="more" data-open-project="EmbedLab"><span data-zh="详情" data-en="Details">Details</span><span class="chev"></span></button>
+          <a class="go" href="https://github.com/demgkp1/EmbedLab" target="_blank" rel="noopener noreferrer"><span data-zh="仓库" data-en="Repo">Repo</span><span class="chev"></span></a>
+        </div>
+      </article>
+      <article class="proj" data-cat="desktop">
+        <span class="no">05</span>
+        <div>
+          <h3>Ubuntu-Quickshell <span class="status gray">v1.1.0 · 2026-11-22</span></h3>
+          <p data-zh="Niri / GNOME 双后端桌面 shell，已正式发布：Ayatana 托盘桥接、i18n 中文、启动去重、Matugen 取色与视觉门禁，债务棘轮 stub 47 → 27。GNOME 模糊等能力受平台限制。" data-en="Niri / GNOME dual-backend desktop shell, formally released: Ayatana tray bridging, Chinese i18n, launch dedup, Matugen colors, visual gates; debt ratchet stubs 47 → 27. GNOME blur remains platform-limited.">Niri / GNOME dual-backend desktop shell, formally released: Ayatana tray bridging, Chinese i18n, launch dedup, Matugen colors, visual gates; debt ratchet stubs 47 → 27. GNOME blur remains platform-limited.</p>
+          <div class="meta"><span>QML / Qt / Nix</span><span data-zh="D-Bus 桥接" data-en="D-Bus bridge">D-Bus bridge</span><span data-zh="双后端" data-en="Dual backend">Dual backend</span></div>
+        </div>
+        <div class="actions">
+          <button type="button" class="more" data-open-project="Ubuntu-Quickshell"><span data-zh="详情" data-en="Details">Details</span><span class="chev"></span></button>
+          <a class="go" href="https://github.com/demgkp1/Ubuntu-Quickshell" target="_blank" rel="noopener noreferrer"><span data-zh="仓库" data-en="Repo">Repo</span><span class="chev"></span></a>
+        </div>
+      </article>
+      <article class="proj" data-cat="research">
+        <span class="no">06</span>
+        <div>
+          <h3>ArchLab <span class="status gray" data-zh="研究 · 含实测基准" data-en="Research · measured benchmarks">Research · measured benchmarks</span></h3>
+          <p data-zh="后 Transformer 视觉骨干对比与黑盒解剖：5 模型 × 4 分辨率（224–640）GFLOPs / 延迟实测与 ERF 指标；自研 FreqVSSDHybrid 640 分辨率延迟比 4.56×（ViT-Small 9.99×），线性复杂度优势有数据支撑。训练摘要为 CPU smoke 合成数据，未冒充真实精度。" data-en="Post-Transformer vision backbone comparison and black-box dissection: measured GFLOPs/latency and ERF for 5 models × 4 resolutions (224–640); the home-grown FreqVSSDHybrid shows a 4.56× latency ratio at 640 (ViT-Small 9.99×). Training summaries are CPU-smoke synthetic data, never dressed up as real accuracy.">Post-Transformer vision backbone comparison and black-box dissection: measured GFLOPs/latency and ERF for 5 models × 4 resolutions (224–640); the home-grown FreqVSSDHybrid shows a 4.56× latency ratio at 640 (ViT-Small 9.99×). Training summaries are CPU-smoke synthetic data, never dressed up as real accuracy.</p>
+          <div class="meta"><span>FreqVSSDHybrid</span><span data-zh="scaling / ERF 实测 CSV" data-en="scaling / ERF measured CSV">scaling / ERF measured CSV</span><span data-zh="文献综述" data-en="Literature review">Literature review</span><span>Gradio</span></div>
+        </div>
+        <div class="actions">
+          <button type="button" class="more" data-open-project="archlab"><span data-zh="详情" data-en="Details">Details</span><span class="chev"></span></button>
+          <a class="go" href="https://github.com/demgkp1/archlab" target="_blank" rel="noopener noreferrer"><span data-zh="仓库" data-en="Repo">Repo</span><span class="chev"></span></a>
+        </div>
+      </article>
+      <article class="proj" data-cat="embedded research">
+        <span class="no">07</span>
+        <div>
+          <h3>SmolVLA × HansRobot <span class="status" data-zh="已训 checkpoint · 部署就绪" data-en="Checkpoint trained · deployment ready">Checkpoint trained · deployment ready</span></h3>
+          <p data-zh="任务「pick up the bottle and place it on the box」：已有 smolvla_pickplace_full 训练 checkpoint（002000–010000 多步 + last），deploy 真机闭环三模式（离线回放 / dry-run / --execute --yes），执行开关默认关。" data-en="Task: “pick up the bottle and place it on the box”. A trained smolvla_pickplace_full checkpoint (steps 002000–010000 + last) and a three-mode real-robot deploy loop (offline replay / dry-run / --execute --yes), execution off by default.">Task: “pick up the bottle and place it on the box”. A trained smolvla_pickplace_full checkpoint (steps 002000–010000 + last) and a three-mode real-robot deploy loop (offline replay / dry-run / --execute --yes), execution off by default.</p>
+          <div class="meta"><span>RealSense D415 + Elfin E03 + CTM3F123</span><span data-zh="20Hz teleop 采集" data-en="20Hz teleop capture">20Hz teleop capture</span><span data-zh="EMA 平滑 · 步幅限幅 · 异常 GrpStop" data-en="EMA smoothing · step clamp · GrpStop on anomaly">EMA smoothing · step clamp · GrpStop on anomaly</span></div>
+        </div>
+        <div class="actions">
+          <button type="button" class="more" data-open-project="smolvla-hansrobot"><span data-zh="详情" data-en="Details">Details</span><span class="chev"></span></button>
+          <a class="go" href="https://github.com/demgkp1/smolvla-hansrobot" target="_blank" rel="noopener noreferrer"><span data-zh="仓库" data-en="Repo">Repo</span><span class="chev"></span></a>
+        </div>
+      </article>
+      <article class="proj" data-cat="desktop">
+        <span class="no">08</span>
+        <div>
+          <h3>ubuntu-niri <span class="status gray" data-zh="Fork · 实验" data-en="Fork · experiment">Fork · experiment</span></h3>
+          <p data-zh="为 Ubuntu + Niri 滚动平铺定制的 Quickshell fork（QML，GPL v3.0，Wayland）。这是实验性 fork，不是原创旗舰——双后端 Ubuntu-Quickshell 正是从它长出来的。" data-en="A Quickshell fork (QML, GPL v3.0) tailored for Ubuntu + Niri scrollable tiling on Wayland. An experiment, not an original flagship — it is the source the dual-backend Ubuntu-Quickshell grew from.">A Quickshell fork (QML, GPL v3.0) tailored for Ubuntu + Niri scrollable tiling on Wayland. An experiment, not an original flagship — it is the source the dual-backend Ubuntu-Quickshell grew from.</p>
+          <div class="meta"><span>QML</span><span>GPL v3.0</span><span>Wayland / Niri</span><span data-zh="Fork 属性明示" data-en="Fork, labeled as such">Fork, labeled as such</span></div>
+        </div>
+        <div class="actions">
+          <button type="button" class="more" data-open-project="ubuntu-niri"><span data-zh="详情" data-en="Details">Details</span><span class="chev"></span></button>
+          <a class="go" href="https://github.com/demgkp1/ubuntu-niri" target="_blank" rel="noopener noreferrer"><span data-zh="仓库" data-en="Repo">Repo</span><span class="chev"></span></a>
+        </div>
+      </article>
+
+      <p class="empty" id="emptyState" data-zh="这个分类下暂时没有项目。" data-en="No projects in this category yet.">No projects in this category yet.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 工具箱 /uses -->
+<section class="sec uses-sec" id="uses">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="rv">
+        <p class="eyebrow">/USES</p>
+        <h2 data-zh="工具箱。" data-en="The toolbox behind the work.">The toolbox behind the work.</h2>
+        <p data-zh="操作系统与窗口管理、开发与 AI 协同工作流、硬件算力与端侧平台——这些项目真实的构建与运行环境。" data-en="Operating systems, the AI-collaboration workflow, and the hardware these projects are actually built and run on.">Operating systems, the AI-collaboration workflow, and the hardware these projects are actually built and run on.</p>
+      </div>
+    </div>
+    <div class="uses" id="usesGrid"><div class="use"><h3>OS &amp; Window Management</h3><dl><div class="row"><dt>Ubuntu 26.04 LTS</dt><dd>Primary dev OS running GNOME Wayland &amp; Niri scrollable tiling</dd></div><div class="row"><dt>Windows 11</dt><dd>Dual-boot environment for cross-platform verification &amp; hardware tools</dd></div><div class="row"><dt>Pankin + Quickshell</dt><dd>Self-built launcher, AI panel &amp; GNOME 50 native shell</dd></div></dl></div><div class="use"><h3>Dev &amp; AI Agent Workflow</h3><dl><div class="row"><dt>VS Code + Antigravity</dt><dd>Core IDE enhanced with BatonHook lifecycle hooks</dd></div><div class="row"><dt>Multi-Model Stack</dt><dd>Gemini, Codex, Claude Code &amp; Copilot tiered by task complexity</dd></div><div class="row"><dt>TeX Live 2025 &amp; Obsidian</dt><dd>LaTeX academic &amp; modeling typesetting with Git-synced notes</dd></div></dl></div><div class="use"><h3>Hardware &amp; Edge Compute</h3><dl><div class="row"><dt>AMD RX 9070 GRE (ROCm)</dt><dd>PyTorch + ROCm local LoRA fine-tuning &amp; VLA inference</dd></div><div class="row"><dt>HansRobot Industrial Arm</dt><dd>Physical arm, gripper &amp; camera rig for real-robot grasping</dd></div><div class="row"><dt>HarmonyOS NEXT DevEco</dt><dd>Native ArkTS / ArkUI engineering for offline embedded tools</dd></div></dl></div></div>
+  </div>
+</section>
+
+<!-- 联系 -->
+<section class="sec contact-sec" id="contact">
+  <div class="wrap">
+    <div class="contact-in rv">
+      <p class="eyebrow" data-zh="联系" data-en="CONTACT">CONTACT</p>
+      <h2 data-zh="有机会或想法，&lt;br&gt;直接写信给我。" data-en="An opportunity or an idea?&lt;br&gt;Write to me directly.">An opportunity or an idea?<br>Write to me directly.</h2>
+      <p data-zh="开放工程实习、开源共建与技术交流——Agent 工具、桌面系统、嵌入式与机器人方向都聊。邮件是最快的入口，GitHub 上能看到全部公开项目。" data-en="Open to engineering internships, open-source co-building, and technical exchange — Agent tooling, desktop systems, embedded and robotics all welcome. Email is the fastest way in; GitHub has every public project.">Open to engineering internships, open-source co-building, and technical exchange — Agent tooling, desktop systems, embedded and robotics all welcome. Email is the fastest way in; GitHub has every public project.</p>
+      <div class="connect-tags">
+        <span data-zh="工程实习机会" data-en="Engineering internships">Engineering internships</span>        <span data-zh="AI Agent 编排交流" data-en="AI Agent orchestration">AI Agent orchestration</span>        <span data-zh="Linux Wayland 开源共建" data-en="Linux Wayland open source">Linux Wayland open source</span>        <span data-zh="具身智能与嵌入式合作" data-en="Embodied AI &amp; embedded">Embodied AI &amp; embedded</span>
+      </div>
+      <p class="contact-mail"><a href="mailto:demgkp1@gmail.com">demgkp1@gmail.com</a></p>
+      <div class="contact-actions">
+        <a class="btn btn-lg" href="mailto:demgkp1@gmail.com" data-zh="发送邮件" data-en="Send email">Send email</a>
+        <button type="button" class="btn btn-lg btn-light" id="copyEmail" data-email="demgkp1@gmail.com" data-zh="复制邮箱" data-en="Copy email">Copy email</button>
+        <a class="btn btn-lg btn-ghost" href="https://github.com/demgkp1" target="_blank" rel="noopener noreferrer"><span data-zh="GitHub 主页" data-en="GitHub profile">GitHub profile</span><span class="chev"></span></a>
+        <button type="button" class="btn btn-lg btn-ghost" id="printResumeBtn" data-zh="打印 / 导出 PDF" data-en="Print / Save PDF">Print / Save PDF</button>
+        <!-- TODO: 放入 assets/resume.pdf 后取消下方注释即可启用下载一页式简历按钮 -->
+        <!-- <a class="btn btn-lg btn-ghost" href="../assets/resume.pdf" download data-zh="下载一页式简历 (PDF)" data-en="Download 1-page Resume (PDF)">Download 1-page Resume (PDF)</a> -->
+      </div>
+      <p class="copy-note" id="copyNote" aria-live="polite"></p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p class="foot-note" data-zh="项目版本与数据同步自各仓库最新代码与 Release（更新于 2026-12-17）。进行中项目与受平台限制的边界已在文中如实标注。" data-en="Versions and metrics are synced from each repository’s latest code and releases (updated 2026-12-17). In-progress work and platform limits are noted as such.">Versions and metrics are synced from each repository’s latest code and releases (updated 2026-12-17). In-progress work and platform limits are noted as such.</p>
+    <div class="foot-cols">
+      <div>
+        <div class="foot-brand"><img src="../assets/avatar.jpg" data-avatar alt="" loading="lazy" decoding="async" width="403" height="403">Deng Kangpu</div>
+        <p data-zh="中山大学深圳校区在读。以系统工程，连接智能体与物理世界。" data-en="Student at Sun Yat-sen University, Shenzhen Campus. Systems engineering that connects agents with the physical world.">Student at Sun Yat-sen University, Shenzhen Campus. Systems engineering that connects agents with the physical world.</p>
+        <p style="margin-top:10px"><a href="mailto:demgkp1@gmail.com">demgkp1@gmail.com</a></p>
+      </div>
+      <div>
+        <h4 data-zh="精选" data-en="Featured">Featured</h4>
+        <ul>
+          <li><a href="https://github.com/demgkp1/BatonHook" target="_blank" rel="noopener noreferrer">BatonHook</a></li>
+          <li><a href="https://github.com/demgkp1/antigravity-guise" target="_blank" rel="noopener noreferrer">AGY Guise</a></li>
+          <li><a href="https://github.com/demgkp1/Pankin" target="_blank" rel="noopener noreferrer">Pankin</a></li>
+          <li><a href="https://github.com/demgkp1/EmbedLab" target="_blank" rel="noopener noreferrer">EmbedLab</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 data-zh="更多项目" data-en="More projects">More projects</h4>
+        <ul>
+          <li><a href="https://github.com/demgkp1/Ubuntu-Quickshell" target="_blank" rel="noopener noreferrer">Ubuntu-Quickshell</a></li>
+          <li><a href="https://github.com/demgkp1/archlab" target="_blank" rel="noopener noreferrer">ArchLab</a></li>
+          <li><a href="https://github.com/demgkp1/smolvla-hansrobot" target="_blank" rel="noopener noreferrer">SmolVLA × HansRobot</a></li>
+          <li><a href="https://github.com/demgkp1/ubuntu-niri" target="_blank" rel="noopener noreferrer">ubuntu-niri</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 data-zh="链接" data-en="Links">Links</h4>
+        <ul>
+          <li><a href="#about" data-zh="关于我" data-en="About">About</a></li>
+          <li><a href="#notes" data-zh="架构笔记" data-en="Architecture notes">Architecture notes</a></li>
+          <li><a href="#uses" data-zh="工具箱" data-en="Uses">Uses</a></li>
+          <li><a href="#contact" data-zh="联系" data-en="Contact">Contact</a></li>
+          <li><a href="https://github.com/demgkp1?tab=repositories" target="_blank" rel="noopener noreferrer" data-zh="全部仓库" data-en="All repositories">All repositories</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-base">
+      <span>Deng Kangpu · demgkp1 · <span data-zh="中国 · 深圳" data-en="Shenzhen, China">Shenzhen, China</span></span>
+      <button type="button" class="foot-lang" data-lang-toggle aria-label="切换为中文">EN / 中文</button>
+      <a href="#top" data-zh="回到顶部" data-en="Back to top">Back to top</a>
+    </div>
+  </div>
+</footer>
+
+<!-- 项目 / 笔记弹窗 -->
+<div class="overlay" id="sheetOverlay" role="dialog" aria-modal="true" aria-labelledby="sheetTitle" hidden>
+  <div class="sheet" id="sheetBox">
+    <button type="button" class="close" id="sheetClose" aria-label="Close" data-zh-aria="关闭" data-en-aria="Close">✕</button>
+    <div id="sheetContent"></div>
+  </div>
+</div>
+
+<!-- Lightbox -->
+<div class="overlay lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Enlarged image view" data-zh-aria="图片放大查看" data-en-aria="Enlarged image view" hidden>
+  <button type="button" class="lb-close" id="lbClose" aria-label="Close" data-zh-aria="关闭" data-en-aria="Close">✕</button>
+  <div class="lb-view" id="lbView"><img id="lbImg" src="../assets/gallery-0.webp" decoding="async" alt=""></div>
+  <div class="lb-cap"><b id="lbTitle"></b><p id="lbDesc"></p></div>
+  <div class="lb-bar">
+    <button type="button" class="round-btn prev" id="lbPrev" aria-label="Previous image" data-zh-aria="上一张" data-en-aria="Previous image"><span class="chev"></span></button>
+    <span class="lb-count" id="lbCount"></span>
+    <button type="button" class="round-btn" id="lbNext" aria-label="Next image" data-zh-aria="下一张" data-en-aria="Next image"><span class="chev"></span></button>
+  </div>
+</div>
+
+<script>window.__SITE_RUNTIME__={"GALLERY":[{"src":"../assets/gallery-0.webp","fit":"darkfit","zh":{"t":"Pankin 极速启动器 · Ubuntu + Niri Wayland 实拍","d":"拼音模糊搜索框、最近使用与已固定应用网格，底部快捷键提示栏与 Graphite Glass 磨砂视觉。"},"en":{"t":"Pankin Fast Launcher · live on Ubuntu + Niri Wayland","d":"Pinyin fuzzy search, recent & pinned app grid, keyboard hints, and the Graphite Glass UI."}},{"src":"../assets/gallery-1.webp","fit":"darkfit","zh":{"t":"Pankin 持久化剪贴板历史 · SQLite 存储","d":"全部 / 文本 / 代码 / 链接 / 颜色 / 已固定分类筛选，Alt+1~Alt+7 一键回贴与置顶管理，数据不出本机。"},"en":{"t":"Pankin Persistent Clipboard · SQLite","d":"Category filters (text, code, links, colors, pinned) with Alt+1~Alt+7 instant paste; data never leaves the machine."}},{"src":"../assets/gallery-2.webp","fit":"darkfit","zh":{"t":"Pankin 设置中心 · 外观与能力定制","d":"启动器、剪贴板、FolderJump、批量重命名、定时关机，以及界面语言、强调色与面板不透明度。"},"en":{"t":"Pankin Settings Center","d":"Launcher, clipboard, FolderJump, batch renaming, scheduled shutdown, language, accent color, and glass opacity."}},{"src":"../assets/gallery-3.webp","fit":"","zh":{"t":"AGY Guise · 黑曜 Obsidian 主题 + 实时设置抽屉","d":"11 套主题之一：对话列表、像素四宠舞台与 Alt+Shift+G 外观设置抽屉同屏，41 项配置热更新。"},"en":{"t":"AGY Guise · Obsidian theme + live drawer","d":"One of 11 themes: conversation list, pixel companions, and the Alt+Shift+G drawer with 41 hot-reloadable options."}},{"src":"../assets/gallery-4.webp","fit":"","zh":{"t":"AGY Guise ·「宣墨 · 暗卷」水墨流金主题","d":"松烟墨山、远山薄雾与微闪流金箔，朱砂红强调色，输入框上方像素四宠编队。"},"en":{"t":"AGY Guise · Washi Ink Dark theme","d":"Ink-wash mountains, mist, and gold-leaf accents with cinnabar highlights and pixel companions."}},{"src":"../assets/gallery-5.webp","fit":"","zh":{"t":"AGY Guise ·「星空 · 日蚀」深空主题","d":"墨曜深空、银河尘带与右下角柔光日全食冕，克制的夜间编程体验。"},"en":{"t":"AGY Guise · Eclipse deep-space theme","d":"Obsidian starfield and a soft solar-corona glow for distraction-free late-night coding."}},{"src":"../assets/gallery-6.webp","fit":"","zh":{"t":"AGY Guise · 星座粒子动态场景壁纸","d":"5 款动态场景壁纸之一：单画布星座连线粒子与 WebGL2 光影调节。"},"en":{"t":"AGY Guise · Constellation particle wallpaper","d":"One of 5 dynamic scene wallpapers: single-canvas constellation particles with WebGL2 glow controls."}},{"src":"../assets/gallery-7.webp","fit":"phone","zh":{"t":"EmbedLab UI 2.0 · 浅色 Bento 仪表盘首页","d":"暖陶土 Hero、票根缺口斜纹进度条、2×2 瓦片与 7 列阶段掌握柱状图；浮空毛玻璃 3-Tab 胶囊底栏 + 独立快速搜索钮。图表全部自研 Canvas，零第三方 UI 库。"},"en":{"t":"EmbedLab UI 2.0 · light Bento dashboard home","d":"Warm-terracotta hero, ticket-notch hatched progress bar, 2×2 tiles, and 7-column stage-mastery bars; floating glass 3-tab capsule bar plus standalone quick search. All charts hand-built Canvas, zero third-party UI libraries."}},{"src":"../assets/gallery-8.webp","fit":"phone","zh":{"t":"EmbedLab UI 2.0 · 曜石暗色，零重启切换","d":"base / dark 双套 38 组语义颜色资源，跟随系统 / 浅色 / 深色三档；同一仪表盘在暗色下保持层级与对比。"},"en":{"t":"EmbedLab UI 2.0 · obsidian dark, zero-restart switch","d":"Base/dark sets of 38 semantic color resources with system/light/dark modes; the same dashboard keeps its hierarchy and contrast in the dark."}},{"src":"../assets/gallery-9.webp","fit":"phone","zh":{"t":"EmbedLab · Apple Wallet 式层叠阶段卡","d":"10 组渐变阶段卡层叠展开章节，票根进度条同步已学与练习完成；进度本地持久化并带自愈。"},"en":{"t":"EmbedLab · Apple Wallet-style stacked stage cards","d":"Ten gradient stage cards stack and expand into chapters, ticket progress bars tracking learned and exercise completion; progress persists locally and self-heals."}},{"src":"../assets/gallery-10.webp","fit":"","zh":{"t":"Ubuntu-Quickshell · 视觉基准（青绿主题）","d":"仓库内视觉基准图：TopBar / QuickSettings 的目标视觉，配合视觉门禁防回归。"},"en":{"t":"Ubuntu-Quickshell · visual benchmark (teal)","d":"In-repo visual benchmark for TopBar / QuickSettings, guarded by visual gates against regressions."}},{"src":"../assets/gallery-11.webp","fit":"fit","zh":{"t":"ArchLab · 有效感受野（ERF）对比实测","d":"后 Transformer 视觉骨干的 ERF 解剖图，实测数据而非示意。"},"en":{"t":"ArchLab · effective receptive field, measured","d":"ERF dissection of post-Transformer vision backbones — measured data, not illustration."}},{"src":"../assets/gallery-12.webp","fit":"fit","zh":{"t":"ArchLab · 224–640 多分辨率 scaling 曲线","d":"5 模型 × 4 分辨率 GFLOPs / 延迟实测曲线，FreqVSSDHybrid 线性复杂度优势有数据支撑。"},"en":{"t":"ArchLab · scaling curves, 224–640","d":"Measured GFLOPs/latency for 5 models × 4 resolutions; FreqVSSDHybrid’s linear-complexity edge is in the data."}}],"NOTES":[{"id":"note-hooks","repo":"BatonHook","date":"2026-12-17","zh":{"tag":"AI AGENT ARCHITECTURE","read":"3 分钟阅读","title":"为什么用物理生命周期钩子替代纯 Prompt 约束？","excerpt":"在多智能体并发开发中，仅靠提示词约定「不要改同一个文件」经常在长上下文里失效。把约束下沉到钩子层才是确定性解法。","body":["在早期探索旗舰模型（Pro）与轻量模型（Flash）协同时，最大的问题并非模型能力不足，而是「上下文漂移」：当并发派发 6 到 16 个子智能体时，纯 Prompt 规则无法保证它们不踩踏同一份源码或并发触发构建导致锁死。","因此在 BatonHook（原 pro-flash-orchestrator）中，我将核心边界下沉到了确定性的生命周期钩子（SessionStart、PreInvocation、PreToolUse、PostToolUse）：由钩子维护 batchFileClaims 文件互斥锁、build.lock 构建串行锁，并对只读探索阶段实施硬性读写预算拦截。v1.0.0 进一步统一了 BATON_* 前缀与 /baton 技能并把并发度纳入约束——模型可自主决定扇出规模，但安全硬顶 10（最高 16）与动态 auditCap 由机制锁死。","主模型由此只需专注于架构决策与基准实现（三明治工作流的中心层），而外围模块扩展与回归测试则安全地并行 Fan-out，既拉高了吞吐，又在零依赖侧边栏里实现了可量化的 ROI 节省账本。"],"callout":"核心结论：提示词负责表达意图与策略，物理钩子负责兜底不变量（文件互斥、配额、防递归与熔断）。"},"en":{"tag":"AI AGENT ARCHITECTURE","read":"3 min read","title":"Why physical lifecycle hooks beat prompt-only guardrails","excerpt":"When fanning out 6 to 16 concurrent coding agents, prompt-only rules inevitably drift. Enforcing invariants at the hook layer makes orchestration deterministic.","body":["In multi-agent coding workflows pairing a flagship model (Pro) with lightweight workers (Flash), the hardest failure mode is context drift: prompt instructions alone cannot prevent two concurrent workers from editing the same file or colliding on build artifacts.","In BatonHook (formerly pro-flash-orchestrator), invariants live in deterministic lifecycle hooks (SessionStart, PreInvocation, PreToolUse, PostToolUse), enforcing batchFileClaims file mutexes, build.lock serialization, and strict read/write quotas. v1.0.0 unifies the BATON_* prefix and /baton skill while extending the constraint to concurrency itself — the model chooses fan-out size, but a safety hard cap of 10 (max 16) and a dynamic auditCap are locked by mechanism.","That lets the flagship model stay focused on architecture and reference code while peripheral modules and tests safely fan out in parallel, tracked transparently in a zero-dependency ROI ledger."],"callout":"Takeaway: let prompts express intent and strategy; let deterministic hooks enforce safety invariants."}},{"id":"note-wayland","repo":"Ubuntu-Quickshell","date":"2026-11-22","zh":{"tag":"LINUX DESKTOP SYSTEMS","read":"4 分钟阅读","title":"在 GNOME 50 Wayland 下实现高分屏 EWMH 面板保留区","excerpt":"把 Quickshell 桌面外壳无缝移植到 Ubuntu GNOME Shell 上，最棘手的从来不是画界面，而是窗口几何、DPR 缩放与实时状态桥接。","body":["许多 Linux 桌面美化方案依赖独立合成器会话，但日常生产中依然需要 GNOME Shell / Mutter 的稳定性。Ubuntu-Quickshell 的核心设计是通过 clavis-bridge@local 扩展配合 D-Bus（NDJSON 伴生进程），将真实窗口焦点、动态工作区与逻辑输出几何实时桥接给 Quickshell。","在混合高分屏环境下，如果面板直接按逻辑像素写入保留区，最大化窗口会出现裁切或留白。Clavis.Runtime.PanelReservation 通过原生 XCB / RandR 查询真实输出边界，并结合屏幕 DPR 精确换算后写入 _NET_WM_STRUT_PARTIAL。","配合无窗口 FBO 离屏预检（--check-graphics）以及 Xvfb / Openbox 多 DPR 矩阵冒烟测试，这套桌面外壳在 GNOME 50 与 Niri 双后端之间实现了稳定复现，v1.1.0 已正式发布。"],"callout":"核心结论：现代 Linux 桌面开发必须同时理解 Wayland 逻辑坐标、XWayland RandR 边界与 DPR 缩放矩阵。"},"en":{"tag":"LINUX DESKTOP SYSTEMS","read":"4 min read","title":"HiDPI EWMH panel reservations on GNOME 50 Wayland","excerpt":"Porting a Quickshell desktop shell onto Ubuntu GNOME Shell is less about QML styling and more about window geometry, DPR scaling, and D-Bus bridging.","body":["Rather than forcing a separate compositor session, Ubuntu-Quickshell bridges live windows, focus, dynamic workspaces, and logical output geometry from Mutter via the clavis-bridge@local GNOME extension and a D-Bus NDJSON companion.","On fractional and HiDPI displays, writing raw logical pixels into strut properties clips maximized windows. Clavis.Runtime.PanelReservation queries real XCB/RandR output bounds and scales _NET_WM_STRUT_PARTIAL accurately per monitor DPR.","Backed by headless FBO graphics preflight (--check-graphics) and multi-DPR smoke tests, the shell runs cleanly across both GNOME 50 and Niri backends — released as v1.1.0."],"callout":"Takeaway: reliable Linux shells require bridging compositor state cleanly and testing geometry across DPR matrices."}},{"id":"note-robotics","repo":"smolvla-hansrobot","date":"2026-11-21","zh":{"tag":"EMBODIED AI SAFETY","read":"3 分钟阅读","title":"真机机械臂的 dry-run 安全防线与 AMD ROCm 落地实践","excerpt":"具身智能模型一旦接上工业机械臂，任何误触或默认执行参数都可能带来物理风险。安全设计必须从脚手架的第一行代码开始。","body":["在 smolvla-hansrobot 中，整个链路横跨相机采集、键盘 Servo 遥操作示教、LeRobotDataset 构建、SmolVLA LoRA 微调与本地真机部署，现已有训练好的 pickplace checkpoint。相比纯仿真，工业机械臂在调试阶段最怕「顺手点了一下运行按钮就触发意外运动」。","因此仓库中所有脚本与 VS Code 调试任务均强制默认为只读 dry-run 模式，严禁在配置里预设执行参数；只有在终端显式传入 --execute --yes 且开启对应安全开关时，机械臂才会真正执行下发指令，异常时无条件 GrpStop。","算力层面，项目在 AMD RX 9070 GRE 上完成 PyTorch + ROCm 与 LeRobot 适配，验证了非 CUDA 环境下也能走通端到端 VLA 微调与真机推理闭环。"],"callout":"核心结论：物理世界没有 Ctrl+Z，真机控制软件必须把「默认只读、显式授权」做成硬性约束。"},"en":{"tag":"EMBODIED AI SAFETY","read":"3 min read","title":"Dry-run safety invariants for real-robot SmolVLA on AMD ROCm","excerpt":"Once a vision-language-action model drives an industrial arm, accidental execution becomes a physical hazard. Safety has to be built into the CLI defaults.","body":["smolvla-hansrobot spans camera capture, keyboard Servo teleoperation, LeRobotDataset curation, SmolVLA LoRA fine-tuning, and real-robot inference on a HansRobot industrial arm — with a trained pickplace checkpoint in hand.","To eliminate accidental arm motion during IDE debugging, every script and VS Code launch task defaults strictly to read-only dry-run mode — requiring explicit --execute --yes flags plus a safety gate before motion commands are sent, and an unconditional GrpStop on anomaly.","On the compute side, adapting PyTorch + ROCm and LeRobot for the AMD RX 9070 GRE proved a complete end-to-end VLA training and deployment loop outside the CUDA ecosystem."],"callout":"Takeaway: there is no Ctrl+Z in physical robotics — default to read-only dry-run and require explicit opt-in."}}],"USES":{"zh":[{"title":"操作系统与窗口管理","rows":[["Ubuntu 26.04 LTS","主力开发系统，GNOME Wayland 与 Niri 滚动平铺双桌面切换"],["Windows 11","跨平台验证、硬件调试与日常协作双系统环境"],["Pankin + Quickshell","自研启动器、划词 AI 面板与 GNOME 50 原生状态栏外壳"]]},{"title":"开发与 AI 协同工作流","rows":[["VS Code + Antigravity","主力 IDE，搭配自研 BatonHook 钩子编排多智能体"],["多模型协作栈","Gemini / Codex / Claude Code / GitHub Copilot 按任务规模分层协同"],["TeX Live 2025 & Obsidian","LaTeX 学术论文与数学建模排版、Git 同步个人知识库"]]},{"title":"硬件算力与端侧平台","rows":[["AMD RX 9070 GRE (ROCm)","PyTorch + ROCm 异构算力微调与 VLA 推理"],["HansRobot 工业机械臂","机械臂 + 夹爪 + 相机真机遥操作与自主抓取实验平台"],["HarmonyOS NEXT DevEco","ArkTS / ArkUI 声明式原生端侧与嵌入式教学平台开发"]]}],"en":[{"title":"OS & Window Management","rows":[["Ubuntu 26.04 LTS","Primary dev OS running GNOME Wayland & Niri scrollable tiling"],["Windows 11","Dual-boot environment for cross-platform verification & hardware tools"],["Pankin + Quickshell","Self-built launcher, AI panel & GNOME 50 native shell"]]},{"title":"Dev & AI Agent Workflow","rows":[["VS Code + Antigravity","Core IDE enhanced with BatonHook lifecycle hooks"],["Multi-Model Stack","Gemini, Codex, Claude Code & Copilot tiered by task complexity"],["TeX Live 2025 & Obsidian","LaTeX academic & modeling typesetting with Git-synced notes"]]},{"title":"Hardware & Edge Compute","rows":[["AMD RX 9070 GRE (ROCm)","PyTorch + ROCm local LoRA fine-tuning & VLA inference"],["HansRobot Industrial Arm","Physical arm, gripper & camera rig for real-robot grasping"],["HarmonyOS NEXT DevEco","Native ArkTS / ArkUI engineering for offline embedded tools"]]}]},"PROJECTS":{"BatonHook":{"name":"BatonHook","url":"https://github.com/demgkp1/BatonHook","zh":{"meta":"v1.0.0 · 2026-12-17 · AI Agent 工具链","summary":"生命周期 hook 编排引擎（v1.0.0 由 pro-flash-orchestrator 更名）：旗舰模型定架构与基准实现，轻量 worker 并发扇出。并发度由模型自主决定，但被安全硬顶与审计上限锁住——统一 BATON_* 前缀与 /baton 技能，支持跨平台自动迁移。","points":["四段生命周期钩子（SessionStart / PreInvocation / PreToolUse / PostToolUse）物理守门：batchFileClaims 文件互斥、build.lock 串行、读写配额与 BATON_THRASH_LIMIT=3 熔断","模型自主扇出，默认安全硬顶 10、最高 16；#max-fanout 侧边栏控件（auto/5/8/10/12/16）、BATON_MAX_FANOUT 覆盖与 auto 升档","动态 auditCap（默认 20）、BATON_* > PRO_* > ARGON_* 环境变量兼容、/baton 规范技能（保留 /flash-dev 别名）与 1.96 KB 纯矢量 Logo","分层适配与自动迁移：Antigravity / Codex / Claude Code L2 完整编排，Cursor L1，通用 Skill L0；原生 Orchestrator coexist 与 PostToolUse 自愈","117 项自检 / Doctor 全绿（117/117 Passed），5 个平台包发布"],"stack":["Node.js ESM","Lifecycle Hooks","多宿主适配器","零第三方依赖"]},"en":{"meta":"v1.0.0 · 2026-12-17 · AI Agent Tooling","summary":"A lifecycle-hook orchestration engine (renamed from pro-flash-orchestrator in v1.0.0): the flagship model owns architecture and reference code while lightweight workers fan out concurrently. Concurrency is model-chosen but locked by a safety hard cap and audit ceiling, with unified BATON_* env vars, /baton skill, and automatic legacy migration.","points":["Four lifecycle hooks (SessionStart / PreInvocation / PreToolUse / PostToolUse) enforce physically: batchFileClaims file mutexes, build.lock serialization, read/write quotas, and BATON_THRASH_LIMIT=3 circuit breaking","Model-driven fan-out, default hard cap 10, max 16; #max-fanout sidebar control (auto/5/8/10/12/16), BATON_MAX_FANOUT override, auto tier-up","Dynamic auditCap (default 20), BATON_* > PRO_* > ARGON_* env precedence, canonical /baton skill (/flash-dev alias retained), and 1.96 KB pure-vector logo","Layered adapters & auto-migration: Antigravity / Codex / Claude Code at L2, Cursor at L1, generic Skill at L0; native Orchestrator coexistence and PostToolUse self-healing","Doctor v1.0.0: 117/117 Passed, five platform packages released"],"stack":["Node.js ESM","Lifecycle Hooks","Multi-host adapters","Zero third-party deps"]}},"antigravity-guise":{"name":"AGY Guise","url":"https://github.com/demgkp1/antigravity-guise","zh":{"meta":"v0.2.2 · 2026-12-16 · Agent 体验","summary":"与 BatonHook 同线双产品：一个管编排，一个管体验。Antigravity 零第三方依赖换肤插件，纯 Node.js ESM 与原生浏览器能力，无臃肿打包链。","points":["11 套主题、5 款动态场景壁纸实机预览（WebGL2 光影粒子、星座连线等）","自定义图片壁纸 + WCAG 自适应配色，亮度感知自动调整前景对比度","原生侧边栏面板与三分页设置抽屉，41 项配置热更新，修复侧边栏标题重叠问题","内置版本检测与面板 / 抽屉 / CLI 一键更新","像素四宠与角落摆件，零第三方依赖"],"stack":["Node.js ESM","CDP 注入","WebGL2","WCAG 自适应配色"]},"en":{"meta":"v0.2.2 · 2026-12-16 · Agent Experience","summary":"The second product on the same line: BatonHook runs orchestration, Guise runs experience. A zero-third-party-dependency theming plugin for Antigravity, pure Node.js ESM and native web APIs.","points":["11 themes and 5 dynamic scene wallpapers with live preview (WebGL2 light particles, constellations, and more)","Custom image wallpaper with WCAG-adaptive colors and luminance-aware contrast","Native sidebar panel and three-tab settings drawer, 41 hot-reloadable options, sidebar title anti-overlap fix","Built-in version checks with one-click updates from panel, drawer, or CLI","Pixel companions and corner ornaments, zero third-party dependencies"],"stack":["Node.js ESM","CDP injection","WebGL2","WCAG-adaptive color"]}},"Pankin":{"name":"Pankin","url":"https://github.com/demgkp1/Pankin","zh":{"meta":"v0.5.3 · 2026-12-06 · 原生桌面系统","summary":"Ubuntu / Wayland 原生桌面效率终端：拼音模糊启动器、SQLite 持久化剪贴板、划词流式 AI 超级面板、鼠标手势、FolderJump 与批量重命名，一体成型，Graphite Glass 设计系统。","points":["v0.5.3 原生 Linux 系统托盘、应用内更新器与 Wayland 快捷键修复","v0.5.2 AppImage 子进程环境隔离、v0.5.1 桌面入口自动同步","鼠标手势独立状态机与测试；剪贴板分类筛选与 Alt+1~7 回贴，本地 SQLite 不出本机","379 项核心单测 + 80 项 Linux 回归测试",".deb / AppImage 打包，低内存常驻"],"stack":[".NET 8/10","Avalonia 11","Wayland / X11","SQLite"]},"en":{"meta":"v0.5.3 · 2026-12-06 · Native Desktop","summary":"A native Ubuntu / Wayland productivity terminal: Pinyin fuzzy launcher, SQLite-persistent clipboard, streaming selection-AI panel, mouse gestures, FolderJump, and batch renaming — one piece, in the Graphite Glass design system.","points":["v0.5.3 native Linux system tray, in-app updater, Wayland shortcut fixes","v0.5.2 AppImage subprocess environment isolation, v0.5.1 desktop-entry auto-sync","Gesture recognition with its own state machine and tests; clipboard categories with Alt+1~7 paste, local SQLite only","379 core unit tests + 80 Linux regression tests","Packaged as .deb / AppImage, low-memory resident process"],"stack":[".NET 8/10","Avalonia 11","Wayland / X11","SQLite"]}},"EmbedLab":{"name":"EmbedLab","url":"https://github.com/demgkp1/EmbedLab","zh":{"meta":"UI 2.0 · 2026-12-15 · HarmonyOS NEXT","summary":"HarmonyOS NEXT 原生 ArkUI / ArkTS 现代 Bento 风格嵌入式系统离线学习平台，纯本地离线、无账号。2026-12-15 的 UI 2.0 把双主题、仪表盘与自研图表整套落地，内容、练习与进度在同一界面闭环。","points":["双主题系统：base / dark 双套 38 组语义颜色资源，跟随系统 / 浅色 / 深色三联微缩预览，零重启切换","Bento 仪表盘首页（暖陶土 Hero + 2×2 瓦片）；浮空液态毛玻璃 3-Tab 胶囊底栏 + 独立圆形快速搜索钮，bindSheet 半模态纯内存检索 34 章","自研 Canvas 可视化，零第三方 UI / 图表 / 图标库：票根缺口斜纹进度条、垂直胶囊柱状图（7 列阶段掌握）、圆角分段圆环图（难度占比）、Apple Wallet 式层叠阶段卡（10 组渐变）、灵动岛风格毛玻璃 Toast","内容规模：34 章精讲、34 套 / 170 道练习（每章 4 选择 + 1 编程思维对照，即点即判）、28 张随包高清图解（全屏 1.0–4.0x 双指缩放）","阅读闭环：5 种富文本块、Studio 终端风代码块无损复制、滚到底自动标记已学（1 秒防抖）、练习完成与答题记录本地持久化、进度自愈（completion self-heal）","工程：ArkTS 零 any、四层单向架构 + 静态 DI、单根 Navigation、串行写队列先写盘后更新内存、版本号广播跨页刷新、A+B 双门禁脚本、8 个测试套件 94 条单元测试"],"stack":["ArkTS","ArkUI","自研 Canvas 图表","双主题语义色","离线优先"]},"en":{"meta":"UI 2.0 · 2026-12-15 · HarmonyOS NEXT","summary":"A native HarmonyOS NEXT (ArkUI / ArkTS) Bento-style offline learning platform for embedded systems — fully local, no account. UI 2.0 (2026-12-15) landed dual themes, the dashboard, and hand-built charts as one system, closing the content → exercise → progress loop in a single interface.","points":["Dual themes: base/dark sets of 38 semantic color resources, system/light/dark triple mini-previews, zero-restart switching","Bento dashboard home (warm-terracotta hero + 2×2 tiles); floating liquid-glass 3-tab capsule bar plus a standalone round quick-search button, bindSheet half-modal with in-memory search across all 34 chapters","Hand-built Canvas visualizations, zero third-party UI/chart/icon libraries: ticket-notch hatched progress bars, vertical capsule bar chart (7 stage-mastery columns), rounded segmented donut (difficulty share), Apple Wallet-style stacked stage cards (10 gradients), Dynamic Island-style glass toast","Content scale: 34 chapters, 34 exercise sets / 170 questions (4 multiple-choice + 1 programming-thinking comparison per chapter, instant grading), 28 bundled high-resolution diagrams with 1.0–4.0x fullscreen pinch zoom","Reading loop: 5 rich-text block types, Studio terminal-style code blocks with lossless copy, scroll-to-bottom auto-marks chapters learned (1s debounce), exercise completion and answer records persisted locally, progress self-heal","Engineering: zero any in ArkTS, four-layer unidirectional architecture with static DI, single-root Navigation, serial write queue (disk first, then memory), version-number broadcast for cross-page refresh, A+B dual gate scripts, 8 test suites with 94 unit tests"],"stack":["ArkTS","ArkUI","Hand-built Canvas charts","Dual-theme semantic color","Offline-first"]}},"Ubuntu-Quickshell":{"name":"Ubuntu-Quickshell","url":"https://github.com/demgkp1/Ubuntu-Quickshell","zh":{"meta":"v1.1.0 · 2026-11-22 · 桌面 Shell","summary":"Niri / GNOME 双后端桌面 shell，已正式发布。核心是把 Mutter 的真实窗口状态桥接进 Quickshell，而不是只画一层好看的界面。","points":["clavis-bridge@local 扩展 + D-Bus NDJSON 伴生进程桥接窗口焦点、工作区与输出几何","XCB / RandR 查询真实边界 + DPR 换算写入 _NET_WM_STRUT_PARTIAL，高分屏面板保留区精确","Ayatana 托盘桥接、中文 i18n、启动去重、Matugen 取色","无窗口 FBO 离屏预检（--check-graphics）与多 DPR 冒烟矩阵、视觉门禁","债务棘轮 stub 47 → 27；GNOME 模糊等能力受平台限制，明示不宣称"],"stack":["QML / Qt","D-Bus","XCB / RandR","Nix"]},"en":{"meta":"v1.1.0 · 2026-11-22 · Desktop Shell","summary":"A Niri / GNOME dual-backend desktop shell, formally released. The core work is bridging Mutter’s real window state into Quickshell, not just drawing a pretty surface.","points":["clavis-bridge@local extension + D-Bus NDJSON companion bridging focus, workspaces, and output geometry","XCB/RandR real bounds + DPR scaling into _NET_WM_STRUT_PARTIAL for exact HiDPI panel reservations","Ayatana tray bridging, Chinese i18n, launch dedup, Matugen colors","Headless FBO preflight (--check-graphics), multi-DPR smoke matrix, visual gates","Debt ratchet stubs 47 → 27; GNOME blur remains platform-limited and is labeled as such"],"stack":["QML / Qt","D-Bus","XCB / RandR","Nix"]}},"archlab":{"name":"ArchLab","url":"https://github.com/demgkp1/archlab","zh":{"meta":"研究 · 含实测基准","summary":"后 Transformer 视觉骨干对比与黑盒解剖：把 scaling 与有效感受野测清楚，再谈架构判断。实测与合成数据严格分开标注。","points":["5 模型 × 4 分辨率（224–640）GFLOPs / 延迟实测与 ERF 指标，CSV 可核对","自研 FreqVSSDHybrid：640 分辨率延迟比 4.56×（ViT-Small 9.99×），线性复杂度优势有数据支撑","训练摘要为 CPU smoke 合成数据，未冒充真实精度","文献综述与 Gradio 演示"],"stack":["Python","PyTorch","scaling / ERF 实测","Gradio"]},"en":{"meta":"Research · measured benchmarks","summary":"Post-Transformer vision backbone comparison and black-box dissection: measure scaling and effective receptive fields first, then argue architecture. Measured and synthetic data are kept strictly separate.","points":["Measured GFLOPs/latency and ERF for 5 models × 4 resolutions (224–640), CSV-verifiable","Home-grown FreqVSSDHybrid: 4.56× latency ratio at 640 (ViT-Small 9.99×), linear-complexity edge in the data","Training summaries are CPU-smoke synthetic data, never dressed up as real accuracy","Literature review and a Gradio demo"],"stack":["Python","PyTorch","Measured scaling / ERF","Gradio"]}},"smolvla-hansrobot":{"name":"SmolVLA × HansRobot","url":"https://github.com/demgkp1/smolvla-hansrobot","zh":{"meta":"已训 checkpoint · 部署就绪 · 具身智能","summary":"任务「pick up the bottle and place it on the box」的端到端真机闭环：采集、示教、微调、部署全链路在 AMD ROCm 上跑通，安全默认关闭。","points":["RealSense D415 + Elfin E03 + CTM3F123 夹爪，20Hz 键盘 Servo 遥操作示教","LeRobotDataset 构建与 SmolVLA LoRA 微调（AMD RX 9070 GRE / ROCm）","已训 smolvla_pickplace_full checkpoint（002000–010000 多步 + last）","deploy 三模式：离线回放 / dry-run / --execute --yes，执行开关默认关","EMA 平滑、步幅限幅、异常无条件 GrpStop"],"stack":["SmolVLA","LeRobot","PyTorch + ROCm","HansRobot CPS SDK"]},"en":{"meta":"Checkpoint trained · deployment ready · Embodied AI","summary":"An end-to-end real-robot loop for “pick up the bottle and place it on the box”: capture, teleop, fine-tuning, and deployment all running on AMD ROCm, safe-off by default.","points":["RealSense D415 + Elfin E03 + CTM3F123 gripper, 20Hz keyboard Servo teleoperation","LeRobotDataset curation and SmolVLA LoRA fine-tuning (AMD RX 9070 GRE / ROCm)","Trained smolvla_pickplace_full checkpoint (steps 002000–010000 + last)","Three deploy modes: offline replay / dry-run / --execute --yes, execution off by default","EMA smoothing, step clamping, unconditional GrpStop on anomaly"],"stack":["SmolVLA","LeRobot","PyTorch + ROCm","HansRobot CPS SDK"]}},"ubuntu-niri":{"name":"ubuntu-niri","url":"https://github.com/demgkp1/ubuntu-niri","zh":{"meta":"Fork · Wayland 实验 · GPL v3.0","summary":"为 Ubuntu + Niri 滚动平铺定制的 Quickshell fork（QML）。明示 fork 属性：这是实验田，不是原创旗舰——双后端 Ubuntu-Quickshell 正是从这里长出来的。","points":["针对 Niri 滚动平铺工作流的 Quickshell 定制","验证了 Wayland 下 shell 与合成器的状态桥接思路","经验沉淀进 Ubuntu-Quickshell 的双后端架构"],"stack":["QML","Wayland / Niri","GPL v3.0"]},"en":{"meta":"Fork · Wayland experiment · GPL v3.0","summary":"A Quickshell fork (QML) tailored for Ubuntu + Niri scrollable tiling. Labeled as a fork: an experiment, not an original flagship — the dual-backend Ubuntu-Quickshell grew out of it.","points":["Quickshell tailored to the Niri scrollable-tiling workflow","Validated shell↔compositor state bridging on Wayland","Lessons folded into Ubuntu-Quickshell’s dual-backend architecture"],"stack":["QML","Wayland / Niri","GPL v3.0"]}}},"UI":{"zh":{"readNote":"阅读全文","highlights":"架构拆解","stack":"技术栈","clone":"克隆命令","copy":"复制","copied":"已复制","openRepo":"打开仓库","close":"关闭","copyFail":"复制失败，请长按上方邮箱复制。","mailCopied":"邮箱已复制：","openMenu":"打开菜单","closeMenu":"关闭菜单","title":"Deng Kangpu — 中山大学深圳校区 · 系统工程与开源"},"en":{"readNote":"Read the note","highlights":"Architecture breakdown","stack":"Tech stack","clone":"Clone","copy":"Copy","copied":"Copied","openRepo":"Open repository","close":"Close","copyFail":"Copy failed — please long-press the email above.","mailCopied":"Email copied: ","openMenu":"Open menu","closeMenu":"Close menu","title":"Deng Kangpu — Sun Yat-sen University (Shenzhen) · Systems & Open Source"}},"STANDALONE":false};</script>
+<script src="../app.js"></script>
+</body>
+</html>

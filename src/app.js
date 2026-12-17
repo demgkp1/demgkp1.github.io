@@ -19,14 +19,15 @@
     }
   }
 
-  var lang = "zh";
+  var initialDomLang = (document.documentElement.lang || "").toLowerCase().indexOf("en") === 0 ? "en" : "zh";
+  var lang = initialDomLang;
   var urlLang = null;
   try {
     urlLang = new URLSearchParams(window.location.search).get("lang");
   } catch (e) {}
   if (urlLang === "en" || urlLang === "zh") {
     lang = urlLang;
-  } else {
+  } else if (STANDALONE) {
     try {
       var saved = window.localStorage.getItem("dk-lang");
       if (saved === "en" || saved === "zh") lang = saved;
@@ -95,9 +96,13 @@
 
   /* ---------- i18n ---------- */
   var i18nEls = document.querySelectorAll("[data-en]");
-  i18nEls.forEach(function (el) { el.setAttribute("data-zh", el.innerHTML); });
+  i18nEls.forEach(function (el) {
+    if (!el.hasAttribute("data-zh")) el.setAttribute("data-zh", el.innerHTML);
+  });
   var ariaEls = document.querySelectorAll("[data-en-aria]");
-  ariaEls.forEach(function (el) { el.setAttribute("data-zh-aria", el.getAttribute("aria-label") || ""); });
+  ariaEls.forEach(function (el) {
+    if (!el.hasAttribute("data-zh-aria")) el.setAttribute("data-zh-aria", el.getAttribute("aria-label") || "");
+  });
 
   /* ---------- Gallery stage + lightbox ---------- */
   var galIdx = 0;
@@ -709,17 +714,21 @@
   });
 
   /* ---------- applyLang ---------- */
-  function applyLang(next) {
+  function applyLang(next, opts) {
+    var isInitial = Boolean(opts && opts.initial);
+    var matchesInitialDom = isInitial && next === initialDomLang;
     lang = next;
     try { window.localStorage.setItem("dk-lang", lang); } catch (e) {}
     document.documentElement.lang = lang === "en" ? "en" : "zh-CN";
     if (UI[lang] && UI[lang].title) document.title = UI[lang].title;
-    i18nEls.forEach(function (el) {
-      el.innerHTML = lang === "en" ? el.getAttribute("data-en") : el.getAttribute("data-zh");
-    });
-    ariaEls.forEach(function (el) {
-      el.setAttribute("aria-label", lang === "en" ? el.getAttribute("data-en-aria") : el.getAttribute("data-zh-aria"));
-    });
+    if (!matchesInitialDom) {
+      i18nEls.forEach(function (el) {
+        el.innerHTML = lang === "en" ? el.getAttribute("data-en") : el.getAttribute("data-zh");
+      });
+      ariaEls.forEach(function (el) {
+        el.setAttribute("aria-label", lang === "en" ? el.getAttribute("data-en-aria") : el.getAttribute("data-zh-aria"));
+      });
+    }
     document.querySelectorAll("[data-lang-toggle]").forEach(function (b) {
       b.textContent = b.classList.contains("foot-lang") ? "EN / 中文" : (lang === "en" ? "中文" : "EN");
       b.setAttribute("aria-label", lang === "en" ? "切换到中文" : "Switch to English");
@@ -730,15 +739,38 @@
     updateThumbLabels();
     updatePhoneFrameLabels();
     renderGallery(true);
-    renderNotes();
-    renderUses();
+    var notesGrid = document.getElementById("notesGrid");
+    if (!matchesInitialDom || !notesGrid || notesGrid.children.length === 0) {
+      renderNotes();
+    }
+    var usesGrid = document.getElementById("usesGrid");
+    if (!matchesInitialDom || !usesGrid || usesGrid.children.length === 0) {
+      renderUses();
+    }
     if (sheetState) renderSheet();
     if (lbOpen) renderLightbox();
     syncTimelineToggle();
   }
 
   document.querySelectorAll("[data-lang-toggle]").forEach(function (b) {
-    b.addEventListener("click", function () { applyLang(lang === "en" ? "zh" : "en"); });
+    b.addEventListener("click", function () {
+      var next = lang === "en" ? "zh" : "en";
+      var isHttp = window.location.protocol === "http:" || window.location.protocol === "https:";
+      if (!STANDALONE && isHttp) {
+        var inEnDir = initialDomLang === "en" || /\/en(\/|\/index\.html)?$/.test(window.location.pathname);
+        if (next === "en" && !inEnDir) {
+          try { window.localStorage.setItem("dk-lang", next); } catch (e) {}
+          window.location.href = "./en/" + window.location.hash;
+          return;
+        }
+        if (next === "zh" && inEnDir) {
+          try { window.localStorage.setItem("dk-lang", next); } catch (e) {}
+          window.location.href = "../" + window.location.hash;
+          return;
+        }
+      }
+      applyLang(next);
+    });
   });
 
   /* ---------- Mobile menu ---------- */
@@ -869,7 +901,7 @@
 
   /* ---------- Init ---------- */
   initThumbs();
-  applyLang(lang);
+  applyLang(lang, { initial: true });
 
   /* ---------- Scroll reveal (run after applyLang so DOM layout is settled) ---------- */
   var els = document.querySelectorAll(".rv");
