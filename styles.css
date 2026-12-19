@@ -240,7 +240,7 @@ nav{position:fixed;inset:0 0 auto 0;height:var(--nav-h);z-index:50;background:rg
 .thumbs{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:16px auto 0;max-width:700px}
 .thumbs button{border:2px solid transparent;border-radius:var(--r-md);padding:0;overflow:hidden;cursor:pointer;background:#101012;width:92px;height:56px;min-height:56px;opacity:.62;transition:opacity .24s var(--ease),border-color .24s var(--ease)}
 .thumbs button img{width:100%;height:100%;object-fit:contain;display:block}
-.thumbs button.thumb-phone{width:40px}
+.thumbs button.thumb-phone{width:64px}
 .thumbs button.thumb-phone img{object-fit:contain}
 .thumbs button:hover{opacity:.9}
 .thumbs button[aria-current="true"]{border-color:var(--blue);opacity:1}
@@ -358,6 +358,8 @@ footer{background:var(--bg-2);color:var(--ink-2);font-size:12.5px;padding:0 0 28
 .lb-view{max-width:min(860px,100%);max-height:76vh;display:flex;align-items:center;justify-content:center}
 .lb-view img{max-width:min(860px,100%);max-height:76vh;object-fit:contain;border-radius:var(--r-md);display:block}
 .lb-view.phone img{border:7px solid #26262a;border-radius:40px;box-shadow:0 24px 60px rgba(0,0,0,.6),inset 0 0 0 1px rgba(255,255,255,.16);background:#000}
+.lb-view.pair{gap:22px;max-width:min(760px,100%)}
+.lb-view.pair img{max-width:calc(50% - 11px);max-height:76vh}
 .lb-cap{color:#d6d6da;text-align:center;margin-top:18px;max-width:760px}
 .lb-cap b{color:#fff}
 .lb-cap p{margin:5px 0 0;color:#a1a1a6;font-size:14.5px;line-height:1.5}
@@ -433,7 +435,9 @@ footer{background:var(--bg-2);color:var(--ink-2);font-size:12.5px;padding:0 0 28
   .stage-cap{flex-direction:column;align-items:flex-start;padding:18px 20px}
   .thumbs{gap:6px}
   .thumbs button{width:54px;height:38px;min-height:38px}
-  .thumbs button.thumb-phone{width:28px}
+  .thumbs button.thumb-phone{width:44px}
+  .lb-view.pair{gap:12px}
+  .lb-view.pair img{max-width:calc(50% - 6px);border-width:5px;border-radius:30px}
   .overlay{padding:0;align-items:flex-end}
   .sheet{border-radius:24px 24px 0 0;max-height:92vh;padding:32px 24px calc(36px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
   .lightbox{padding:16px}

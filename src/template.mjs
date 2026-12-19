@@ -241,6 +241,7 @@ export function renderHtml({ site, css, js, mode, assets, defaultLang = "zh", ba
   const runtime = {
     GALLERY: site.gallery.map((g) => ({
       src: isStandalone ? assets.byName[g.asset] : `${prefix}${g.asset}`,
+      extraSrcs: (g.assets || []).slice(1).map((a) => (isStandalone ? assets.byName[a] : `${prefix}${a}`)),
       fit: g.fit || "",
       zh: g.zh,
       en: g.en,
@@ -514,7 +515,7 @@ ${featuredHtmlParts.join("\n\n")}
       <div class="stage-view" id="stageView">
         <img id="stageImg" ${stageImgAttr} alt="">
         <div class="phone-trio" id="phoneTrio"></div>
-        <div class="phone-hint" aria-hidden="true"><span ${biAttr("横向滑动查看三张界面", "Swipe sideways for all three screens")}>${biText("横向滑动查看三张界面", "Swipe sideways for all three screens")}</span><span class="phone-progress"><i id="phoneProgressThumb"></i></span></div>
+        <div class="phone-hint" aria-hidden="true"><span ${biAttr("横向滑动查看两张界面", "Swipe sideways for both screens")}>${biText("横向滑动查看两张界面", "Swipe sideways for both screens")}</span><span class="phone-progress"><i id="phoneProgressThumb"></i></span></div>
         <button type="button" class="stage-zoom-btn" id="stageZoomBtn" ${biAria(uiZh.enlarge, uiEn.enlarge)}><span ${biAttr(uiZh.zoomImage, uiEn.zoomImage)}>${biText(uiZh.zoomImage, uiEn.zoomImage)}</span></button>
       </div>
       <div class="stage-cap">

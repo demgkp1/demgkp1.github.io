@@ -126,8 +126,10 @@
     phoneTrio.innerHTML = GALLERY.map(function (g, i) {
       if (g.fit !== "phone") return "";
       var label = g[lang] && g[lang].t ? esc(g[lang].t) : "";
-      return '<button type="button" class="phone-frame" data-phone-idx="' + i + '" aria-label="' + label + '">' +
-        '<img src="' + esc(g.src) + '" alt="" loading="lazy" decoding="async"></button>';
+      return [g.src].concat(g.extraSrcs || []).map(function (src) {
+        return '<button type="button" class="phone-frame" data-phone-idx="' + i + '" aria-label="' + label + '">' +
+          '<img src="' + esc(src) + '" alt="" loading="lazy" decoding="async"></button>';
+      }).join("");
     }).join("");
   }
 
@@ -446,7 +448,7 @@
   function preloadGalleryNeighbors() {
     [-1, 1].forEach(function (d) {
       var n = GALLERY[(galIdx + d + GALLERY.length) % GALLERY.length];
-      if (n && n.fit !== "phone") { var im = new Image(); im.src = n.src; }
+      if (n) { [n.src].concat(n.extraSrcs || []).forEach(function (src) { var im = new Image(); im.src = src; }); }
     });
   }
   function renderGallery(keepPhoneScroll) {
@@ -510,22 +512,25 @@
     if (stageCount) stageCount.textContent = (galIdx + 1) + " / " + GALLERY.length;
     stageShownIdx = galIdx;
     preloadGalleryNeighbors();
-    var activeFrame = null;
+    var activeFrames = [];
     phoneFrames.forEach(function (f) {
       var on = Number(f.getAttribute("data-phone-idx")) === galIdx;
       f.classList.toggle("active", on);
       f.setAttribute("aria-pressed", on ? "true" : "false");
       var img = f.querySelector("img");
       if (img) img.alt = on ? c.t : "";
-      if (on) activeFrame = f;
+      if (on) activeFrames.push(f);
     });
     if (item.fit === "phone") {
-      if (!keepPhoneScroll && activeFrame) {
-        var frame = activeFrame;
+      if (!keepPhoneScroll && activeFrames.length) {
+        var frames = activeFrames;
         var idx = galIdx;
         requestAnimationFrame(function () {
           if (GALLERY[galIdx] && GALLERY[galIdx].fit === "phone" && galIdx === idx) {
-            animatePhoneTo(phoneFrameTarget(frame));
+            var first = frames[0];
+            var last = frames[frames.length - 1];
+            var pairLeft = (first.offsetLeft + last.offsetLeft + last.offsetWidth - phoneTrio.clientWidth) / 2;
+            animatePhoneTo(clampPhoneLeft(pairLeft));
           }
         });
       }
@@ -559,9 +564,25 @@
     if (!GALLERY.length) return;
     var item = GALLERY[galIdx];
     var c = item[lang];
-    lbView.className = "lb-view" + (item.fit === "phone" ? " phone" : "");
+    var lbSrcs = [item.src].concat(item.extraSrcs || []);
+    lbView.className = "lb-view" + (item.fit === "phone" ? " phone" : "") + (lbSrcs.length > 1 ? " pair" : "");
     lbImg.src = item.src;
     lbImg.alt = c.t;
+    var lbImg2 = document.getElementById("lbImg2");
+    if (lbSrcs.length > 1) {
+      if (!lbImg2) {
+        lbImg2 = document.createElement("img");
+        lbImg2.id = "lbImg2";
+        lbImg2.decoding = "async";
+        lbView.appendChild(lbImg2);
+      }
+      lbImg2.src = lbSrcs[1];
+      lbImg2.alt = c.t;
+      lbImg2.hidden = false;
+    } else if (lbImg2) {
+      lbImg2.hidden = true;
+      lbImg2.removeAttribute("src");
+    }
     lbTitle.textContent = c.t;
     lbDesc.textContent = c.d;
     lbCount.textContent = (galIdx + 1) + " / " + GALLERY.length;

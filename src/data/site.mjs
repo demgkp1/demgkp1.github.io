@@ -909,15 +909,10 @@ export const SITE = {
     },
     {
       asset: "assets/gallery-7.webp",
+      assets: ["assets/gallery-7.webp", "assets/gallery-8.webp"],
       fit: "phone",
-      zh: { t: "EmbedLab UI 2.0 · 浅色 Bento 仪表盘首页", d: "暖陶土 Hero、票根缺口斜纹进度条、2×2 瓦片与 7 列阶段掌握柱状图；浮空毛玻璃 3-Tab 胶囊底栏 + 独立快速搜索钮。图表全部自研 Canvas，零第三方 UI 库。" },
-      en: { t: "EmbedLab UI 2.0 · light Bento dashboard home", d: "Warm-terracotta hero, ticket-notch hatched progress bar, 2×2 tiles, and 7-column stage-mastery bars; floating glass 3-tab capsule bar plus standalone quick search. All charts hand-built Canvas, zero third-party UI libraries." }
-    },
-    {
-      asset: "assets/gallery-8.webp",
-      fit: "phone",
-      zh: { t: "EmbedLab UI 2.0 · 曜石暗色，零重启切换", d: "base / dark 双套 38 组语义颜色资源，跟随系统 / 浅色 / 深色三档；同一仪表盘在暗色下保持层级与对比。" },
-      en: { t: "EmbedLab UI 2.0 · obsidian dark, zero-restart switch", d: "Base/dark sets of 38 semantic color resources with system/light/dark modes; the same dashboard keeps its hierarchy and contrast in the dark." }
+      zh: { t: "EmbedLab UI 2.0 · 浅色 / 曜石暗色，零重启切换", d: "暖陶土 Hero、Bento 瓦片与阶段掌握柱状图、浮空毛玻璃胶囊底栏；base / dark 双套 38 组语义颜色资源，跟随系统 / 浅色 / 深色三档零重启切换。图表全部自研 Canvas，零第三方 UI 库。" },
+      en: { t: "EmbedLab UI 2.0 · light / obsidian dark, zero-restart switch", d: "Warm-terracotta hero, Bento tiles, stage-mastery bars, and a floating glass capsule bar; base/dark sets of 38 semantic color resources with system/light/dark zero-restart switching. All charts hand-built Canvas, zero third-party UI libraries." }
     },
     {
       asset: "assets/gallery-10.webp",
