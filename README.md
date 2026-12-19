@@ -12,7 +12,7 @@ Personal homepage for **Deng Kangpu (`demgkp1`)** — Sun Yat-sen University (Sh
 
 站点采用 **单一事实来源（Single Source of Truth）** 架构，零第三方构建依赖（仅需 Node.js ≥ 18）：
 
-- **`src/data/site.mjs`**：唯一数据源，集中维护中英双语个人简介、最近动态、8 个项目详情、8 张真机画廊、3 篇架构笔记、`/uses` 工具箱与 UI 文案。
+- **`src/data/site.mjs`**：唯一数据源，集中维护中英双语个人简介、最近动态、8 个项目详情、6 张真机画廊、3 篇架构笔记、`/uses` 工具箱与 UI 文案。
 - **`src/styles.css`**：Apple 极简黑白分段设计系统与打印 / 无障碍样式。
 - **`src/app.js`**：交互逻辑（中英切换、画廊与三联手机惯性拖拽、Lightbox、Sheet 弹窗、项目筛选、焦点陷阱 `inert` 与 DOM 复用）。
 - **`src/template.mjs`**：模板渲染器，支持两种输出形态：
@@ -63,7 +63,7 @@ node scripts/build.mjs --export-download
 
 Zero third-party build dependencies (Node.js ≥ 18 only):
 
-- **`src/data/site.mjs`**: Single source of truth for bilingual copy, release timeline, 8 project breakdowns, 8 gallery items, 3 architecture notes, `/uses` toolbox, and UI strings.
+- **`src/data/site.mjs`**: Single source of truth for bilingual copy, release timeline, 8 project breakdowns, 6 gallery items, 3 architecture notes, `/uses` toolbox, and UI strings.
 - **`src/styles.css` & `src/app.js`**: Design system, interactive stage/phone carousel, modal sheet, lightbox, and `inert`-based focus trapping.
 - **`src/template.mjs`**: Renders both:
   - **`pages` mode** (`index.html` + `styles.css` + `app.js` + `assets/*`) for fast, cacheable GitHub Pages hosting with canonical/OG/JSON-LD metadata.

@@ -907,19 +907,7 @@ export const SITE = {
       zh: { t: "Pankin 持久化剪贴板历史 · SQLite 存储", d: "全部 / 文本 / 代码 / 链接 / 颜色 / 已固定分类筛选，Alt+1~Alt+7 一键回贴与置顶管理，数据不出本机。" },
       en: { t: "Pankin Persistent Clipboard · SQLite", d: "Category filters (text, code, links, colors, pinned) with Alt+1~Alt+7 instant paste; data never leaves the machine." }
     },
-        {
-      asset: "assets/gallery-3.webp",
-      fit: "",
-      zh: { t: "AGY Guise · 黑曜 Obsidian 主题 + 实时设置抽屉", d: "11 套主题之一：对话列表、像素四宠舞台与 Alt+Shift+G 外观设置抽屉同屏，41 项配置热更新。" },
-      en: { t: "AGY Guise · Obsidian theme + live drawer", d: "One of 11 themes: conversation list, pixel companions, and the Alt+Shift+G drawer with 41 hot-reloadable options." }
-    },
     {
-      asset: "assets/gallery-4.webp",
-      fit: "",
-      zh: { t: "AGY Guise ·「宣墨 · 暗卷」水墨流金主题", d: "松烟墨山、远山薄雾与微闪流金箔，朱砂红强调色，输入框上方像素四宠编队。" },
-      en: { t: "AGY Guise · Washi Ink Dark theme", d: "Ink-wash mountains, mist, and gold-leaf accents with cinnabar highlights and pixel companions." }
-    },
-            {
       asset: "assets/gallery-7.webp",
       fit: "phone",
       zh: { t: "EmbedLab UI 2.0 · 浅色 Bento 仪表盘首页", d: "暖陶土 Hero、票根缺口斜纹进度条、2×2 瓦片与 7 列阶段掌握柱状图；浮空毛玻璃 3-Tab 胶囊底栏 + 独立快速搜索钮。图表全部自研 Canvas，零第三方 UI 库。" },
@@ -931,20 +919,19 @@ export const SITE = {
       zh: { t: "EmbedLab UI 2.0 · 曜石暗色，零重启切换", d: "base / dark 双套 38 组语义颜色资源，跟随系统 / 浅色 / 深色三档；同一仪表盘在暗色下保持层级与对比。" },
       en: { t: "EmbedLab UI 2.0 · obsidian dark, zero-restart switch", d: "Base/dark sets of 38 semantic color resources with system/light/dark modes; the same dashboard keeps its hierarchy and contrast in the dark." }
     },
-        {
+    {
       asset: "assets/gallery-10.webp",
       fit: "",
       zh: { t: "Ubuntu-Quickshell · 视觉基准（青绿主题）", d: "仓库内视觉基准图：TopBar / QuickSettings 的目标视觉，配合视觉门禁防回归。" },
       en: { t: "Ubuntu-Quickshell · visual benchmark (teal)", d: "In-repo visual benchmark for TopBar / QuickSettings, guarded by visual gates against regressions." }
     },
     {
-      asset: "assets/gallery-11.webp",
-      fit: "fit",
-      zh: { t: "ArchLab · 有效感受野（ERF）对比实测", d: "后 Transformer 视觉骨干的 ERF 解剖图，实测数据而非示意。" },
-      en: { t: "ArchLab · effective receptive field, measured", d: "ERF dissection of post-Transformer vision backbones — measured data, not illustration." }
+      asset: "assets/gallery-3.webp",
+      fit: "",
+      zh: { t: "AGY Guise · 黑曜 Obsidian 主题 + 实时设置抽屉", d: "11 套主题之一：对话列表、像素四宠舞台与 Alt+Shift+G 外观设置抽屉同屏，41 项配置热更新。" },
+      en: { t: "AGY Guise · Obsidian theme + live drawer", d: "One of 11 themes: conversation list, pixel companions, and the Alt+Shift+G drawer with 41 hot-reloadable options." }
     },
-      ],
-
+  ],
   notes: [
     {
       id: "note-hooks",

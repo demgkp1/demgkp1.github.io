@@ -431,8 +431,9 @@ footer{background:var(--bg-2);color:var(--ink-2);font-size:12.5px;padding:0 0 28
   .phone-frame img{border-radius:27px}
   .phone-frame.active{transform:translateY(-3px)}
   .stage-cap{flex-direction:column;align-items:flex-start;padding:18px 20px}
-  .thumbs button{width:76px;height:50px;min-height:50px}
-  .thumbs button.thumb-phone{width:38px}
+  .thumbs{gap:6px}
+  .thumbs button{width:54px;height:38px;min-height:38px}
+  .thumbs button.thumb-phone{width:28px}
   .overlay{padding:0;align-items:flex-end}
   .sheet{border-radius:24px 24px 0 0;max-height:92vh;padding:32px 24px calc(36px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
   .lightbox{padding:16px}
