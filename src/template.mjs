@@ -506,7 +506,7 @@ ${featuredHtmlParts.join("\n\n")}
       <div class="rv">
         <p class="eyebrow" ${biAttr("真机画廊", "REAL-DEVICE GALLERY")}>${biText("真机画廊", "REAL-DEVICE GALLERY")}</p>
         <h2 ${biAttr("长这样，不是概念图。", "This is what it looks like. Not concept art.")}>${biText("长这样，不是概念图。", "This is what it looks like. Not concept art.")}</h2>
-        <p ${biAttr("全部取自各仓库的真实界面截图与实测图：Pankin 各模块、Guise 主题、EmbedLab UI 2.0 双主题界面、Quickshell 视觉基准、ArchLab 曲线。点击舞台可放大。", "Real screenshots and measured figures from the repositories: Pankin modules, Guise themes, EmbedLab UI 2.0 in both themes, Quickshell visual benchmarks, ArchLab curves. Click the stage to enlarge.")}>${biText("全部取自各仓库的真实界面截图与实测图：Pankin 各模块、Guise 主题、EmbedLab UI 2.0 双主题界面、Quickshell 视觉基准、ArchLab 曲线。点击舞台可放大。", "Real screenshots and measured figures from the repositories: Pankin modules, Guise themes, EmbedLab UI 2.0 in both themes, Quickshell visual benchmarks, ArchLab curves. Click the stage to enlarge.")}</p>
+        <p ${biAttr("全部取自各仓库的真实界面截图与实测图：Pankin 各模块、Guise 主题、EmbedLab UI 2.0 双主题界面、Quickshell 视觉基准、ArchLab 实测图。点击舞台可放大。", "Real screenshots and measured figures from the repositories: Pankin modules, Guise themes, EmbedLab UI 2.0 in both themes, Quickshell visual benchmarks, ArchLab measurements. Click the stage to enlarge.")}>${biText("全部取自各仓库的真实界面截图与实测图：Pankin 各模块、Guise 主题、EmbedLab UI 2.0 双主题界面、Quickshell 视觉基准、ArchLab 实测图。点击舞台可放大。", "Real screenshots and measured figures from the repositories: Pankin modules, Guise themes, EmbedLab UI 2.0 in both themes, Quickshell visual benchmarks, ArchLab measurements. Click the stage to enlarge.")}</p>
       </div>
     </div>
     <div class="stage-shell rv">

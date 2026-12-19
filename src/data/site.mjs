@@ -907,13 +907,7 @@ export const SITE = {
       zh: { t: "Pankin 持久化剪贴板历史 · SQLite 存储", d: "全部 / 文本 / 代码 / 链接 / 颜色 / 已固定分类筛选，Alt+1~Alt+7 一键回贴与置顶管理，数据不出本机。" },
       en: { t: "Pankin Persistent Clipboard · SQLite", d: "Category filters (text, code, links, colors, pinned) with Alt+1~Alt+7 instant paste; data never leaves the machine." }
     },
-    {
-      asset: "assets/gallery-2.webp",
-      fit: "darkfit",
-      zh: { t: "Pankin 设置中心 · 外观与能力定制", d: "启动器、剪贴板、FolderJump、批量重命名、定时关机，以及界面语言、强调色与面板不透明度。" },
-      en: { t: "Pankin Settings Center", d: "Launcher, clipboard, FolderJump, batch renaming, scheduled shutdown, language, accent color, and glass opacity." }
-    },
-    {
+        {
       asset: "assets/gallery-3.webp",
       fit: "",
       zh: { t: "AGY Guise · 黑曜 Obsidian 主题 + 实时设置抽屉", d: "11 套主题之一：对话列表、像素四宠舞台与 Alt+Shift+G 外观设置抽屉同屏，41 项配置热更新。" },
@@ -925,19 +919,7 @@ export const SITE = {
       zh: { t: "AGY Guise ·「宣墨 · 暗卷」水墨流金主题", d: "松烟墨山、远山薄雾与微闪流金箔，朱砂红强调色，输入框上方像素四宠编队。" },
       en: { t: "AGY Guise · Washi Ink Dark theme", d: "Ink-wash mountains, mist, and gold-leaf accents with cinnabar highlights and pixel companions." }
     },
-    {
-      asset: "assets/gallery-5.webp",
-      fit: "",
-      zh: { t: "AGY Guise ·「星空 · 日蚀」深空主题", d: "墨曜深空、银河尘带与右下角柔光日全食冕，克制的夜间编程体验。" },
-      en: { t: "AGY Guise · Eclipse deep-space theme", d: "Obsidian starfield and a soft solar-corona glow for distraction-free late-night coding." }
-    },
-    {
-      asset: "assets/gallery-6.webp",
-      fit: "",
-      zh: { t: "AGY Guise · 星座粒子动态场景壁纸", d: "5 款动态场景壁纸之一：单画布星座连线粒子与 WebGL2 光影调节。" },
-      en: { t: "AGY Guise · Constellation particle wallpaper", d: "One of 5 dynamic scene wallpapers: single-canvas constellation particles with WebGL2 glow controls." }
-    },
-    {
+            {
       asset: "assets/gallery-7.webp",
       fit: "phone",
       zh: { t: "EmbedLab UI 2.0 · 浅色 Bento 仪表盘首页", d: "暖陶土 Hero、票根缺口斜纹进度条、2×2 瓦片与 7 列阶段掌握柱状图；浮空毛玻璃 3-Tab 胶囊底栏 + 独立快速搜索钮。图表全部自研 Canvas，零第三方 UI 库。" },
@@ -949,13 +931,7 @@ export const SITE = {
       zh: { t: "EmbedLab UI 2.0 · 曜石暗色，零重启切换", d: "base / dark 双套 38 组语义颜色资源，跟随系统 / 浅色 / 深色三档；同一仪表盘在暗色下保持层级与对比。" },
       en: { t: "EmbedLab UI 2.0 · obsidian dark, zero-restart switch", d: "Base/dark sets of 38 semantic color resources with system/light/dark modes; the same dashboard keeps its hierarchy and contrast in the dark." }
     },
-    {
-      asset: "assets/gallery-9.webp",
-      fit: "phone",
-      zh: { t: "EmbedLab · Apple Wallet 式层叠阶段卡", d: "10 组渐变阶段卡层叠展开章节，票根进度条同步已学与练习完成；进度本地持久化并带自愈。" },
-      en: { t: "EmbedLab · Apple Wallet-style stacked stage cards", d: "Ten gradient stage cards stack and expand into chapters, ticket progress bars tracking learned and exercise completion; progress persists locally and self-heals." }
-    },
-    {
+        {
       asset: "assets/gallery-10.webp",
       fit: "",
       zh: { t: "Ubuntu-Quickshell · 视觉基准（青绿主题）", d: "仓库内视觉基准图：TopBar / QuickSettings 的目标视觉，配合视觉门禁防回归。" },
@@ -967,13 +943,7 @@ export const SITE = {
       zh: { t: "ArchLab · 有效感受野（ERF）对比实测", d: "后 Transformer 视觉骨干的 ERF 解剖图，实测数据而非示意。" },
       en: { t: "ArchLab · effective receptive field, measured", d: "ERF dissection of post-Transformer vision backbones — measured data, not illustration." }
     },
-    {
-      asset: "assets/gallery-12.webp",
-      fit: "fit",
-      zh: { t: "ArchLab · 224–640 多分辨率 scaling 曲线", d: "5 模型 × 4 分辨率 GFLOPs / 延迟实测曲线，FreqVSSDHybrid 线性复杂度优势有数据支撑。" },
-      en: { t: "ArchLab · scaling curves, 224–640", d: "Measured GFLOPs/latency for 5 models × 4 resolutions; FreqVSSDHybrid’s linear-complexity edge is in the data." }
-    }
-  ],
+      ],
 
   notes: [
     {

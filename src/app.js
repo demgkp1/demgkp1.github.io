@@ -170,6 +170,7 @@
     var max = Math.max(0, phoneTrio.scrollWidth - phoneTrio.clientWidth);
     var left = phoneTrio.scrollLeft;
     var frac = max > 0 ? Math.min(1, Math.max(0, left / max)) : 0;
+    stageView.classList.toggle("phone-static", max <= 0);
     if (phoneThumb) phoneThumb.style.transform = "translateX(" + (frac * 194) + "%)";
     stageView.style.setProperty("--phone-fade-l", Math.min(1, Math.max(0, left / 48)).toFixed(3));
     stageView.style.setProperty("--phone-fade-r", Math.min(1, Math.max(0, (max - left) / 48)).toFixed(3));
@@ -440,19 +441,75 @@
     });
   }
 
+  var stageShownIdx = -1;
+  var stageRenderToken = 0;
+  function preloadGalleryNeighbors() {
+    [-1, 1].forEach(function (d) {
+      var n = GALLERY[(galIdx + d + GALLERY.length) % GALLERY.length];
+      if (n && n.fit !== "phone") { var im = new Image(); im.src = n.src; }
+    });
+  }
   function renderGallery(keepPhoneScroll) {
     if (!GALLERY.length || !stageView) return;
     var item = GALLERY[galIdx];
     var c = item[lang];
+    var token = ++stageRenderToken;
+    var animate = stageShownIdx !== -1 && stageShownIdx !== galIdx && !phoneMq.matches;
     stageView.className = "stage-view" + (item.fit ? " " + item.fit : "");
     if (dragState && dragState.moved) stageView.classList.add("dragging");
-    if (stageImg) {
-      stageImg.src = item.src;
-      stageImg.alt = c.t;
+    if (item.fit === "phone") {
+      if (animate && phoneTrio) {
+        phoneTrio.classList.remove("trio-in");
+        void phoneTrio.offsetWidth;
+        phoneTrio.classList.add("trio-in");
+      }
+    } else if (stageImg) {
+      var applyImg = function () {
+        if (token !== stageRenderToken) return;
+        if (animate && stageImg.getAttribute("src") && stageImg.src !== item.src) {
+          var layer = document.createElement("img");
+          layer.className = "stage-fade-layer";
+          layer.src = stageImg.src;
+          layer.alt = "";
+          layer.setAttribute("aria-hidden", "true");
+          stageView.appendChild(layer);
+          stageImg.src = item.src;
+          stageImg.alt = c.t;
+          requestAnimationFrame(function () {
+            requestAnimationFrame(function () { layer.classList.add("fading"); });
+          });
+          setTimeout(function () { layer.remove(); }, 500);
+        } else {
+          stageImg.src = item.src;
+          stageImg.alt = c.t;
+        }
+      };
+      if (animate) {
+        var pre = new Image();
+        pre.src = item.src;
+        if (pre.decode) pre.decode().then(applyImg, applyImg);
+        else applyImg();
+      } else {
+        applyImg();
+      }
     }
-    if (stageTitle) stageTitle.textContent = c.t;
-    if (stageDesc) stageDesc.textContent = c.d;
+    if (animate && stageTitle && stageDesc) {
+      stageTitle.classList.add("cap-fading");
+      stageDesc.classList.add("cap-fading");
+      setTimeout(function () {
+        if (token !== stageRenderToken) return;
+        stageTitle.textContent = c.t;
+        stageDesc.textContent = c.d;
+        stageTitle.classList.remove("cap-fading");
+        stageDesc.classList.remove("cap-fading");
+      }, 180);
+    } else {
+      if (stageTitle) stageTitle.textContent = c.t;
+      if (stageDesc) stageDesc.textContent = c.d;
+    }
     if (stageCount) stageCount.textContent = (galIdx + 1) + " / " + GALLERY.length;
+    stageShownIdx = galIdx;
+    preloadGalleryNeighbors();
     var activeFrame = null;
     phoneFrames.forEach(function (f) {
       var on = Number(f.getAttribute("data-phone-idx")) === galIdx;
