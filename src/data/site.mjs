@@ -78,10 +78,10 @@ export const SITE = {
         }
       ],
       foot: {
-        ver: "v1.0.0",
-        date: "2026-12-17",
-        capZh: "模型自主并发扇出 · 安全硬顶 10（最高 16）",
-        capEn: "Model-driven fan-out · safety hard cap 10 (max 16)",
+        ver: "v1.1.1",
+        date: "2026-12-25",
+        capZh: "7 后端外部 Agent 调度 · 本地大模型运行时 · 扇出硬顶 10",
+        capEn: "7-backend external agent dispatch · local LLM runtime · fan-out cap 10",
         pkgZh: "5 个平台包",
         pkgEn: "5 platform packages"
       }
@@ -139,8 +139,8 @@ export const SITE = {
     nowDate: "2026.12",
     nowItems: [
       {
-        zh: "持续演进 BatonHook（v1.0.0，原 pro-flash-orchestrator）与 antigravity-guise（v0.2.2），打磨多 IDE 适配器与零依赖体验。",
-        en: "Iterating on BatonHook (v1.0.0, formerly pro-flash-orchestrator) and antigravity-guise (v0.2.2): multi-IDE adapters and a zero-dependency experience."
+        zh: "持续演进 BatonHook（v1.1.1，原 pro-flash-orchestrator）：7 后端外部 Agent 调度与内置本地大模型运行时已落地；antigravity-guise（v0.2.2）同步打磨多 IDE 适配器与零依赖体验。",
+        en: "Iterating on BatonHook (v1.1.1, formerly pro-flash-orchestrator): 7-backend external agent dispatch and a built-in local LLM runtime have landed; antigravity-guise (v0.2.2) keeps polishing multi-IDE adapters and the zero-dependency experience."
       },
       {
         zh: "维护 Pankin（v0.5.3）现代 Linux 桌面效率终端与 Ubuntu-Quickshell（v1.1.0）双后端桌面外壳。",
@@ -158,6 +158,45 @@ export const SITE = {
   },
 
   updates: [
+    {
+      date: "2026-12-25",
+      hot: true,
+      tagZh: "v1.1.1",
+      tagEn: "v1.1.1",
+      titleZh: "BatonHook",
+      titleEn: "BatonHook",
+      descZh: "Antigravity 原生侧边栏重构并与主题插件实时联动，换用钴蓝/银矢量 Logo；内置零依赖 OpenAI 兼容本地大模型运行时（Ollama / LM Studio / vLLM / llama.cpp），外部 Agent 后端扩到 7 个并带离线自动回退。",
+      descEn: "Native Antigravity sidebar rebuilt with live theme-plugin sync and a cobalt/silver vector logo; built-in zero-dependency OpenAI-compatible local LLM runtime (Ollama / LM Studio / vLLM / llama.cpp); external agent backends expanded to seven with automatic offline fallback.",
+      links: [
+        { labelZh: "仓库", labelEn: "Repo", url: "https://github.com/demgkp1/BatonHook", projectId: "BatonHook" }
+      ]
+    },
+    {
+      date: "2026-12-23",
+      hot: true,
+      tagZh: "v1.1.0",
+      tagEn: "v1.1.0",
+      titleZh: "BatonHook",
+      titleEn: "BatonHook",
+      descZh: "外部 Agent CLI 调度上线：Claude Code / CodeBuddy 经 AGY 侧边栏开关与 scope 控制，PreInvocation 热切换、guard-subagent 物理重定向，权限安全默认（allowBypass 默认关）；S1 状态文件保护扩到 8 个。",
+      descEn: "External Agent CLI dispatch lands: Claude Code / CodeBuddy behind an AGY sidebar toggle with per-role scope, PreInvocation hot switching, physical redirection in guard-subagent, and safe permission defaults (allowBypass off by default); S1 state-file protection expanded to eight files.",
+      links: [
+        { labelZh: "仓库", labelEn: "Repo", url: "https://github.com/demgkp1/BatonHook", projectId: "BatonHook" }
+      ]
+    },
+    {
+      date: "2026-12-20",
+      hot: true,
+      tagZh: "v1.0.1",
+      tagEn: "v1.0.1",
+      titleZh: "BatonHook",
+      titleEn: "BatonHook",
+      descZh: "Gemini Helium 全档位识别与 1.0x 计费，research / worker 分角色模型路由，两级 PostToolUse 自愈回退；S1 状态文件保护扩到 7 个，CI 增至 22 道测试门禁。",
+      descEn: "Gemini Helium recognized across all tiers at 1.0x pricing, per-role research / worker model routing, and two-level PostToolUse self-healing fallback; S1 state-file protection expanded to seven files and CI grew to 22 test gates.",
+      links: [
+        { labelZh: "仓库", labelEn: "Repo", url: "https://github.com/demgkp1/BatonHook", projectId: "BatonHook" }
+      ]
+    },
     {
       date: "2026-12-17",
       hot: true,
@@ -361,18 +400,18 @@ export const SITE = {
       featured: true,
       featuredTheme: "wide",
       footerGroup: "featured",
-      version: "v1.0.0",
-      date: "2026-12-17",
+      version: "v1.1.1",
+      date: "2026-12-25",
       badgeZh: "01 · 旗舰",
       badgeEn: "01 · Flagship",
       categoryBadgeZh: "AI Agent 工具链",
       categoryBadgeEn: "AI Agent Tooling",
       featuredTitleZh: "BatonHook",
       featuredTitleEn: "BatonHook",
-      featuredDescZh: "生命周期 hook 编排引擎：旗舰模型做架构与基准实现，轻量 worker 并发扇出做探索、外围与测试——并发度由模型自主决定，但被安全硬顶锁住。",
-      featuredDescEn: "A lifecycle-hook orchestration engine: the flagship model owns architecture and reference code while lightweight workers fan out concurrently for exploration, peripheral work, and tests — concurrency decided by the model, locked by a safety hard cap.",
-      valueZh: "解决多智能体协作中的配额耗尽与上下文退化；v1.0.0（原 pro-flash-orchestrator）统一 BATON_* 环境变量与 /baton 技能并支持跨平台自动迁移，把「并发多少」变成有硬顶、有控件、有审计上限的工程机制。",
-      valueEn: "Tames quota exhaustion and context decay in multi-agent workflows; v1.0.0 (formerly pro-flash-orchestrator) unifies BATON_* env vars, the /baton skill, and automatic legacy migration while turning “how much concurrency” into an engineering mechanism with a hard cap, a control, and an audit ceiling.",
+      featuredDescZh: "生命周期 hook 编排引擎：旗舰模型做架构与基准实现，轻量 worker 并发扇出做探索、外围与测试；v1.1.1 起 worker 还可调度到 7 个外部 Agent 后端与本地大模型运行时，并发度始终被安全硬顶锁住。",
+      featuredDescEn: "A lifecycle-hook orchestration engine: the flagship model owns architecture and reference code while lightweight workers fan out for exploration, peripheral work, and tests; since v1.1.1 workers can also dispatch to seven external agent backends and a local LLM runtime, with concurrency always locked by a safety hard cap.",
+      valueZh: "解决多智能体协作中的配额耗尽与上下文退化：把「并发多少」做成有硬顶、有控件、有审计上限的工程机制；v1.1.1 进一步把 worker 调度扩展到外部 Agent CLI 与本地模型，离线时自动回退原生云端 worker。",
+      valueEn: "Tames quota exhaustion and context decay in multi-agent workflows by turning “how much concurrency” into an engineering mechanism with a hard cap, a control, and an audit ceiling; v1.1.1 extends worker dispatch to external Agent CLIs and local models, with automatic fallback to native cloud workers when offline.",
       featuredSpecs: [
         {
           zh: "模型自主并发扇出，默认安全硬顶 10、最高 16；侧边栏 #max-fanout 控件与 BATON_MAX_FANOUT 覆盖，auto 档位批次自动升档",
@@ -383,12 +422,12 @@ export const SITE = {
           en: "Dynamic auditCap (default 20); batchFileClaims file mutexes, build.lock, BATON_THRASH_LIMIT=3 breaker, S1 state-file guards"
         },
         {
-          zh: "v1.0.0 统一 BATON_* > PRO_* > ARGON_* 环境变量与 /baton 技能（保留 /flash-dev），支持 Antigravity / Claude Code / Codex L2、Cursor L1、通用 Skill L0 跨平台自动迁移与 PostToolUse 自愈",
-          en: "v1.0.0 unifies BATON_* > PRO_* > ARGON_* env precedence and /baton skill (/flash-dev alias retained), with automatic legacy migration across Antigravity / Claude Code / Codex L2, Cursor L1, generic Skill L0, and PostToolUse self-healing"
+          zh: "7 后端外部 Agent 调度（Claude Code / CodeBuddy / Codex CLI / Gemini CLI / Qwen Code / OpenCode / Local）：侧边栏开关与 scope、物理重定向、权限安全默认，离线自动回退原生 worker",
+          en: "7-backend external agent dispatch (Claude Code / CodeBuddy / Codex CLI / Gemini CLI / Qwen Code / OpenCode / Local): sidebar toggle with per-role scope, physical redirection, safe permission defaults, automatic offline fallback to native workers"
         },
         {
-          zh: "117 项自检 / Doctor 全绿（117/117 Passed），5 个平台包发布与 1.96 KB 纯矢量 Logo",
-          en: "Doctor v1.0.0: 117/117 Passed, five platform packages released, and a 1.96 KB pure-vector logo"
+          zh: "内置零依赖本地大模型运行时（OpenAI 兼容端点，GPU 并发上限）；Gemini Helium 全档位识别与分角色路由；Antigravity 原生侧边栏与主题插件实时联动",
+          en: "Built-in zero-dependency local LLM runtime (OpenAI-compatible endpoints, GPU concurrency cap); Gemini Helium recognition with per-role routing; native Antigravity sidebar with live theme-plugin sync"
         }
       ],
       featuredTags: [
@@ -405,38 +444,39 @@ export const SITE = {
         { lv: "L2", nameZh: "Codex / Claude Code", nameEn: "Codex / Claude Code", descZh: "完整编排", descEn: "Full orchestration", hot: true },
         { lv: "L1", nameZh: "Cursor", nameEn: "Cursor", descZh: "适配中", descEn: "Adapter in progress", hot: false },
         { lv: "L0", nameZh: "通用 Skill", nameEn: "Generic Skill", descZh: "任意宿主", descEn: "Any host", hot: false },
+        { lv: "调度", lvEn: "Dispatch", nameZh: "7 外部后端 + 本地运行时", nameEn: "7 external backends + local runtime", descZh: "离线自动回退", descEn: "Offline auto-fallback", hot: true },
         { lv: "核心", lvEn: "Core", nameZh: "分工契约", nameEn: "Division contract", descZh: "扇出硬顶 10 · auditCap 20", descEn: "Fan-out cap 10 · auditCap 20", hot: false }
       ],
-      indexDescZh: "生命周期 hook 编排引擎（原 pro-flash-orchestrator）：旗舰模型定架构，worker 自主并发扇出（硬顶 10、最高 16，#max-fanout 控件与 auto 升档），统一 BATON_* 前缀与 /baton 技能，动态 auditCap 与高并发防护齐备。",
-      indexDescEn: "Lifecycle-hook orchestration engine (formerly pro-flash-orchestrator): flagship sets architecture, workers fan out autonomously (cap 10, max 16, #max-fanout control, auto tier-up), unified BATON_* prefix & /baton skill, with dynamic auditCap and high-concurrency guards.",
+      indexDescZh: "生命周期 hook 编排引擎（原 pro-flash-orchestrator）：旗舰模型定架构，worker 自主并发扇出（硬顶 10、最高 16），并可调度到 7 个外部 Agent 后端与内置本地大模型运行时，离线自动回退；动态 auditCap 与 8 文件 S1 防护齐备。",
+      indexDescEn: "Lifecycle-hook orchestration engine (formerly pro-flash-orchestrator): flagship sets architecture, workers fan out autonomously (cap 10, max 16) and can dispatch to seven external agent backends plus a built-in local LLM runtime with offline fallback; dynamic auditCap and 8-file S1 guards included.",
       indexTags: [
         { zh: "Antigravity / Codex / Claude Code L2", en: "Antigravity / Codex / Claude Code L2" },
         { zh: "Cursor L1", en: "Cursor L1" },
-        { zh: "117/117 Doctor 全绿", en: "117/117 Doctor passed" },
-        { zh: "5 个平台包", en: "5 platform packages" }
+        { zh: "7 外部后端 + 本地运行时", en: "7 backends + local runtime" },
+        { zh: "22 道 CI 测试门禁", en: "22 CI test gates" }
       ],
       sheet: {
         zh: {
-          meta: "v1.0.0 · 2026-12-17 · AI Agent 工具链",
-          summary: "生命周期 hook 编排引擎（v1.0.0 由 pro-flash-orchestrator 更名）：旗舰模型定架构与基准实现，轻量 worker 并发扇出。并发度由模型自主决定，但被安全硬顶与审计上限锁住——统一 BATON_* 前缀与 /baton 技能，支持跨平台自动迁移。",
+          meta: "v1.1.1 · 2026-12-25 · AI Agent 工具链",
+          summary: "生命周期 hook 编排引擎（原 pro-flash-orchestrator）：旗舰模型定架构与基准实现，轻量 worker 并发扇出，并发度被安全硬顶与审计上限锁住。v1.1.1 把 worker 调度扩展到 7 个外部 Agent 后端与内置本地大模型运行时，侧边栏重构为 Antigravity 原生设计并与主题插件实时联动。",
           points: [
             "四段生命周期钩子（SessionStart / PreInvocation / PreToolUse / PostToolUse）物理守门：batchFileClaims 文件互斥、build.lock 串行、读写配额与 BATON_THRASH_LIMIT=3 熔断",
             "模型自主扇出，默认安全硬顶 10、最高 16；#max-fanout 侧边栏控件（auto/5/8/10/12/16）、BATON_MAX_FANOUT 覆盖与 auto 升档",
-            "动态 auditCap（默认 20）、BATON_* > PRO_* > ARGON_* 环境变量兼容、/baton 规范技能（保留 /flash-dev 别名）与 1.96 KB 纯矢量 Logo",
-            "分层适配与自动迁移：Antigravity / Codex / Claude Code L2 完整编排，Cursor L1，通用 Skill L0；原生 Orchestrator coexist 与 PostToolUse 自愈",
-            "117 项自检 / Doctor 全绿（117/117 Passed），5 个平台包发布"
+            "动态 auditCap（默认 20）、8 文件 S1 状态保护、BATON_* > PRO_* > ARGON_* 环境变量兼容与 /baton 规范技能（保留 /flash-dev 别名）",
+            "分层适配与自动迁移：Antigravity / Codex / Claude Code L2 完整编排，Cursor L1，通用 Skill L0；Gemini Helium 全档位识别、research / worker 分角色路由与两级 PostToolUse 自愈回退",
+            "7 后端外部 Agent 调度（Claude Code / CodeBuddy / Codex CLI / Gemini CLI / Qwen Code / OpenCode / Local）：物理重定向、权限安全默认（allowBypass 默认关）、离线自动回退；内置零依赖本地大模型运行时支持 GPU 并发上限"
           ],
           stack: ["Node.js ESM", "Lifecycle Hooks", "多宿主适配器", "零第三方依赖"]
         },
         en: {
-          meta: "v1.0.0 · 2026-12-17 · AI Agent Tooling",
-          summary: "A lifecycle-hook orchestration engine (renamed from pro-flash-orchestrator in v1.0.0): the flagship model owns architecture and reference code while lightweight workers fan out concurrently. Concurrency is model-chosen but locked by a safety hard cap and audit ceiling, with unified BATON_* env vars, /baton skill, and automatic legacy migration.",
+          meta: "v1.1.1 · 2026-12-25 · AI Agent Tooling",
+          summary: "A lifecycle-hook orchestration engine (formerly pro-flash-orchestrator): the flagship model owns architecture and reference code while lightweight workers fan out concurrently, locked by a safety hard cap and audit ceiling. v1.1.1 extends worker dispatch to seven external agent backends and a built-in local LLM runtime, with the sidebar rebuilt on native Antigravity design and live theme-plugin sync.",
           points: [
             "Four lifecycle hooks (SessionStart / PreInvocation / PreToolUse / PostToolUse) enforce physically: batchFileClaims file mutexes, build.lock serialization, read/write quotas, and BATON_THRASH_LIMIT=3 circuit breaking",
             "Model-driven fan-out, default hard cap 10, max 16; #max-fanout sidebar control (auto/5/8/10/12/16), BATON_MAX_FANOUT override, auto tier-up",
-            "Dynamic auditCap (default 20), BATON_* > PRO_* > ARGON_* env precedence, canonical /baton skill (/flash-dev alias retained), and 1.96 KB pure-vector logo",
-            "Layered adapters & auto-migration: Antigravity / Codex / Claude Code at L2, Cursor at L1, generic Skill at L0; native Orchestrator coexistence and PostToolUse self-healing",
-            "Doctor v1.0.0: 117/117 Passed, five platform packages released"
+            "Dynamic auditCap (default 20), 8-file S1 state protection, BATON_* > PRO_* > ARGON_* env precedence, and the canonical /baton skill (/flash-dev alias retained)",
+            "Layered adapters & auto-migration: Antigravity / Codex / Claude Code at L2, Cursor at L1, generic Skill at L0; Gemini Helium recognition, per-role research / worker routing, and two-level PostToolUse self-healing fallback",
+            "7-backend external agent dispatch (Claude Code / CodeBuddy / Codex CLI / Gemini CLI / Qwen Code / OpenCode / Local): physical redirection, safe permission defaults (allowBypass off by default), offline auto-fallback; built-in zero-dependency local LLM runtime with a GPU concurrency cap"
           ],
           stack: ["Node.js ESM", "Lifecycle Hooks", "Multi-host adapters", "Zero third-party deps"]
         }
